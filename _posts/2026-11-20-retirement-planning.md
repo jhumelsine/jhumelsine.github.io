@@ -12,10 +12,10 @@ I didn't describe how to use the elements of that toolbox.
 This blog entry lays out a personal and household financial plan with retirement as one of the goals.
 It will consist of the following financial principles:
 * Define goals
-* Develop a cash flow margin
+* Develop a positive cash flow margin
 * Save and invest consistently
 * Leverage compound interest
-* Avoid bad debt and leverage good debt judiciously
+* Eliminate and avoid bad debt and leverage good debt judiciously
 * Automate
 
 This blog may require some self-examination and introspection.
@@ -25,8 +25,8 @@ I do not endorse _get rich quick_ schemes.
 This is a _slow and steady wins the race_ plan.
 This is a plan that's based upon [your earning ability](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#you) and  leveraging the power of [compound interest](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#time) over the years.
 
-With the advances of AI, some people are abandoning what had previously been common sense recommendations.
-They're taking up smoking and not wearing sunscreen, since AI will have cures for everything soon.
+With the advances of AI, some people are abandoning what had previously been common sense.
+They're taking up smoking and not wearing sunscreen, since they believe AI will have cures for everything soon.
 They're also not saving or investing for the future, since money will no longer be needed.
 Maybe they're right.
 Maybe they're wrong.
@@ -53,19 +53,21 @@ Other financial goals include:
 Achieving one's goals is not an either/or situation or a sequential endeavor where only one goal is addressed at a time.
 A household can work toward multiple goals simultaneously.
 Some goals may have higher priority than others.
-There may be times, such as during a period of unemployment, when funding lower priority goals needs to be suspended temporarily.
+There may be times, such as during a period of unemployment, when funding lower priority goals may need to be suspended temporarily.
 
 # Live Beneath Your Means
 **_Annual income twenty pounds, annual expenditure nineteen nineteen and six, result happiness. Annual income twenty pounds, annual expenditure twenty pounds ought and six, result misery._** — Wilkins Micawber in _David Copperfield_ by Charles Dickens
 
 Living beneath your means is a key financial principle in your plan.
-When you live at your means, you’re living paycheck to paycheck.
+Without it, you cannot achieve any financial goals.
+
+If you live at your means, you’re living paycheck to paycheck.
 It's hand to mouth.
 You’ll get by, but you’ll never get ahead, and you’ll be living on the razor’s edge.
 One miscalculation or bit of bad luck, and you'll find yourself behind the financial eight ball.
 If you live beyond your means, then you’re constantly digging yourself into a debt hole that gets deeper over time.
  
-Living beneath your means produces the additional money that makes your financial goals a possibility.
+Living beneath your means provides the additional money that makes achieving your financial goals a possibility.
 As described by Dickens above, it's your income minus your expenses, which is also known as your margin.
 Living beneath your means is critical in funding your financial goals.
 The more margin you have, the more flexibility you have to achieve your goals and by what degree.
@@ -74,13 +76,13 @@ Ideally, your income will naturally be greater than your expenses.
 That is, your lifestyle expenses don't exceed your income, and you have margin without having to make any adjustments.
 
 When don't have sufficient margin, you have three options:
-* [Spend less](#spend-less)
-* [Earn more](#earn-more)
-* [Sell something](#sell-something)
+* [Spend Less](#spend-less)
+* [Earn More](#earn-more)
+* [Sell Something](#sell-something)
 
 ## Spend Less
 Track your expenses.
-For a month or more, record every purchase you make, even that stick of gum at the checkout counter. Don’t record an ATM withdrawal as a purchase, unless there’s an ATM fee, but do record what you buy with that money.
+For a month or more, record every purchase you make, even that stick of gum at the checkout counter. Don’t record an ATM withdrawal as a purchase, but do include any ATM fee.
  
 Group like purchases into similar categories, such as housing, insurance, groceries, utilities, entertainment, dining out, etc.
  
