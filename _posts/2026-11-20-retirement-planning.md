@@ -226,13 +226,53 @@ Do the same.
 Once consumer debt is eliminated, do not go back into credit card debt.
 Your spending plan and emergency fund should keep you out of credit card debt, but if it cannot, then you may need to remove credit cards from regular use until you have sufficient margin to pay off your credit cards each month.
 
-### What about Non-Credit Card Consumer Debt
-Retiring credit card debt is a no-brainer, since the interest rates are so high.
-But what about non-credit card consumer debt, such as student loans, car loans or even a mortage?
+### What about Non-Consumer Debt?
+The margin that most households have to work with is not unlimited.
+Dedicating funds to one goal means that there's fewer funds for other goals.
+Retiring credit card debt might limit what you can do to fund other goals.
+However, retiring credit card debt is a no-brainer, since the interest rates are so high.
 
+Some debt isn't consumer debt, such as mortgages or student loan debt.
+Their rates tend to be much lower than credit card debt.
+It may make more sense to service this debt than to pay it off.
 
+Each case will need to be evaluated individually.
+Years ago, I had about $30,000 of debt remaining on my mortgage.
+My rate was 6%.
+I was getting about 1% in a money market fund.
+I decided that using the money market fund to pay off the mortgage was worth it, which I did over a six month period.
+
+Several years ago, new homeowners were able to get mortgages at 3% or even less.
+If I had a 3% mortgage, I think I would hold onto it and not pay it off early.
 
 ## Invest for Retirement
+I'm finally to the point of plan to recommend funding your retirement.
+Retirement is the financial goal that will mostly likely require the largest amount.
+Fortunately, most people have three to four decades to work toward this goal if they start early.
+
+Therefore, I recommend investing in one's retirement a priority at the start of one's career.
+[Compound interest](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#time) will do most of the work for you, but you have to initiate it.
+If [Anna or Billy](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#a-comparison-example) had continued an annual $1,000 contribution for 45 years, it would have accumulated to almost $800,000.
+An annual $1,000 contribution is roughly $2.75 per day.
+Almost everyone should be able to find that much margin in their spending plan.
+A ten-fold increase in contributions would yield a ten-fold increase in retirement too.
+
+My point is to start, even if you can only manage $100 month.
+This is not a **want**.
+This is a **need**.
+This is a contract that your current self is making with your future self.
+Your future self will thank you for being so wise.
+
+Many recommend dedicating 10%-15% of your income to retirement.
+That's a big ask even if I agree with it.
+
+10%-15% may be more than you can manage now.
+That's okay.
+Start with something.
+Then each time you receive a raise, dedicate a significant chunk of it to funding your retirement.
+
+You will be able to increase your retirement funding without having to take away from any other priorities in your spending plan.
+If you can increase your retirement funding by 1% to 2% per year, you'll reach the 10%-15% goal in 5 to 10 years.
 
 ## Save for Major Purchases
 
