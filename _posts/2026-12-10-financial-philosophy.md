@@ -198,6 +198,19 @@ TBD
 
 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
+## GOOD/BAD DEBT
+Not all debt is necessarily bad.
+Businesses use debt to expand their businesses possibly via issuing [bonds](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#loans) with the hope that the loan allows them to service the loan and beyond for additional profit.
+
+Leverage debt to purchase something unattainable that will appreciate in value beyond the debt.
+The two most common uses to leverage debt are:
+* Taking out a mortgage to purchase a home, since historically home values tend to appreciate over time.
+* Taking out student loans for college, since those with college degrees tend to have greater earning power than those who do not.
+
+But don't go overboard.
+Make sure that the debt is manageable within your means.
+For example, taking out $250,000 in students might make sense for medical school, due to the earning potential for doctors, but taking out the same amount to obtain social or education degree doesn't make sense, since those occupations, while important, don't have the same earning potential.
+
 NOTE: Since cars don't appreciate in value over time, automobile loans aren't in the same category as home and student debt.
 Avoid automobile loans.
 
