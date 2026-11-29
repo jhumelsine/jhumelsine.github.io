@@ -198,6 +198,9 @@ TBD
 
 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
+NOTE: Since cars don't appreciate in value over time, automobile loans aren't in the same category as home and student debt.
+Avoid automobile loans.
+
 # Finances
 _The best time to plant a tree was twenty years ago. The second best time is now._ — Chinese Proverb
 
