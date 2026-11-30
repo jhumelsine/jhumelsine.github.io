@@ -275,6 +275,25 @@ You will be able to increase your retirement funding without having to take away
 If you can increase your retirement funding by 1% to 2% per year, you'll reach the 10%-15% goal in 5 to 10 years.
 
 ## Save for Major Purchases
+A spending plan covers ongoing expenses, such as housing, taxes, insurance, entertainment, etc.
+
+An emergency fund covers unexpected expenses, such as car or appliance repairs, loss of a job, etc.
+
+What about one-off major purchases, such as automobiles, furniture, gifts and vacations?
+They don't fall into either category.
+
+In addition to an emergency fund category, create a major purchases category.
+Unlike an emergency fund, which you'd use for unexpected expenses, major purchase funds are for expected expenses both in terms of amount and time.
+For example, vacations tend to have a known date and budget.
+
+Different major purchases will have different dates and budgets.
+Most families take at least one annual vacation; however, they probably don't purchase a new car annually.
+
+Funding most major purchases will be in the **wants** category of spending plan, but some of them could be in the **needs** category too.
+Each major purchase can be its own line item, or you could have one generic **Major Purchases** category.
+It's a personal choice.
+A granular spending plan for major purchases allows you to tailor the monthly funding and investing options based upon each items timeline.
+For example, the annual vacation fund should mostly be in safe cash-equivalent investments; whereas, a car fund that's still five years away can take on a bit more risk, such as bonds, until getting closer to the time of purchases the car.
 
 ## Consider a Home Purchase
 
