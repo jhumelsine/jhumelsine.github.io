@@ -60,27 +60,17 @@ There may be times, such as during unemployment, unexpected medical expenses, or
 # Live Beneath Your Means
 **_Annual income twenty pounds, annual expenditure nineteen nineteen and six, result happiness. Annual income twenty pounds, annual expenditure twenty pounds ought and six, result misery._** — Wilkins Micawber in _David Copperfield_ by Charles Dickens
 
-Living beneath your means is a key financial principle in your plan.
-Without it, you cannot achieve any financial goals.
+Living beneath your means is a key financial principle in your plan. Without it, you cannot consistently accumulate wealth or fund your financial goals.
 
-If you live at your means, you’re living paycheck to paycheck.
-It's hand to mouth.
-You’ll get by, but you’ll never get ahead, and you’ll be living on the razor’s edge.
-One miscalculation or bit of bad luck, and you'll find yourself behind the financial eight ball.
-If you live beyond your means, then you’re constantly digging yourself into a debt hole that gets deeper over time.
- 
-Living beneath your means provides the additional money that makes achieving your financial goals a possibility.
-As described by Dickens above, it's your income minus your expenses, which is also known as your margin.
-Living beneath your means is critical in funding your financial goals.
-The more margin you have, the more flexibility you have to achieve your goals and by what degree.
+Your margin is the difference between your income and expenses. It represents the money available to fund your financial goals. The larger your margin, the more flexibility you have in funding those goals and determining how quickly you can achieve them.
 
-Ideally, your income will naturally be greater than your expenses.
+Ideally, your regular income will exceed your expenses without requiring significant lifestyle adjustments.
 That is, your lifestyle expenses don't exceed your income, and you have margin without having to make any adjustments.
 
-When don't have sufficient margin, you have three options:
-* [Spend Less](#spend-less)
-* [Earn More](#earn-more)
-* [Sell Something](#sell-something)
+When you don't have sufficient margin, you have three options:
+* [Spend Less](#spend-less) - Reduce recurring expenses
+* [Earn More](#earn-more) - Increase recurring income
+* [Sell Something](#sell-something) - Generate additional cash, potentially reducing recurring expenses
 
 ## Spend Less
 Track your expenses.
