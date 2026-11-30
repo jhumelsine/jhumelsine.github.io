@@ -296,5 +296,34 @@ A granular spending plan for major purchases allows you to tailor the monthly fu
 For example, the annual vacation fund should mostly be in safe cash-equivalent investments; whereas, a car fund that's still five years away can take on a bit more risk, such as bonds, until getting closer to the time of purchases the car.
 
 ## Consider a Home Purchase
+Renting is usually cheaper than a home in the short term.
+Renting is also more flexible, since it's easier to move from one apartment to another than it is to move from one house to another.
+
+However, homeownership builds equity, which renting doesn't provide.
+Mortgage interest in the United States is also tax deductible to a degree.
+
+If you're ready to put down roots in a region, consider purchasing a home.
+Homes tend to have more space than apartments, and it's forced investment into real estate.
+
+Make sure to compare expenses of renting versus owning.
+There are more expenses in homeownership than the mortgage.
+You'll also have to cover all utilities, taxes and insurance, which may not be expenses while renting.
+
+There's nothing wrong with renting.
+However, homeownership is the asset that you can use.
+And once you pay off a mortgage, a huge expense in your spending plan will disappear immediately.
 
 ## Save for College for Children
+College is expense, at least in the United States.
+College bound children will receive financial aid if needed, but most of it is in the form of loans, which may take years for them to pay off.
+
+If possible, consider college funds for your children.
+There are saving and investment programs in the United States to help parents with this.
+I'll cover them in a future blog (TBD).
+
+However, don't fund college funds until your retirement funding is well established.
+Your children will be able to get loans to go to college.
+For the most part, no one is going to lend you money to retire.
+
+# Summary
+TBD
