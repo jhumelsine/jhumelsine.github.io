@@ -3,57 +3,59 @@ title: WORK IN PROGRESS – Retirement Planning
 description: TBD
 unlisted: true
 ---
-
 # Introduction
-My previous [Financial Literacy](https://jhumelsine.github.io/2026/11/13/financial-literacy.html) blog introduced elements of a Financial Toolbox that help you prepare for retirement.
-There was a lot information that could be a bit overwhelming.
-I didn't describe how to use the elements of that toolbox.
+My previous [Financial Literacy](https://jhumelsine.github.io/2026/11/13/financial-literacy.html) blog introduced elements of a Financial Toolbox to help you prepare for retirement.
 
-This blog entry lays out a personal and household financial plan with retirement as one of the goals.
-It will consist of the following financial principles:
+There was a lot of information that could be a bit overwhelming. I didn't describe how to use the elements of that toolbox.
+
+This entry is part of my retirement series, but retirement doesn't exist in isolation from the rest of your financial life. I'll describe how to develop a personal and household financial plan that includes retirement as one of its goals.
+
+The plan is built around the following financial principles:f
 * Define goals
 * Develop a positive cash flow margin
 * Save and invest consistently
-* Leverage compound interest
+* Take advantage of compound growth
 * Eliminate and avoid bad debt and leverage good debt judiciously
 * Automate
 
-This blog may require some self-examination and introspection.
-This blog may require you to make some tough choices.
+Developing a financial plan requires self-examination and may force you to make some tough choices.
 
-I do not endorse _get rich quick_ schemes.
-This is a _slow and steady wins the race_ plan.
-This is a plan that's based upon [your earning ability](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#you) and  leveraging the power of [compound interest](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#time) over the years.
+This isn't a _get rich quick_ scheme.
+It's a _slow and steady wins the race_ plan based on [your earning ability](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#you) and the power of [compound growth](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#time) over time.
 
-With the advances of AI, some people are abandoning what had previously been common sense.
-They're taking up smoking and not wearing sunscreen, since they believe AI will have cures for everything soon.
-They're also not saving or investing for the future, since money will no longer be needed.
-Maybe they're right.
-Maybe they're wrong.
+Advances in AI have prompted some people to question whether today's common-sense precautions will still matter in the future.
 
-Before abandoning current financial advice, consider the wisdom of American Baseball legend, [Mickey Mantle](https://en.wikipedia.org/wiki/Mickey_Mantle):
-**_If I had known I was going to live this long, I'd have taken better care of myself!_**
+Some are taking risks with their health, believing that future medical advances will solve today's problems. Others are questioning whether saving and investing will matter in a future where money may no longer be necessary.
+
+Maybe they're right. Maybe they're wrong.
+
+Before abandoning the financial practices that have served generations well, consider the wisdom of baseball legend, [Mickey Mantle](https://en.wikipedia.org/wiki/Mickey_Mantle):
+[**_If I had known I was going to live this long, I'd have taken better care of myself!_**](https://www.baseball-almanac.com/quotes/quomant.shtml)
 Please take care of your financial self.
 
 **Disclaimer 1: Though I'm writing with a global audience in mind, my perspective is shaped by my experience with retirement planning in the United States. Even here, my experience won't be the same as everyone else's.**
 
-**DISCLAIMER 2: I'm not a financial advisor. The information presented here reflects my personal opinions and experiences and is intended for educational purposes only. It should not be considered financial, investment, or tax advice. Readers should conduct their own research and consult qualified professionals before making financial decisions.**
+**Disclaimer 2: I'm not a financial advisor. The information presented here reflects my personal opinions and experiences and is intended for educational purposes only. It should not be considered financial, investment, or tax advice. Readers should use this information as a starting point for their own research and consult qualified professionals before making financial decisions.**
 
 # Goals
-Retirement is the primary financial goal of this blog, but it's not the only one for most households.
+Retirement is the primary financial goal of this blog series, but it's not the only financial goal for most households.
 
 Other financial goals include:
 * Purchasing a Home
 * Saving for college for children
-* Paying off student loans
+* Building an emergency fund
+* Paying off debt
 * Purchasing the next car
 * Taking vacations
+* Starting a business
+* Supporting aging parents
+* Charitable giving
 * Etc.
 
-Achieving one's goals is not an either/or situation or a sequential endeavor where only one goal is addressed at a time.
-A household can work toward multiple goals simultaneously.
-Some goals may have higher priority than others.
-There may be times, such as during a period of unemployment, when funding lower priority goals may need to be suspended temporarily.
+Achieving one's goals is not necessarily an either/or situation or a sequential endeavor where only one goal is addressed at a time. A household can work toward multiple goals simultaneously, although some goals may have higher priority than others.
+Priorities also change over time.
+
+There may be times, such as during unemployment, unexpected medical expenses, or major home repairs, when funding lower priority goals may need to be reduced or suspended temporarily.
 
 # Live Beneath Your Means
 **_Annual income twenty pounds, annual expenditure nineteen nineteen and six, result happiness. Annual income twenty pounds, annual expenditure twenty pounds ought and six, result misery._** — Wilkins Micawber in _David Copperfield_ by Charles Dickens
@@ -251,7 +253,7 @@ Retirement is the financial goal that will mostly likely require the largest amo
 Fortunately, most people have three to four decades to work toward this goal if they start early.
 
 Therefore, I recommend investing in one's retirement a priority at the start of one's career.
-[Compound interest](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#time) will do most of the work for you, but you have to initiate it.
+[Compound growth](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#time) will do most of the work for you, but you have to initiate it.
 If [Anna or Billy](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#a-comparison-example) had continued an annual $1,000 contribution for 45 years, it would have accumulated to almost $800,000.
 An annual $1,000 contribution is roughly $2.75 per day.
 Almost everyone should be able to find that much margin in their spending plan.
@@ -324,6 +326,9 @@ I'll cover them in a future blog (TBD).
 However, don't fund college funds until your retirement funding is well established.
 Your children will be able to get loans to go to college.
 For the most part, no one is going to lend you money to retire.
+
+# Automate
+Fill this in later.
 
 # Summary
 TBD
