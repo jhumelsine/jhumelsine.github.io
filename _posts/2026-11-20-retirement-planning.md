@@ -60,12 +60,11 @@ There may be times, such as during unemployment, unexpected medical expenses, or
 # Live Beneath Your Means
 **_Annual income twenty pounds, annual expenditure nineteen nineteen and six, result happiness. Annual income twenty pounds, annual expenditure twenty pounds ought and six, result misery._** — Wilkins Micawber in _David Copperfield_ by Charles Dickens
 
-Living beneath your means is a key financial principle in your plan. Without it, you cannot consistently accumulate wealth or fund your financial goals.
+Living beneath your means is a key financial principle in your plan. Without it, you cannot sustainably accumulate wealth or fund your financial goals.
 
-Your margin is the difference between your income and expenses. It represents the money available to fund your financial goals. The larger your margin, the more flexibility you have in funding those goals and determining how quickly you can achieve them.
+Your margin is the difference between your take-home income and expenses. It represents the money available to fund your financial goals. The larger your margin, the more flexibility you have in funding those goals and determining how quickly you can achieve them.
 
 Ideally, your regular income will exceed your expenses without requiring significant lifestyle adjustments.
-That is, your lifestyle expenses don't exceed your income, and you have margin without having to make any adjustments.
 
 When you don't have sufficient margin, you have three options:
 * [Spend Less](#spend-less) - Reduce recurring expenses
@@ -74,23 +73,28 @@ When you don't have sufficient margin, you have three options:
 
 ## Spend Less
 Track your expenses.
-For a month or more, record every purchase you make, even that stick of gum at the checkout counter. Don’t record an ATM withdrawal as a purchase, but do include any ATM fee.
+Record every purchase you make, even that stick of gum at the checkout counter for a few months. Don’t record an ATM withdrawal as a purchase, but do include any ATM fee.
+Likewise with credit cards.
+Record the purchases made with a credit card, not the credit card payment itself.
  
 Group like purchases into similar categories, such as housing, insurance, groceries, utilities, entertainment, dining out, etc.
  
 Next, analyze your spending categories.
 Which ones are **needs** and which ones are **wants**?
-Needs are expenses that must be addressed, such as housing, food, etc.
-Wants are expenses that tend to be more flexible, such as entertainment.
+Needs are expenses associated with necessities, such as housing, transportation, and insurance.
+Wants are expenses that are more discretionary, such as entertainment and dining out.
+
+The line between needs and wants can become fuzzy.
+Transportation is a need, which might be satisfied by public transportation or a used reliable car.
+Whereas, choosing a luxury car when a less expensive, reliable car would meet your transportation needs is a want.
+Consider how much you need to devote to transportation rather than how much you want to devote to it.
 
 Create a spending plan based upon your needs and wants.
 You may need to make some tough decisions about how you spend your money.
-There's generally not a lot of flexibility in needs, but there's usually some flexibility in wants in a spending plan.
 A spending plan forces you to make a conscious effort to direct your income where you choose.
 
-I prefer the term _spending plan_ rather than _budget_, even if they are similar.
-The former focuses upon your spending priorities.
-The latter focuses upon restrictions.
+I prefer the term spending plan rather than budget.
+It emphasizes directing your money toward your priorities rather than restricting your spending.
 
 A spending plan might include needs and wants, such as:
 * Taxes
@@ -101,7 +105,8 @@ A spending plan might include needs and wants, such as:
 * Fun/Entertainment
 * Goals
 
-Spending less is the quickest action to implement, but one of the toughest to maintain. Cutting spending is like going on a diet: it takes willpower, because you may need to change old spending habits.
+Spending reductions can create margin without requiring a higher income, but sustaining them may require changing habits or lifestyle choices.
+Cutting spending is like going on a diet: it takes discipline, because you may need to change old spending habits.
 
 ## Earn More
 Additional earnings can come from finding a better paying job, working overtime, taking a second job, getting more training or education, or starting your own business.
