@@ -123,15 +123,26 @@ How many people buy houses larger than needed because of their material possessi
 
 # The Plan
 Once you have a set of preliminary goals and your positive cash flow margin, decide how to use the margin to reach your goals.
+As margin is applied to goals, it becomes part of your spending plan, which will adjust as the plan adjusts.
+It's only margin until you've dedicated it to a set of goals in your spending plan.
 
 Each plan will be different depending upon goals and margin.
 The plan I've listed below is one suggestion.
 
 I describe the plan sequentially, but it's not necessarily meant to be executed sequentially.
-Some parts should be done in parallel, and I'll highlight any that I feel are important.
+Some parts should be done in parallel.
 The degree to parallel achievement will be based upon your margin.
-Some of these goals have a long time horizon.
-For example, investing for retirement is a goal that's sustained throughout one's entire career.
+Some goals will have short time horizons.
+Some goals will have long time horizons.
+The investment vehicles for each goal should consist of an [asset allocation](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#asset-allocation) that matches the goal's time horizon.
+That is, closer goals should have less volatility, but further goals should have greater volatility.
+This applies even when working on different goals at the same time.
+
+For example, you may be saving for an annual vacation, saving for a middle-schooler's college fund and saving for retirement at the same time.
+Each of these goals would should have different levels of risk with:
+* The vacation fund being in a savings account, since it will be needed in months
+* The college fund being in a mixture of stocks and bonds, since it will be needed in years
+* The retirement fund being in stocks, since it will be needed in decades
 
 ## Establish an Emergency Fund
 Emergencies happen unexpectedly at the worst time.
@@ -318,7 +329,33 @@ Your children will be able to get loans to go to college.
 For the most part, no one is going to lend you money to retire.
 
 # Automate
-Fill this in later.
+Pay yourself first.
 
+Not only should funding your financial goals be a **need** in your spending plan, but it should be your first priority.
+One of the best ways to achieve this is to forget about it.
+
+Automate as much as you can.
+401(k) retirement plans in the United States do this.
+Contributions to your retirement plan happen automatically through payroll.
+Estimated taxes are withhold automatically in the US as well.
+
+Do the same when funding your other financial goals.
+Most financial institutions allow you to set up automatic payments and withdraws.
+Doing so will keep you on track without having to think about it or set up your own reminders.
+
+Then, just as we don't tend to think about withheld taxes as money for us to spend, try to think of our automated withdraws as money we don't have to spend.
+Ideally, what's left will be sufficient for your lifestyle, and a spending plan may no longer be needed.
+
+I automate my bill paying as well, so that I don't have to worry about late fees.
+
+There is one caveat to automating everything.
+You run the risk of overdrawing the account that's the source for the automated payments, which will probably be a bank checking account
+Banks are notorious for charging overdraft fees.
+You can usually protect yourself by:
+* Connecting your savings account to your checking account, such that if the checking drops below $0, there will be an automatic transfer from savings to cover it.
+* Setting up a line of credit where the bank will led you the overdraft without the fee.
+
+Banks won't set these up for you automatically.
+You'll have to set them up yourself, or direct bank personnel to set them up for you.
 # Summary
 TBD
