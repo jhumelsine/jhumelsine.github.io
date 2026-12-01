@@ -109,9 +109,9 @@ Spending reductions can create margin without requiring a higher income, but sus
 Cutting spending is like going on a diet: it takes discipline, because you may need to change old spending habits.
 
 ## Earn More
-Additional earnings can come from finding a better paying job, working overtime, taking a second job, getting more training or education, or starting your own business.
- 
-However, care is needed. Extra money might encourage extra spending. If you're not careful, you could end up with even more financial troubles. Many high-income American families live paycheck to paycheck.
+Some ways to earn more, such as working overtime or taking a second job, may provide a temporary boost to your income. Others, such as finding a better-paying job, gaining additional education or training, or starting a business, may create a more sustainable increase. Consider the time and effort involved, and whether the additional income is worth the trade-offs. 
+
+Also, be careful not to let higher earnings lead to higher spending. This is known as [lifestyle creep](https://en.wikipedia.org/wiki/Lifestyle_creep), and it can leave you with little or no additional margin despite earning more. Directing at least some of the extra income toward your financial goals can help turn higher earnings into lasting progress.
 
 ## Sell Something
 Turn a possession into cash. You might have a small amount to sell, through a yard sale or eBay.
