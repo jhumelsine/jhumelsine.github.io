@@ -152,48 +152,35 @@ Each of these goals carries a different level of risk:
 - **Retirement fund:** Invested primarily in stocks, since you will not touch the money for decades.
 
 ## Establish an Emergency Fund
-Emergencies happen unexpectedly at the worst time.
-Cars need repairs.
-Appliances need to be replaced.
-Layoffs happen.
-None of these are part of your spending plan.
+Unexpected expenses rarely arrive at a convenient time.
+A sudden car repair, a broken appliance, or a layoff can derail your finances because none of these are part of your regular spending plan.
+Building an emergency fund gives you a financial buffer to absorb these shocks without going into debt.
 
-Create an emergency fund to help smooth over these financial bumps.
+Keep this reserve in a liquid, low-risk [savings account](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#savings-account) or [money market account](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#money-market-account) separate from your everyday checking account.
+It exists strictly for true financial shocks, such as medical emergencies, major home or auto repairs, or a period of unemployment. Never tap it for regular bills, gifts, vacations, weddings, or other planned expenses.
 
-An emergency fund is a [savings account](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#savings-account) or [money market account](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#money-market-account) dedicated exclusively for emergencies.
-It's used for unexpected expenses and periods of unemployment.
-It is not used for regular expenses, gifts, vacations, a wedding or other expected expense.
+Opinions on how much to reserve in an emergency fund vary, though a standard baseline is three to six months of essential living expenses.
+Households with a single income, dependents, or variable compensation often aim higher, pushing their target closer to nine or twelve months.
 
-Opinions on how much to reserve in an emergency fund vary.
-Three to six months of living expense is the minimum goal, but some recommend as high as 12 months of living expenses.
+**NOTE:** Size your emergency fund based on bare-bones living expenses during unemployment, not your normal spending plan while employed. 
+When your income drops to zero, your regular spending plan no longer applies. 
+You immediately pause goal contributions, cut discretionary wants, and trim essential needs to the basics. Once you land your next role, you will build a fresh spending plan around your new salary.
 
-**NOTE:** An emergency fund should cover emergency living expenses during a period of unemployment, not your usual spending plan expenses while employed.
-Unemployment is a period of zero income.
-Your previous spending plan no longer applies.
-Reduce or suspend the needs and wants in your spending plan, mostly your wants.
-Hopefully the period of unemployment won't last for long.
-And when you do get your next job, your salary will be different than your previous job.
-You'll need to adjust your spending plan accordingly as well.
-
-Dedicate your full margin to your emergency fund until it reaches about one month of emergency living expenses.
-Then you can reduce your emergency fund contributions to half of their previous level and use the other half of your margin for other goals.
-
-Continue with half margin funding of your emergency fund until you reach your goal of three, six or 12 months of living expenses depending upon your level of comfort.
+Dedicate your full margin to your emergency fund until you have saved roughly one month of bare-bones living expenses.
+Once you hit that initial buffer, cut your emergency fund contributions in half and redirect the remaining half of your margin toward other goals, such as paying down high-interest debt or capturing an employer retirement match.
+Maintain that half-margin funding until you reach your target of three, six, or twelve months of essential living expenses, depending on your household risk profile and comfort level.
 
 An emergency fund is like a spare tire.
-You don't want to have to use it, but when you need to use it, you're grateful that it's there.
-Replacing a flat tire with the spare only provides you enough mobility to repair or replace your flat tire.
-In the interim, you're driving without another spare, so you want to keep that time without a spare to a minimum.
+You never hope to use it, yet you are grateful it is in the trunk when trouble hits.
+Mounting the spare gives you just enough mobility to get the damaged tire repaired or replaced, and while you are driving on it, you have no backup left.
+In the same way, once you tap your emergency fund, replenishing it becomes a top priority so you spend as little time as possible without a safety net.
 
-Once your emergency fund is fully funded, consider funding it at a reduced rate so that when you do need to use it, you don't have to change your plan drastically to replenish it.
-It's like ensuring that you'll always have a spare tire when you need it.
+Once your emergency fund reaches its target, consider keeping a small, ongoing contribution in your spending plan.
+That steady trickle helps your reserve keep pace with inflation and rising living costs, and it allows the fund to replenish itself automatically after minor emergencies without forcing you to overhaul your budget.
 
-Since my audience is mostly software engineers, I'll include a software analogy.
-An emergency fund is similar to the [Token Bucket Algorithm](https://en.wikipedia.org/wiki/Token_bucket).
-Your income is similar to the token rate.
-Your emergency fund is similar to the token bucket reserve.
-An emergency fund provides financial resources when needed.
-The token bucket provides access to the network when needed.
+For a software analogy, think of your emergency fund as a [Token Bucket Algorithm](https://en.wikipedia.org/wiki/Token_bucket).
+Your regular income is the token refill rate, and your emergency fund is the bucket capacity that absorbs sudden bursts in expenses without dropping packets into high-interest debt.
+Once the bucket is full at your three-to-twelve-month target, excess tokens overflow into other goals, while a small steady trickle keeps the bucket topped off after minor bursts.
 
 ## Eliminate Consumer Debt
 [Compound interst](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#time) can work for you, or it can work against you.
