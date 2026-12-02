@@ -115,16 +115,20 @@ Also, be careful not to let higher earnings lead to higher spending. This is kno
 
 ## Sell Something
 Turn a possession into cash. You might have a small amount to sell, through a yard sale or eBay.
-Or, you might need to sell a significant item, such as a boat, car or property.
+This won't directly affect your margin, since it's a one-time transaction, but it could indirectly affect it.
+For example, you could use the proceeds to reduce outstanding debt.
+
+You might need to sell a significant item, such as a boat, car or property.
 Boats, cars and property often include ongoing expenses, such as maintenance and insurance.
-These disappears when you sell the item, so selling something that also has an ongoing expense falls into the [spend less](#spend-less) category too.
+These disappear when you sell the item, so unloading an asset with recurring costs directly widens your margin by helping you [spend less](#spend-less).
  
-Clean up your home. Remove the clutter. Sell, donate or throw out the items you don’t use anymore.
+Clean up your home. Remove the clutter.
+Sell, donate or throw out the items you don’t use anymore.
 Most of us don’t think of the cost of the items in our homes.
-They can cost us in: money, space, time and sanity.
+They can cost us money, space, time and sanity.
 You have to spend time and money to clean, maintain and possibly insure these items.
-How many people rent storage space to store things they never use?
-How many people buy houses larger than needed because of their material possessions?
+
+Clutter doesn't just take up space—it pressures you into renting storage units or buying a bigger house than you actually need. Clear it out, and you remove the temptation to pay for extra square footage just to house things you never use.
 
 # The Plan
 Once you have a set of preliminary goals and your positive cash flow margin, decide how to use the margin to reach your goals.
