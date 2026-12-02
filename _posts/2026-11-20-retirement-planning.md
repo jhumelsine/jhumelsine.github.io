@@ -131,27 +131,25 @@ You have to spend time and money to clean, maintain and possibly insure these it
 Clutter doesn't just take up space—it pressures you into renting storage units or buying a bigger house than you actually need. Clear it out, and you remove the temptation to pay for extra square footage just to house things you never use.
 
 # The Plan
-Once you have a set of preliminary goals and your positive cash flow margin, decide how to use the margin to reach your goals.
-As margin is applied to goals, it becomes part of your spending plan, which will adjust as the plan adjusts.
-It's only margin until you've dedicated it to a set of goals in your spending plan.
+Once you have defined your preliminary goals and established a positive cash flow margin, your next step is to assign every dollar of that surplus a job.
+Uncommitted margin has a habit of disappearing into everyday spending.
+By dedicating your margin to specific goals, those contributions become concrete line items in your spending plan, which will evolve over time as you complete old goals and take on new ones.
 
-Each plan will be different depending upon goals and margin.
-The plan I've listed below is one suggestion.
+Every household's plan will look different depending on its specific goals and available margin. 
+Think of the framework below not as a rigid rulebook, but as a proven default configuration, ordered roughly by priority so you protect your financial stability first while building momentum toward long-term goals.
 
-I describe the plan sequentially, but it's not necessarily meant to be executed sequentially.
-Some parts should be done in parallel.
-The degree to parallel achievement will be based upon your margin.
-Some goals will have short time horizons.
-Some goals will have long time horizons.
-The investment vehicles for each goal should consist of an [asset allocation](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#asset-allocation) that matches the goal's time horizon.
-That is, closer goals should have less volatility, but further goals should have greater volatility.
-This applies even when working on different goals at the same time.
+I describe the plan sequentially, though it is not meant to be executed strictly one step at a time.
+Many parts should happen in parallel, with the degree of parallel execution depending on your available margin.
 
-For example, you may be saving for an annual vacation, saving for a middle-schooler's college fund and saving for retirement at the same time.
-Each of these goals would should have different levels of risk with:
-* The vacation fund being in a savings account, since it will be needed in months
-* The college fund being in a mixture of stocks and bonds, since it will be needed in years
-* The retirement fund being in stocks, since it will be needed in decades
+Your goals will span short and long time horizons, and each goal should use an [asset allocation](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#asset-allocation) matched to when you plan to spend the money.
+Goals coming up soon need lower volatility to protect what you have saved, while goals further out can tolerate greater volatility in pursuit of higher growth.
+This applies even when you are funding different goals at the same time.
+
+For example, you might be saving for an annual vacation, a middle-schooler's college fund, and retirement at the same time.
+Each of these goals carries a different level of risk:
+- **Vacation fund:** Held in a high-yield savings account, since you will need the cash in months.
+- **College fund:** Invested in a mix of stocks and bonds, since the tuition bills are several years away.
+- **Retirement fund:** Invested primarily in stocks, since you will not touch the money for decades.
 
 ## Establish an Emergency Fund
 Emergencies happen unexpectedly at the worst time.
