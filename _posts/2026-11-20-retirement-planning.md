@@ -284,32 +284,32 @@ Different major purchases will have different dates and budgets. Most families t
 Funding most major purchases will sit in the **wants** category of your spending plan, though some of them could belong in the **needs** category too. Each major purchase can be its own line item, or you can use one generic **Major Purchases** category. It is a personal choice. A granular spending plan for major purchases lets you tailor monthly funding and investing choices to each item's timeline. For example, an annual vacation fund should mostly sit in safe cash-equivalent investments, whereas a car fund that is still five years away can take on a bit more risk, such as bonds, until you get closer to buying the car.
 
 ## Consider a Home Purchase
-Renting is usually cheaper than a home in the short term.
-Renting is also more flexible, since it's easier to move from one apartment to another than it is to move from one house to another.
+Renting is usually cheaper than buying a home in the short term.
+It is also more flexible, since moving between apartments is much easier than selling one house and buying another.
 
-However, homeownership builds equity, which renting doesn't provide.
-Mortgage interest in the United States is also tax deductible to a degree.
+However, homeownership builds equity, which renting does not provide.
+Mortgage interest in the United States is also tax deductible if you itemize your deductions.
 
-If you're ready to put down roots in a region, consider purchasing a home.
-Homes tend to have more space than apartments, and it's forced investment into real estate.
+If you are ready to put down roots in a region, consider purchasing a home.
+Homes tend to offer more space than apartments, and paying down a mortgage acts as a forced investment into real estate.
 
-Make sure to compare expenses of renting versus owning.
-There are more expenses in homeownership than the mortgage.
-You'll also have to cover all utilities, taxes and insurance, which may not be expenses while renting.
+Make sure to compare the full expenses of renting versus owning.
+Homeownership involves far more than a monthly mortgage payment.
+You will also have to cover utilities, property taxes, homeowners insurance, and ongoing maintenance, many of which are included or much lower when renting.
 
-There's nothing wrong with renting.
-However, homeownership is the asset that you can use.
-And once you pay off a mortgage, a huge expense in your spending plan will disappear immediately.
+There is nothing wrong with renting.
+Still, owning a home gives you a tangible asset that you can actually live in and use.
+Once you pay off the mortgage, one of the largest expenses in your spending plan disappears.
 
-## Save for College for Children
-College is expense, at least in the United States.
-College bound children will receive financial aid if needed, but most of it is in the form of loans, which may take years for them to pay off.
+## Save for Your Children's College
+College is expensive, at least in the United States.
+College-bound children will receive financial aid if needed, but most of it is in the form of loans, which may take years for them to pay off.
 
 If possible, consider college funds for your children.
-There are saving and investment programs in the United States to help parents with this.
-I'll cover them in a future blog (TBD).
+There are savings and investment programs in the United States to help parents with this.
+I will cover those options in a future post (TBD).
 
-However, don't fund college funds until your retirement funding is well established.
+However, do not contribute to college funds until your retirement savings are well established.
 Your children will be able to get loans to go to college.
 For the most part, no one is going to lend you money to retire.
 
