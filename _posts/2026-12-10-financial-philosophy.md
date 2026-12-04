@@ -4,6 +4,12 @@ description: TBD
 unlisted: true
 ---
 
+# Upcoming blogs in the series
+* Financial Philosophy
+* Time in Retirement as in ikigai
+* US Retirement accounts
+* Financial math
+
 # Spend Less -- Follow up for next blog.
 For a month, record every purchase you make, even that stick of gum at the checkout counter. Don’t record an ATM withdrawal as a purchase, unless there’s an ATM fee, but do record what you buy with that money.
  
