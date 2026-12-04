@@ -10,7 +10,7 @@ There was a lot of information that could be a bit overwhelming. I didn't descri
 
 This entry is part of my retirement series, but retirement doesn't exist in isolation from the rest of your financial life. I'll describe how to develop a personal and household financial plan that includes retirement as one of its goals.
 
-The plan is built around the following financial principles:f
+The plan is built around the following financial principles:
 * Define goals
 * Develop a positive cash flow margin
 * Save and invest consistently
@@ -29,7 +29,7 @@ Some are taking risks with their health, believing that future medical advances 
 
 Maybe they're right. Maybe they're wrong.
 
-Before abandoning the financial practices that have served generations well, consider the wisdom of baseball legend, [Mickey Mantle](https://en.wikipedia.org/wiki/Mickey_Mantle):
+Before abandoning the financial practices that have served generations well, consider the wisdom of baseball legend [Mickey Mantle](https://en.wikipedia.org/wiki/Mickey_Mantle):
 [**_If I had known I was going to live this long, I'd have taken better care of myself!_**](https://www.baseball-almanac.com/quotes/quomant.shtml)
 Please take care of your financial self.
 
@@ -37,7 +37,10 @@ Please take care of your financial self.
 
 **Disclaimer 2: I'm not a financial advisor. The information presented here reflects my personal opinions and experiences and is intended for educational purposes only. It should not be considered financial, investment, or tax advice. Readers should use this information as a starting point for their own research and consult qualified professionals before making financial decisions.**
 
-# Goals
+# Preparation
+You may need to do a little homework before you can initiate [The Plan](#the-plan).
+
+## Goals
 Retirement is the primary financial goal of this blog series, but it's not the only financial goal for most households.
 
 Other financial goals include:
@@ -57,7 +60,7 @@ Priorities also change over time.
 
 There may be times, such as during unemployment, unexpected medical expenses, or major home repairs, when funding lower priority goals may need to be reduced or suspended temporarily.
 
-# Live Beneath Your Means
+## Live Beneath Your Means
 **_Annual income twenty pounds, annual expenditure nineteen nineteen and six, result happiness. Annual income twenty pounds, annual expenditure twenty pounds ought and six, result misery._** — Wilkins Micawber in _David Copperfield_ by Charles Dickens
 
 Living beneath your means is a key financial principle in your plan. Without it, you cannot sustainably accumulate wealth or fund your financial goals.
@@ -71,9 +74,10 @@ When you don't have sufficient margin, you have three options:
 * [Earn More](#earn-more) - Increase recurring income
 * [Sell Something](#sell-something) - Generate additional cash, potentially reducing recurring expenses
 
-## Spend Less
+### Spend Less
 Track your expenses.
-Record every purchase you make, even that stick of gum at the checkout counter for a few months. Don’t record an ATM withdrawal as a purchase, but do include any ATM fee.
+For a few months, record every purchase you make, even a stick of gum at the checkout counter.
+Don’t record an ATM withdrawal as a purchase, but do include any ATM fee.
 Likewise with credit cards.
 Record the purchases made with a credit card, not the credit card payment itself.
  
@@ -86,7 +90,7 @@ Wants are expenses that are more discretionary, such as entertainment and dining
 
 The line between needs and wants can become fuzzy.
 Transportation is a need, which might be satisfied by public transportation or a used reliable car.
-Whereas, choosing a luxury car when a less expensive, reliable car would meet your transportation needs is a want.
+Whereas choosing a luxury car when a less expensive, reliable car would meet your transportation needs is a want.
 Consider how much you need to devote to transportation rather than how much you want to devote to it.
 
 Create a spending plan based upon your needs and wants.
@@ -108,18 +112,19 @@ A spending plan might include needs and wants, such as:
 Spending reductions can create margin without requiring a higher income, but sustaining them may require changing habits or lifestyle choices.
 Cutting spending is like going on a diet: it takes discipline, because you may need to change old spending habits.
 
-## Earn More
-Some ways to earn more, such as working overtime or taking a second job, may provide a temporary boost to your income. Others, such as finding a better-paying job, gaining additional education or training, or starting a business, may create a more sustainable increase. Consider the time and effort involved, and whether the additional income is worth the trade-offs. 
+### Earn More
+Working overtime or taking a second job may provide a temporary boost to your income.
+Others, such as finding a better-paying job, gaining additional education or training, or starting a business, may create a more sustainable increase. Consider the time and effort involved, and whether the additional income is worth the trade-offs. 
 
 Also, be careful not to let higher earnings lead to higher spending. This is known as [lifestyle creep](https://en.wikipedia.org/wiki/Lifestyle_creep), and it can leave you with little or no additional margin despite earning more. Directing at least some of the extra income toward your financial goals can help turn higher earnings into lasting progress.
 
-## Sell Something
+### Sell Something
 Turn a possession into cash. You might have a small amount to sell, through a yard sale or eBay.
 This won't directly affect your margin, since it's a one-time transaction, but it could indirectly affect it.
 For example, you could use the proceeds to reduce outstanding debt.
 
-You might need to sell a significant item, such as a boat, car or property.
-Boats, cars and property often include ongoing expenses, such as maintenance and insurance.
+You might need to sell a significant item, such as a boat, car, or property.
+Boats, cars, and property often include ongoing expenses, such as maintenance and insurance.
 These disappear when you sell the item, so unloading an asset with recurring costs directly widens your margin by helping you [spend less](#spend-less).
  
 Clean up your home. Remove the clutter.
