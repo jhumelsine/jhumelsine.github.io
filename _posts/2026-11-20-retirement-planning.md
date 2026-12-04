@@ -313,34 +313,35 @@ However, do not contribute to college funds until your retirement savings are we
 Your children will be able to get loans to go to college.
 For the most part, no one is going to lend you money to retire.
 
-# Automate
+## Automate
 Pay yourself first.
 
-Not only should funding your financial goals be a **need** in your spending plan, but it should be your first priority.
+Not only should funding your financial goals count as a **need** in your spending plan, but it should also be your first priority.
 One of the best ways to achieve this is to forget about it.
 
 Automate as much as you can.
-401(k) retirement plans in the United States do this.
+For example, 401(k) retirement plans in the United States do this.
 Contributions to your retirement plan happen automatically through payroll.
-Estimated taxes are withhold automatically in the US as well.
+Additionally, taxes are withheld automatically in the same way.
 
 Do the same when funding your other financial goals.
-Most financial institutions allow you to set up automatic payments and withdraws.
-Doing so will keep you on track without having to think about it or set up your own reminders.
+Most financial institutions allow you to set up automatic payments and transfers.
+Doing so keeps you on track without requiring constant attention or manual reminders.
 
-Then, just as we don't tend to think about withheld taxes as money for us to spend, try to think of our automated withdraws as money we don't have to spend.
-Ideally, what's left will be sufficient for your lifestyle, and a spending plan may no longer be needed.
+Then, just as we do not tend to think about withheld taxes as money for us to spend, try to think of our automated withdrawals as money we cannot access for everyday spending.
+Ideally, what is left will be sufficient for your lifestyle, and a formal spending plan may no longer be needed.
 
-I automate my bill paying as well, so that I don't have to worry about late fees.
+I automate my bill paying as well, so I do not have to worry about late fees.
 
 There is one caveat to automating everything.
-You run the risk of overdrawing the account that's the source for the automated payments, which will probably be a bank checking account
+You run the risk of overdrawing the account funding your automated payments, usually a bank checking account.
 Banks are notorious for charging overdraft fees.
 You can usually protect yourself by:
-* Connecting your savings account to your checking account, such that if the checking drops below $0, there will be an automatic transfer from savings to cover it.
-* Setting up a line of credit where the bank will led you the overdraft without the fee.
+- Connecting your savings account to your checking account so an automatic transfer from savings covers any shortfall when checking drops below $0.
+- Setting up an overdraft line of credit so the bank covers the shortfall without a flat overdraft fee.
 
-Banks won't set these up for you automatically.
-You'll have to set them up yourself, or direct bank personnel to set them up for you.
+Banks will not set these up for you automatically.
+You will need to enable them yourself or ask bank staff to set them up.
+
 # Summary
 TBD
