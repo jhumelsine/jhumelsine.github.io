@@ -182,46 +182,38 @@ For a software analogy, think of your emergency fund as a [Token Bucket Algorith
 Your regular income is the token refill rate, and your emergency fund is the bucket capacity that absorbs sudden bursts in expenses without dropping packets into high-interest debt.
 Once the bucket is full at your three-to-twelve-month target, excess tokens overflow into other goals, while a small steady trickle keeps the bucket topped off after minor bursts.
 
-## Eliminate Consumer Debt
-[Compound interst](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#time) can work for you, or it can work against you.
-It works against you when you take on debt.
+## Eliminate High-Interest Consumer Debt
+[Compound interest](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#time) can work for you, or it can work against you.
+It works against you when you carry high-interest consumer debt.
 
-Consumer debt is unsecured debt.
-That is, there's no collateral.
-As a result, consumer debt tends to charge high interest rates, since the lenders have limited recourse if you default.
-Credit card interest rate can often be 18% or higher because of the additional risk they take for the unsecured debt.
-That means that you'll need to pay $180 annually for each $1,000 of debt just to service the debt.
+High-interest consumer debt, such as credit cards and personal loans, is typically unsecured, meaning there is no collateral backing the loan.
+Because lenders have limited recourse if you default, they price that extra risk into steep interest rates.
+Credit card rates frequently reach 18% or higher, which costs you $180 a year in interest alone for every $1,000 of balance you carry.
 
-Eliminating consumer debt is one of the best investments you can make.
-Paying down an 18% credit card debt is the equivalent of investing in a completely safe investment with an 18% rate of return.
-A safe 18% investment does not exist.
+Eliminating consumer debt is one of the highest-return moves you can make. Paying down 18% credit card debt is equivalent to earning a guaranteed, tax-free 18% return.
+Because investment gains in a taxable account are reduced by taxes, you would need roughly a 22% to 25% pre-tax return just to match it, and a risk-free investment like that simply does not exist.
 
-Making minimum payments on debt should have already been in the **needs** of your spending plan.
-By eliminating consumer debt, the amount that had been dedicated to servicing your debt can become part of your margin to help achieve other goals.
-That $180 you were paying solely to service a $1,000 of debt is added to your margin once the $1,000 has been paid off.
+Minimum debt payments already sit in the **needs** category of your spending plan. Once you eliminate a consumer debt, every dollar previously locked into those minimum payments rolls directly into your margin to accelerate other goals.
+On a $1,000 balance at 18%, paying off the card frees up your entire monthly payment, including the $180 a year that used to disappear into interest alone.
 
-Once you've reached a minimum [emergency fund](#establish-an-emergency-fund), focus upon consumer debt.
-Consider all of your consumer debt, which will mostly be credit cards with an outstanding balance.
-Make the minimum payment for all cards, which should be part of your spending plan.
-Then chose and implement a strategy to pay off the debt on your cards one by one.
+Once you have built your starter [emergency fund](#establish-an-emergency-fund), shift your focus to consumer debt.
+List all of your unsecured consumer debts, such as credit card balances and personal loans. Continue making the minimum payment on every account as already budgeted in your **needs**, then choose a strategy and direct your available margin toward eliminating one balance at a time.
 
-There are two strategies for this:
-* [Debt Snowball Method](https://en.wikipedia.org/wiki/Debt_snowball_method) - Use your available margin to pay off the card with the smallest balance first. Once that debt is eliminated, its previous minimum payment adds to your margin. Use your adjusted margin to pay off the next smallest balance. Continue until all balances are paid off.
-* [Debt Avalanche Method](https://www.nerdwallet.com/finance/learn/what-is-a-debt-avalanche) - Use this method to pay off the card with the highest rate first. Then once it's paid off, focus upon the card with the next highest rate. Repeat until all cards are paid off.
+There are two common strategies for ordering your payoffs, and both roll each eliminated minimum payment into your margin for the next target:
+- [Debt Snowball Method](https://en.wikipedia.org/wiki/Debt_snowball_method): Direct your available margin toward the account with the smallest balance first. Once that balance reaches zero, add its freed minimum payment to your margin and target the next smallest balance until every debt is gone.
+- [Debt Avalanche Method](https://www.nerdwallet.com/finance/learn/what-is-a-debt-avalanche): Direct your available margin toward the account with the highest interest rate first. Once that balance reaches zero, roll its freed minimum payment into your margin and target the next highest rate until every debt is gone.
 
-Avalanche is the most efficient, since highest rates are paid down first, but Snowball provides more motivation, since progress is more visible as individually cards are retired more quickly.
-Ideally, the two methods align in that the debt with the smallest balance is also at the highest rate.
+The Avalanche method is mathematically optimal because eliminating the highest interest rates first minimizes total interest paid.
+The Snowball method, however, often provides stronger psychological momentum because retiring smaller accounts quickly gives you visible wins.
+Ideally, both methods align when your smallest balance also carries the highest interest rate.
+Either way, the best strategy is the one you stick with consistently until every balance reaches zero.
 
-I'm not advocating avoiding credit cards.
-I use my credit card all the time.
-It's convenient.
-It provides a level of protection.
-And I earn rewards.
+I am not advocating that you avoid credit cards altogether.
+I use mine for nearly all of my everyday purchases because they are convenient, offer strong fraud and purchase protection, and earn rewards.
 
-However, I pay my credit card debt in full each month.
-Do the same.
-Once consumer debt is eliminated, do not go back into credit card debt.
-Your spending plan and emergency fund should keep you out of credit card debt, but if it cannot, then you may need to remove credit cards from regular use until you have sufficient margin to pay off your credit cards each month.
+However, I pay my statement balance in full every single month. Do the same, and once you eliminate your consumer debt, treat carrying a balance as off-limits.
+Together, your spending plan and emergency fund should keep you from sliding back into debt.
+If they fall short, pause regular credit card use and switch to debit or cash until you have enough margin to pay off your balance in full every month.
 
 ### What about Non-Consumer Debt?
 The margin that most households have to work with is not unlimited.
