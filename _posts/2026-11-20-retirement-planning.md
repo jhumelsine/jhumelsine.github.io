@@ -270,25 +270,18 @@ Inside your account, a target-date index fund makes staying simple easy. It hand
 Do not try to time the market. Time in the market is what actually builds wealth. Investing consistently on a regular schedule smooths out your purchase prices over time via [Dollar Cost Averaging](https://en.wikipedia.org/wiki/Dollar-cost_averaging). When the stock market drops and gets volatile, do not panic or sell. You have decades to recover, and a target-date index fund already adjusts its risk exposure as you approach retirement.
 
 ## Save for Major Purchases
-A spending plan covers ongoing expenses, such as housing, taxes, insurance, entertainment, etc.
+A spending plan covers ongoing expenses such as housing, taxes, insurance, and entertainment.
 
-An emergency fund covers unexpected expenses, such as car or appliance repairs, loss of a job, etc.
+An emergency fund covers unexpected expenses such as car or appliance repairs or losing your job.
 
-What about one-off major purchases, such as automobiles, furniture, gifts and vacations?
-They don't fall into either category.
+What about one-off major purchases such as automobiles, furniture, gifts, and vacations?
+They do not fall into either category.
 
-In addition to an emergency fund category, create a major purchases category.
-Unlike an emergency fund, which you'd use for unexpected expenses, major purchase funds are for expected expenses both in terms of amount and time.
-For example, vacations tend to have a known date and budget.
+In addition to an emergency fund category, create a major purchases category. Unlike an emergency fund, which you use for unexpected expenses, major purchase funds cover expected expenses with a known cost and timeline. For example, vacations tend to have a known date and budget.
 
-Different major purchases will have different dates and budgets.
-Most families take at least one annual vacation; however, they probably don't purchase a new car annually.
+Different major purchases will have different dates and budgets. Most families take at least one annual vacation, but they probably do not buy a new car every year.
 
-Funding most major purchases will be in the **wants** category of spending plan, but some of them could be in the **needs** category too.
-Each major purchase can be its own line item, or you could have one generic **Major Purchases** category.
-It's a personal choice.
-A granular spending plan for major purchases allows you to tailor the monthly funding and investing options based upon each items timeline.
-For example, the annual vacation fund should mostly be in safe cash-equivalent investments; whereas, a car fund that's still five years away can take on a bit more risk, such as bonds, until getting closer to the time of purchases the car.
+Funding most major purchases will sit in the **wants** category of your spending plan, though some of them could belong in the **needs** category too. Each major purchase can be its own line item, or you can use one generic **Major Purchases** category. It is a personal choice. A granular spending plan for major purchases lets you tailor monthly funding and investing choices to each item's timeline. For example, an annual vacation fund should mostly sit in safe cash-equivalent investments, whereas a car fund that is still five years away can take on a bit more risk, such as bonds, until you get closer to buying the car.
 
 ## Consider a Home Purchase
 Renting is usually cheaper than a home in the short term.
