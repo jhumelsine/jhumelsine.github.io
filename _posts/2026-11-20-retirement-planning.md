@@ -236,33 +236,38 @@ There are endless debates over whether paying off a mortgage early is the optima
 Yet I have never met anyone who actually eliminated their mortgage early and regretted it, regardless of their interest rate.
 
 ## Invest for Retirement
-I'm finally to the point of plan to recommend funding your retirement.
-Retirement is the financial goal that will mostly likely require the largest amount.
-Fortunately, most people have three to four decades to work toward this goal if they start early.
+We have finally reached the point in the plan where you can direct your margin toward funding your retirement. Retirement is the financial goal that will most likely require the largest sum of money. Fortunately, if you start early, you have three to four decades of runway to build it.
 
-Therefore, I recommend investing in one's retirement a priority at the start of one's career.
-[Compound growth](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#time) will do most of the work for you, but you have to initiate it.
+Therefore, I recommend making retirement investing a priority right at the start of your career. [Compound growth](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#time) will do most of the work for you, but you have to initiate it.
 If [Anna or Billy](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#a-comparison-example) had continued an annual $1,000 contribution for 45 years, it would have accumulated to almost $800,000.
-An annual $1,000 contribution is roughly $2.75 per day.
-Almost everyone should be able to find that much margin in their spending plan.
-A ten-fold increase in contributions would yield a ten-fold increase in retirement too.
+An annual $1,000 contribution is roughly $2.75 per day, and almost everyone can find that much margin in their spending plan.
+Because the math scales linearly, a ten-fold increase to $10,000 a year would grow to nearly $8 million at retirement assuming their 10% annual return.
+Your performance will not match that exact figure, yet even with lower returns, a $10,000 annual contribution over three to four decades can still support a comfortable retirement.
 
-My point is to start, even if you can only manage $100 month.
+My point is to start, even if you can only manage $100 a month.
 This is not a **want**.
 This is a **need**.
-This is a contract that your current self is making with your future self.
+Think of it as a contract between your present self and your future self.
 Your future self will thank you for being so wise.
 
-Many recommend dedicating 10%-15% of your income to retirement.
-That's a big ask even if I agree with it.
+Many advisors recommend dedicating 10% to 15% of your income to retirement.
+Even though I agree with that target, hitting it right away is a big ask.
 
-10%-15% may be more than you can manage now.
-That's okay.
+10% to 15% may be more than you can manage right now.
+That is okay.
 Start with something.
-Then each time you receive a raise, dedicate a significant chunk of it to funding your retirement.
+Then whenever you receive a raise, put a meaningful share of it toward funding your retirement.
 
-You will be able to increase your retirement funding without having to take away from any other priorities in your spending plan.
-If you can increase your retirement funding by 1% to 2% per year, you'll reach the 10%-15% goal in 5 to 10 years.
+You can increase your retirement funding without taking away from any other priorities in your spending plan.
+If you raise your contribution rate by 1% to 2% each year, you will reach the 10% to 15% target in 5 to 10 years.
+
+Keep it simple and do not get fancy. For readers in the United States, start with an employer 401(k) and contribute enough to get the full company match from day one of your career if possible. Capturing that match is too valuable to leave on the table. Your contributions will be withdrawn automatically and deposited into your 401(k) account by the payroll department.
+
+I will cover retirement accounts in the United States, including tax rules and other account options, in a dedicated future blog post (TBD).
+
+Inside your account, a target-date index fund makes staying simple easy. It handles asset allocation on its own and shifts toward a more conservative mix as retirement gets closer. Automating your contributions keeps the habit running without relying on willpower, which I will cover more thoroughly in the upcoming section on automation.
+
+Do not try to time the market. Time in the market is what actually builds wealth. Investing consistently on a regular schedule smooths out your purchase prices over time via [Dollar Cost Averaging](https://en.wikipedia.org/wiki/Dollar-cost_averaging). When the stock market drops and gets volatile, do not panic or sell. You have decades to recover, and a target-date index fund already adjusts its risk exposure as you approach retirement.
 
 ## Save for Major Purchases
 A spending plan covers ongoing expenses, such as housing, taxes, insurance, entertainment, etc.
