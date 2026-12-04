@@ -1,5 +1,5 @@
 ---
-title: WORK IN PROGRESS – Retirement Planning
+title: DRAFT FOR REVIEW AND COMMENTS – Retirement Planning
 description: Put your financial toolbox to work in a clear plan for retirement, debt reduction, emergency reserves, and everyday goals.
 unlisted: true
 ---
@@ -20,8 +20,8 @@ The plan is built around the following financial principles:
 
 Developing a financial plan requires self-examination and may force you to make some tough choices.
 
-This isn't a _get rich quick_ scheme.
-It's a _slow and steady wins the race_ plan based on [your earning ability](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#you) and the power of [compound growth](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#time) over time.
+This isn't a ***get rich quick*** scheme.
+It's a ***slow and steady wins the race*** plan based on [your earning ability](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#you) and the power of [compound growth](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#time) over time.
 
 Advances in AI have prompted some people to question whether today's common-sense precautions will still matter in the future.
 
@@ -31,6 +31,7 @@ Maybe they're right. Maybe they're wrong.
 
 Before abandoning the financial practices that have served generations well, consider the wisdom of baseball legend [Mickey Mantle](https://en.wikipedia.org/wiki/Mickey_Mantle):
 [**_If I had known I was going to live this long, I'd have taken better care of myself!_**](https://www.baseball-almanac.com/quotes/quomant.shtml)
+
 Please take care of your financial self.
 
 **Disclaimer 1: Though I'm writing with a global audience in mind, my perspective is shaped by my experience with retirement planning in the United States. Even here, my experience won't be the same as everyone else's.**
@@ -39,6 +40,7 @@ Please take care of your financial self.
 
 # Preparation
 You may need to do a little homework before you can initiate [The Plan](#the-plan).
+Consider your [goals](#goals) and [spending](#live-beneath-your-means).
 
 ## Goals
 Retirement is the primary financial goal of this blog series, but it's not the only financial goal for most households.
@@ -58,6 +60,19 @@ Other financial goals include:
 Achieving one's goals is not necessarily an either/or situation or a sequential endeavor where only one goal is addressed at a time. A household can work toward multiple goals simultaneously, although some goals may have higher priority than others.
 Priorities also change over time.
 
+The plan may even contradict itself in a few places.
+For example, I list two top priorities:
+* [Establish an Emergency Fund](#establish-an-emergency-fund), especially until you reach a month of living expenses
+* [Invest for Retirement](#invest-for-retirement), especially if your employer offers a 401(k) match
+
+Both can't be your top priority.
+Plan specifics aren't as important as implementing a plan.
+Start with the Emergency Fund.
+Start with the Employer Match.
+Start with a bit of both.
+In the long run it doesn't matter.
+The most important aspect of the plan to start it.
+
 There may be times, such as during unemployment, unexpected medical expenses, or major home repairs, when funding lower priority goals may need to be reduced or suspended temporarily.
 
 ## Live Beneath Your Means
@@ -72,7 +87,7 @@ Ideally, your regular income will exceed your expenses without requiring signifi
 When you don't have sufficient margin, you have three options:
 * [Spend Less](#spend-less) - Reduce recurring expenses
 * [Earn More](#earn-more) - Increase recurring income
-* [Sell Something](#sell-something) - Generate additional cash, potentially reducing recurring expenses
+* [Sell Something](#sell-something) - Generate additional cash and potentially reducing recurring expenses
 
 ### Spend Less
 Track your expenses.
@@ -136,7 +151,7 @@ You have to spend time and money to clean, maintain and possibly insure these it
 Clutter doesn't just take up space—it pressures you into renting storage units or buying a bigger house than you actually need. Clear it out, and you remove the temptation to pay for extra square footage just to house things you never use.
 
 # The Plan
-Once you have defined your preliminary goals and established a positive cash flow margin, your next step is to assign every dollar of that surplus a job.
+Once you have defined your preliminary goals and established a positive cash flow margin, your next step is to assign every dollar of that surplus toward a goal.
 Uncommitted margin has a habit of disappearing into everyday spending.
 By dedicating your margin to specific goals, those contributions become concrete line items in your spending plan, which will evolve over time as you complete old goals and take on new ones.
 
@@ -151,7 +166,7 @@ Goals coming up soon need lower volatility to protect what you have saved, while
 This applies even when you are funding different goals at the same time.
 
 For example, you might be saving for an annual vacation, a middle-schooler's college fund, and retirement at the same time.
-Each of these goals carries a different level of risk:
+Each of these goals can tolerate a different level of risk:
 - **Vacation fund:** Held in a high-yield savings account, since you will need the cash in months.
 - **College fund:** Invested in a mix of stocks and bonds, since the tuition bills are several years away.
 - **Retirement fund:** Invested primarily in stocks, since you will not touch the money for decades.
@@ -162,7 +177,7 @@ A sudden car repair, a broken appliance, or a layoff can derail your finances be
 Building an emergency fund gives you a financial buffer to absorb these shocks without going into debt.
 
 Keep this reserve in a liquid, low-risk [savings account](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#savings-account) or [money market account](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#money-market-account) separate from your everyday checking account.
-It exists strictly for true financial shocks, such as medical emergencies, major home or auto repairs, or a period of unemployment. Never tap it for regular bills, gifts, vacations, weddings, or other planned expenses.
+It exists strictly for true financial shocks, such as medical emergencies, major home or auto repairs, or a period of unemployment. Never use it for regular bills, gifts, vacations, weddings, or other planned expenses.
 
 Opinions on how much to reserve in an emergency fund vary, though a standard baseline is three to six months of essential living expenses.
 Households with a single income, dependents, or variable compensation often aim higher, pushing their target closer to nine or twelve months.
@@ -226,7 +241,7 @@ Most households operate with a finite margin, so every dollar directed toward on
 Other common debts, such as mortgages, federal student loans, or low-APR auto loans, typically carry much lower interest rates than credit cards.
 When borrowing rates are low, it often makes more financial sense to make your regular scheduled payments rather than rushing to pay the balance off early, freeing your margin to invest for higher expected returns.
 
-Each case needs to be evaluated on its own math. Years ago, I had about $30,000 remaining on my mortgage at a 6% interest rate while my extra cash sat in a money market fund earning roughly 1%.
+Each case needs to be evaluated on its own math. Years ago, I had about $30,000 remaining on my home mortgage at a 6% interest rate while my extra cash sat in a money market fund earning roughly 1%.
 Since the money was not needed for my emergency fund, trading a 1% taxable yield for a guaranteed 6% return was an easy decision, so I used that fund to pay off the remaining balance over a six-month period.
 
 By contrast, many homeowners a few years ago locked in mortgages at 3% or less.
@@ -270,9 +285,9 @@ Keep it simple and do not get fancy. For readers in the United States, start wit
 
 I will cover retirement accounts in the United States, including tax rules and other account options, in a dedicated future blog post (TBD).
 
-Inside your account, a target-date index fund makes staying simple easy. It handles asset allocation on its own and shifts toward a more conservative mix as retirement gets closer. Automating your contributions keeps the habit running without relying on willpower, which I will cover more thoroughly in the upcoming section on automation.
+Inside your account, a [target-date index fund](https://en.wikipedia.org/wiki/Target_date_fund) makes investing east. It handles [asset allocation](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#asset-allocation) on its own and shifts toward a more conservative mix as retirement gets closer. Automating your contributions keeps the habit running without relying on willpower, which I will cover more thoroughly in the upcoming section on [automation](#automate).
 
-Do not try to time the market. Time in the market is what actually builds wealth. Investing consistently on a regular schedule smooths out your purchase prices over time via [Dollar Cost Averaging](https://en.wikipedia.org/wiki/Dollar-cost_averaging). When the stock market drops and gets volatile, do not panic or sell. You have decades to recover, and a target-date index fund already adjusts its risk exposure as you approach retirement.
+Do not try to time the market. Time in the market is what actually builds wealth. Investing consistently on a regular schedule smooths out your purchase prices over time via [Dollar Cost Averaging](https://en.wikipedia.org/wiki/Dollar-cost_averaging). When the stock market drops and gets volatile, do not panic or sell. You have decades to recover, and asset allocation, which a target-date index fund already do, adjusts risk exposure as you approach retirement.
 
 ## Save for Major Purchases
 A spending plan covers ongoing expenses such as housing, taxes, insurance, and entertainment.
