@@ -215,24 +215,25 @@ However, I pay my statement balance in full every single month. Do the same, and
 Together, your spending plan and emergency fund should keep you from sliding back into debt.
 If they fall short, pause regular credit card use and switch to debit or cash until you have enough margin to pay off your balance in full every month.
 
-### What about Non-Consumer Debt?
-The margin that most households have to work with is not unlimited.
-Dedicating funds to one goal means that there's fewer funds for other goals.
-Retiring credit card debt might limit what you can do to fund other goals.
-However, retiring credit card debt is a no-brainer, since the interest rates are so high.
+### What About Low-Interest Debt?
+Most households operate with a finite margin, so every dollar directed toward one goal is a dollar unavailable for another. Paying off high-interest credit card debt temporarily limits what you can put toward other priorities, yet it remains an easy decision because those rates are so punishing.
 
-Some debt isn't consumer debt, such as mortgages or student loan debt.
-Their rates tend to be much lower than credit card debt.
-It may make more sense to service this debt than to pay it off.
+Other common debts, such as mortgages, federal student loans, or low-APR auto loans, typically carry much lower interest rates than credit cards.
+When borrowing rates are low, it often makes more financial sense to make your regular scheduled payments rather than rushing to pay the balance off early, freeing your margin to invest for higher expected returns.
 
-Each case will need to be evaluated individually.
-Years ago, I had about $30,000 of debt remaining on my mortgage.
-My rate was 6%.
-I was getting about 1% in a money market fund.
-I decided that using the money market fund to pay off the mortgage was worth it, which I did over a six month period.
+Each case needs to be evaluated on its own math. Years ago, I had about $30,000 remaining on my mortgage at a 6% interest rate while my extra cash sat in a money market fund earning roughly 1%.
+Since the money was not needed for my emergency fund, trading a 1% taxable yield for a guaranteed 6% return was an easy decision, so I used that fund to pay off the remaining balance over a six-month period.
 
-Several years ago, new homeowners were able to get mortgages at 3% or even less.
-If I had a 3% mortgage, I think I would hold onto it and not pay it off early.
+By contrast, many homeowners a few years ago locked in mortgages at 3% or less.
+If I held a 3% mortgage, I would keep making the regular scheduled payments rather than paying it off early, since even conservative cash yields or long-term investments can out-earn that borrowing cost.
+From a pure math standpoint, the decision comes down to comparing your loan's interest rate against the after-tax return your margin can reliably earn elsewhere.
+
+Still paying off my mortgage early was more than just a spreadsheet calculation.
+There is a genuine peace of mind that comes with being completely debt-free, and it is difficult to fully appreciate until you experience it firsthand.
+Eliminating that monthly payment permanently shrinks your required **needs**, giving you both extra margin and greater freedom in your career and life.
+
+There are endless debates over whether paying off a mortgage early is the optimal financial move.
+Yet I have never met anyone who actually eliminated their mortgage early and regretted it, regardless of their interest rate.
 
 ## Invest for Retirement
 I'm finally to the point of plan to recommend funding your retirement.
