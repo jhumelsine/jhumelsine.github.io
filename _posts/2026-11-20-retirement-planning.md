@@ -349,4 +349,13 @@ Banks will not set these up for you automatically.
 You will need to enable them yourself or ask bank staff to set them up.
 
 # Summary
-TBD
+Building a strong financial future does not require complex strategies or lucky market timing.
+It comes down to a straightforward, repeatable system:
+
+- Define your short- and long-term goals.
+- Live beneath your means to generate a positive cash flow margin.
+- Build an emergency fund and eliminate high-interest debt to protect your downside.
+- Invest consistently for retirement and fund your other goals based on their time horizons.
+- Automate your savings, investments, and bills so progress happens without relying on willpower.
+
+Start where you are, adjust your spending plan as your life evolves, and let time and compound growth do the heavy lifting.
