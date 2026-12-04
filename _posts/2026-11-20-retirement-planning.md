@@ -1,6 +1,6 @@
 ---
 title: WORK IN PROGRESS – Retirement Planning
-description: TBD
+description: Put your financial toolbox to work in a clear plan for retirement, debt reduction, emergency reserves, and everyday goals.
 unlisted: true
 ---
 # Introduction
