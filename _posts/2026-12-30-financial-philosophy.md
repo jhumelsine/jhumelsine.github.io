@@ -4,34 +4,9 @@ description: TBD
 unlisted: true
 ---
 
-# Upcoming blogs in the series
-* Financial Philosophy
-* Time in Retirement as in ikigai
-* US Retirement accounts
-* Financial math
+# Introduction
 
-# Spend Less -- Follow up for next blog.
-For a month, record every purchase you make, even that stick of gum at the checkout counter. Don’t record an ATM withdrawal as a purchase, unless there’s an ATM fee, but do record what you buy with that money.
- 
-After the period is over, group like purchases into similar categories, such as dining out, utilities, entertainment, etc.
- 
-Next, analyze your spending to determine if it meets your goals. Make adjustments based upon this analysis and this will become the basis for your spending plan.
-
-A spending plan might look like this:
-* Taxes - The government often takes its cut first. We live off our net income, not our gross income
-* Goals - Saving for retirement, a house, or college
-* Bills - We pay the mortgage, insurance and the utilities
-* Food and other necessities
-* Fun / entertainment
-
-I prefer the term _spending plan_ rather than _budget_, even if they are similar.
-The former focuses upon your spending priorities.
-The latter focuses upon restrictions.
-
-A spending plan forces you to make a conscious effort to direct your income where you choose for it to go.
-
-Spending less is the quickest action to implement, but one of the toughest to maintain. Cutting spending is like going on a diet: it takes willpower, because you need to change old habits.
-
+# The Latte Factor
 People who overspend may suffer from thoughtless spending.
 Author [David Bach](https://en.wikipedia.org/wiki/David_Bach_(author)) coined the term [Latte Factor](https://www.becomingminimalist.com/latte-factor/) about 25 years ago.
 Bach coined the term based upon a conversation he had with a woman at a seminar.
@@ -124,7 +99,7 @@ Ask friends for references. Interview several planners. Ask for their investment
 ## Somewhere in between
 Many large investment houses, such as Vanguard and Fidelity will offer some degree of advice over the phone. They can’t offer personalized advice, but they can offer specific advice about various investment vehicles. This is like getting therapy by calling “Dr. Phil” rather than seeing a visiting a dedicated therapist.
 
-# Setting the Stage
+# The Plan Inspiration
 Here are some specific plans:
 * [Crown Financial](https://www.crown.org/) created a [Money Map](https://www.crown.org/money-map-download/) which is a Christian aligned seven-step guide to debt-free financial freedom. Here's a [good one-page summary](https://i.pinimg.com/originals/cf/15/56/cf155699cac07b4477468cd800ccbe53.jpg)
 * [Dave Ramsey](https://en.wikipedia.org/wiki/Dave_Ramsey) has his own faith aligned [Seven Baby Steps](https://www.ramseysolutions.com/dave-ramsey-7-baby-steps) program, where each successive step is achievable once the previous step is reached with the final step being wealth building and altruism. I don't agree with everything that comes out of Dave Ramsey's mouth, but this plan is reasonable.
@@ -133,8 +108,7 @@ Here are some specific plans:
 Even though resources span the religious/secular spectrum, their recommendations tend to mirror one another.
 There is some variation and the order varies slightly, but these are minor differences compared to their shared similarties.
 
-Here's my distillation of these shared plans
-
+My plan is a distillation of these shared plans
 
 # Tale as Old as Time
 Though financial instruments have emerged and have created new investment options, the foundations of personal and household finance go back for millennia.
@@ -233,16 +207,7 @@ Windfalls come in several forms:
 
 Continued from previous blog ...
 
-## Financial Planner
-
-## Plan
-
-# Ikigai
-
 # Summary
-TBD
-
-# References
 TBD
 
 # Notes
@@ -256,26 +221,10 @@ Go to Hell Money. ... And the Horse you rode in on money. Golden Handcuffs. Once
 
 Consider life and disability insurance. You are money making machine.
 
-Paying off house example. It depends upon your mortgage rate and the economy as a whole.
-Use extremes of 0% and 100%.
-The loan could be cheap money.
-The payment will represent less purchasing power in the future.
-I never met anyone who regretted paying off a mortgage early even if it wasn't the best financial move.
-Being debt free is glorious.
-
-Do what you want to do, not what you have to do.
-
-Get a part-time job, but consider the consequences. You won’t have as much freedom.
-
-Volunteer. You have much more freedom. You don’t have to show up. What are they going to do? Fire you!?
-
 https://finance.yahoo.com/personal-finance/banking/article/how-many-millionaires-in-america-205846046.html
 
 Walking into the corn field https://www.youtube.com/watch?v=TRvJiVVVpuk
 
-Goals
-
-Escheat
+Escheat - Planet Money article.
 
 Medical
-Reference my church finance stuff, but don't link to it. There's good structure there.
