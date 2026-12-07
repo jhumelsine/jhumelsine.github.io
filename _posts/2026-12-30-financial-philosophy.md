@@ -50,6 +50,29 @@ There is some variation and the order varies slightly, but these are minor diffe
 
 My plan is a distillation of these shared plans.
 
+# Tale as Old as Time
+Though Financial instruments have emerged and have created new investment opportunities, the foundations of personal and household finance go back for millennia.
+The plans listed above that inspired my plans are contemporary, but their advice reaches back to many past generations.
+
+[_The Richest Man in Babylon_](https://en.wikipedia.org/wiki/The_Richest_Man_in_Babylon), first published in 1926, describes the path to wealth as revealed in a set of four thousand year old proverbs from the fictional character, Arkad, an ancient scribe, who became the richest man in Babylon.
+
+It includes sage advice such as:
+* _For every ten coins thou placest within thy purse take out for use but nine. Thy purse will start to fatten at once and its increasing weight will feel good in thy hand and bring satisfaction to thy soul._
+* _The earnings it will make shall build your fortunes ... Learn to make your treasure work for you. Make it your slave. Make its children and its children's children work for you._ That 
+
+This advice was author [George Samuel Clason's](https://en.wikipedia.org/wiki/George_Samuel_Clason) stylized version of [Live Beneath Your Means](https://jhumelsine.github.io/2026/12/11/retirement-planning.html#live-beneath-your-means) and the [Power of Compound Interest](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#time).
+
+Clason imagined wealth management in the ancient world, but we don't need to fictionalize financial management in the ancient world.
+Many [religious texts](https://www.google.com/search?q=List+the+personal+and+household+financial+advice+contained+with+the+religious+texts+of+the+world) contain passages relating to personal and household financial management.
+
+Most modern financial principles can trace their origins back to these texts.
+This summary highlights a few financial principals from those texts:
+* **Debt Avoidance & Fair Lending:** Minimize borrowing to preserve personal freedom, avoid predatory high-interest lending, and prefer risk-sharing partnerships over pure debt.
+* **Ethical Wealth Creation:** Earn a living honestly without exploiting workers, use accurate trade measures, pay laborers immediately, and reject fast, deceptive wealth schemes.
+* **Systematic Income Allocation:** Live below your means and structurally divide income into fixed buckets for daily expenses, business reinvestment, and emergency reserves.
+* **Structured Generosity:** Automate charitable giving using fixed percentages (typically 2.5% to 20%) to support the vulnerable while preserving their dignity.
+* **Stewardship Mindset:** Prioritize contentment over endless accumulation, viewing money as a temporary resource to be managed responsibly for family and social good.
+
 ++++++++++++++++++++++++++++++++++++++++++++
 
 # The Latte Factor
@@ -144,28 +167,6 @@ Ask friends for references. Interview several planners. Ask for their investment
  
 ## Somewhere in between
 Many large investment houses, such as Vanguard and Fidelity will offer some degree of advice over the phone. They can’t offer personalized advice, but they can offer specific advice about various investment vehicles. This is like getting therapy by calling “Dr. Phil” rather than seeing a visiting a dedicated therapist.
-
-# Tale as Old as Time
-Though financial instruments have emerged and have created new investment options, the foundations of personal and household finance go back for millennia.
-
-[_The Richest Man in Babylon_](https://en.wikipedia.org/wiki/The_Richest_Man_in_Babylon), first published in 1926, describes the path to wealth as revealed in a set of four thousand year old proverbs from the fictional character, Arkad, an ancient scribe, who became the richest man in Babylon.
-
-It includes sage advice such as:
-* _For every ten coins thou placest within thy purse take out for use but nine. Thy purse will start to fatten at once and its increasing weight will feel good in thy hand and bring satisfaction to thy soul._
-* _The earnings it will make shall build your fortunes ... Learn to make your treasure work for you. Make it your slave. Make its children and its children's children work for you._
-
-This advice was author [George Samuel Clason's](https://en.wikipedia.org/wiki/George_Samuel_Clason) stylized version of [Live Beneath Your Means](#you) and the [Power of Compound Interest](#time).
-
-Clason imagined wealth management in the ancient world, but we don't need to.
-Many [religious texts](https://www.google.com/search?q=List+the+personal+and+household+financial+advice+contained+with+the+religious+texts+of+the+world) contain passages relating to personal and household financial management.
-
-Most modern financial principles can trace their origins back to these texts.
-This summary highlights a few financial principals from those texts:
-* **Debt Avoidance & Fair Lending:** Minimize borrowing to preserve personal freedom, avoid predatory high-interest lending, and prefer risk-sharing partnerships over pure debt.
-* **Ethical Wealth Creation:** Earn a living honestly without exploiting workers, use accurate trade measures, pay laborers immediately, and reject fast, deceptive wealth schemes.
-* **Systematic Income Allocation:** Live below your means and structurally divide income into fixed buckets for daily expenses, business reinvestment, and emergency reserves.
-* **Structured Generosity:** Automate charitable giving using fixed percentages (typically 2.5% to 20%) to support the vulnerable while preserving their dignity.
-* **Stewardship Mindset:** Prioritize contentment over endless accumulation, viewing money as a temporary resource to be managed responsibly for family and social good.
 
 # Fear and Greed
 The two primary emotions with money are **fear** and **greed**.
