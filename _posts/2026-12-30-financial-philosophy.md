@@ -14,6 +14,8 @@ It will provide some of the **Why** with a few of my other opinions about person
 
 This blog entry will be more of a hodge-podge collection of ideas without necessarily a core theme.
 View it as a set of small essays.
+Almost every idea is something I learned elsewhere.
+Very few, if any, are my original ideas.
 
 I suspect this may make modifications to this page in the future as I learn more and my opinions change.
 
