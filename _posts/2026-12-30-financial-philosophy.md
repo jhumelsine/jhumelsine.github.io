@@ -143,34 +143,36 @@ Schedule game night with friends where you buy a few sodas or beer, order a pizz
 This doesn't mean that you never indulge yourself.
 Just don't do it as frequently, especially if you have a tight spending plan.
 
-++++++++++++++++++++++++++++++++++++++++++++
-
 # Form a Team
 Designing and executing a financial plan is something we rarely do on our own.
+It's good to have a team.
 
-## Family
-TBD
+## Parents
+You're parents have several more decades of experience than you do.
+If they were financially successful, then they will be a great resource even if only as consultants to bounce ideas off of.
 
-### Parents
-TBD
-
-### Spouse
-If you’re in a committed relationship, you and your partner need to work as a team. This doesn’t mean that each partner is expected to produce 50% of the household income no pay 50% of the household expenses. Your household may live off of one income. One of you may have a head for numbers and the other not quite so.
+## Spouse
+If you’re in a committed relationship, you and your partner need to work as a team. This doesn’t mean that each partner is expected to produce 50% of the household income nor pay 50% of the household expenses. Your household may live off of one income. One of you may have a head for numbers and the other not.
  
 Regardless, you need to be equally yoked in your responsibility toward the management of the money in your household. Don’t pull against each other financially. This isn’t a case of my money or your money. It’s not even our money. It’s our family's money.
  
 There are many ways for couples to manage their household finances as a team.
  
 Schedule regular “money dates” to discuss household finances and goals. Your goals should be consistent regardless of how each person contributes toward those goals. At the beginning these money dates should be weekly, as the household finances progress, they can be more sporadic.
+
+Make sure your level of risk tolerance is in agreement.
+One person may be able to sleep soundly with a certain level of risk, while their partner is too nervous to even fall asleep.
+If your investment risk is too high for either of you to sleep through the night, then avoid that level of risk.
+It's not worth the stress.
  
-In these meetings, clarify goals and monitor your progress in obtaining them. As goals, or even sub goals are met, celebrate the progress. Go out on a real date. Take a walk on the boardwalk. Just make sure you acknowledge your progress.
+In these meetings, clarify goals and monitor your progress in obtaining them. As goals, or even sub goals are met, celebrate the progress. Go out on a date. Take a walk in a park. Just make sure you acknowledge your progress.
  
 As for day to day finances, for some families, a common account works. For others separate accounts work. For some there’s a common account for major household purchases and smaller separate accounts for personal purchases.
  
 There is no one perfect way to do this. Every family may be different. What’s important is that everyone in the family is sharing the same vision and each agrees with the approach taken.
 
 ## Doing your own thing
-Many people really enjoy personal financial planning. It’s a hobby. Go into a bookstore or library and look at the personal finance magazine rack or visit the personal finance book section. There are dozens of magazines and hundreds of books on the subject. There are several cable channels and an uncountable number of podcasts dedicated to personal finance too.
+Many people enjoy personal financial planning. It’s a hobby. Go into a bookstore or library and look at the personal finance magazine rack or visit the personal finance book section. There are dozens of magazines and hundreds of books on the subject. There are several cable channels and an uncountable number of podcasts dedicated to personal finance too.
  
 Before subscribing to too many magazines or buying too many books, visit your public library. They should have several personal finance publications. Go in the stacks to section 322.024. There should be dozens of personal finance books on the shelves.
  
@@ -190,16 +192,10 @@ The two most important characteristics of a financial planner are:
 * You need to trust your planner.
 * Your planner has to share your same core values.
  
-Ask friends for references. Interview several planners. Ask for their investment philosophy. Ask how they are paid, which varies depending upon the type of planner. Ask about their training. Ask for references from their clients. Ask how they are compensated.
+Ask friends for references. Interview several planners. Ask for their investment philosophy. Ask how they are compensated, which varies depending upon the type of planner. Ask about their training. Ask for references from their clients.
  
-## Somewhere in between
+## Somewhere in Between
 Many large investment houses, such as Vanguard and Fidelity will offer some degree of advice over the phone. They can’t offer personalized advice, but they can offer specific advice about various investment vehicles. This is like getting therapy by calling “Dr. Phil” rather than seeing a visiting a dedicated therapist.
-
-# Summary
-TBD
-
-# References
-TBD
 
 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
