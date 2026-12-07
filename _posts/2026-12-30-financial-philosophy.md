@@ -23,6 +23,18 @@ I suspect this may make modifications to this page in the future as I learn more
 
 **Disclaimer 2: I'm not a financial advisor. The information presented here reflects my personal opinions and experiences and is intended for educational purposes only. It should not be considered financial, investment, or tax advice. Readers should use this information as a starting point for their own research and consult qualified professionals before making financial decisions.**
 
+# Retirement Pillars
+Retirement is supported by several pillars, often called the [_Retirement Stool_](https://www.investopedia.com/ask/answers/09/three-legged-stool-retirement.asp) consistenting of:
+* Employer Pension
+* Government Pension
+* Personal Saving and Investing
+
+The Retirement Stool is an antiquated model that doesn't apply to most current workers.
+Employer Pensions are mostly a thing of the past, except for certain sectors, such as public service jobs.
+Government Pensions, such as [Social Security](https://en.wikipedia.org/wiki/Social_Security_(United_States)) in the United States, are at risk of insolvency due to shifting demographics.
+That is the population is getting older, and we don't have as many younger employers to subsidize pensions for retired seniors.
+
+The only pillar in control for most people is Personal Saving and Investing, which is why I focused upon this in [Retirement Planning](https://jhumelsine.github.io/2026/12/11/retirement-planning.html).
 
 ++++++++++++++++++++++++++++++++++++++++++++
 
@@ -152,20 +164,6 @@ This summary highlights a few financial principals from those texts:
 * **Structured Generosity:** Automate charitable giving using fixed percentages (typically 2.5% to 20%) to support the vulnerable while preserving their dignity.
 * **Stewardship Mindset:** Prioritize contentment over endless accumulation, viewing money as a temporary resource to be managed responsibly for family and social good.
 
-# Retirement Pillars
-Retirement is supported by several pillars, often called the [_Retirement Stool_](https://www.investopedia.com/ask/answers/09/three-legged-stool-retirement.asp) consistenting of:
-* Employer Pension
-* Government Pension
-* Personal Saving and Investing
-
-The Retirement Stool is an antiquated model that doesn't apply to most current workers.
-Employer Pensions are mostly a thing of the past, except for certain sectors, such as public service jobs.
-Government Pensions, such as [Social Security](https://en.wikipedia.org/wiki/Social_Security_(United_States)) in the United States, are at risk of insolvency due to shifting demographics.
-That is the population is getting older, and we don't have as many younger employers to subsidize pensions for retired seniors.
-
-The only pillar in control for most people is Personal Saving and Investing.
-This will be the only aspect of retirement plan that I'll focus on in the rest of the blog.
-
 # Fear and Greed
 The two primary emotions with money are **fear** and **greed**.
 They feel different, yet when I try to define them with respect to money, I keep coming back to the same definition for each:
@@ -224,11 +222,6 @@ Windfalls come in several forms:
 * Gambling - I lump several categories into this: Online Gambling, Prediction Markets, Day Trading, Futures/Options, Cryptocurrencies, etc. There may be some upside for these, but I suspect that most participants lose money. Much like the lottery, if it's too alluring to ignore, treat it as entertainment, set aside a fixed budget of money to play with and have fun. Good luck to you.
 * Stock Options - Yes, there are big winners here too, but don't count on it. I joined a pre-IPO start up in 2000. My options, when vested, had a conservative value of $8M-US when compared with our public competition. Then the dot-com bubble burst. Our post-IPO start up imploded a few years later. My vested options netted a total profit of about $21.22-US. I tried not to blow it all on a yacht.
 * Inheritance - Yes, there are those who inherit substantial sums of money. Trillions of US dollars will be transferred from the older generations to younger generations through the [Great Wealth Transfer](https://en.wikipedia.org/wiki/Great_Wealth_Transfer) in the next two decades. However, inheritance is not equally distributed nor can you determine when you receive it. Your best bet for a significant inheritance is to choose your parents wisely.
-
-Continued from previous blog ...
-
-# Summary
-TBD
 
 # Notes
 Describe the financial services commercial with the foreign car garage and chasing the dream.
