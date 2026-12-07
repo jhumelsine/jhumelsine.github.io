@@ -36,6 +36,20 @@ That is the population is getting older, and we don't have as many younger emplo
 
 The only pillar in control for most people is Personal Saving and Investing, which is why I focused upon this in [Retirement Planning](https://jhumelsine.github.io/2026/12/11/retirement-planning.html).
 
+# The Plan Inspiration
+The steps in my [Retirement Plan](https://jhumelsine.github.io/2026/12/11/retirement-planning.html) are not my original ideas.
+They are a mashup of other plans I've seen before.
+
+Here are some specific plans from which I drew inspiration:
+* [Crown Financial](https://www.crown.org/) created a [Money Map](https://www.crown.org/money-map-download/) which is a Christian aligned seven-step guide to debt-free financial freedom. Here's a [good one-page summary](https://i.pinimg.com/originals/cf/15/56/cf155699cac07b4477468cd800ccbe53.jpg)
+* [Dave Ramsey](https://en.wikipedia.org/wiki/Dave_Ramsey) has his own faith aligned [Seven Baby Steps](https://www.ramseysolutions.com/dave-ramsey-7-baby-steps) program, where each successive step is achievable once the previous step is reached with the final step being wealth building and altruism. I don't agree with everything that comes out of Dave Ramsey's mouth, but this plan is reasonable.
+* [David Bach](https://en.wikipedia.org/wiki/David_Bach_(author)) presented his secular personal financial plan in [_The Automatic Millionaire_](https://blog.12min.com/the-automatic-millionaire-summary/). I think he should have titled his book _The Automated Millionaire_. One doesn't become an millionaire automatically with his plan. One moves toward becoming a millionaire slowly with an automated process that basically runs on auto pilot.
+
+Even though resources span the religious/secular spectrum, their recommendations tend to mirror one another.
+There is some variation and the order varies slightly, but these are minor differences compared to their shared similarties.
+
+My plan is a distillation of these shared plans.
+
 ++++++++++++++++++++++++++++++++++++++++++++
 
 # The Latte Factor
@@ -130,17 +144,6 @@ Ask friends for references. Interview several planners. Ask for their investment
  
 ## Somewhere in between
 Many large investment houses, such as Vanguard and Fidelity will offer some degree of advice over the phone. They can’t offer personalized advice, but they can offer specific advice about various investment vehicles. This is like getting therapy by calling “Dr. Phil” rather than seeing a visiting a dedicated therapist.
-
-# The Plan Inspiration
-Here are some specific plans:
-* [Crown Financial](https://www.crown.org/) created a [Money Map](https://www.crown.org/money-map-download/) which is a Christian aligned seven-step guide to debt-free financial freedom. Here's a [good one-page summary](https://i.pinimg.com/originals/cf/15/56/cf155699cac07b4477468cd800ccbe53.jpg)
-* [Dave Ramsey](https://en.wikipedia.org/wiki/Dave_Ramsey) has his own faith aligned [Seven Baby Steps](https://www.ramseysolutions.com/dave-ramsey-7-baby-steps) program, where each successive step is achievable once the previous step is reached with the final step being wealth building and altruism. I don't agree with everything that comes out of Dave Ramsey's mouth, but this plan is reasonable.
-* [David Bach](https://en.wikipedia.org/wiki/David_Bach_(author)) presented his secular personal financial plan in [_The Automatic Millionaire_](https://blog.12min.com/the-automatic-millionaire-summary/). I think he should have titled his book _The Automated Millionaire_. One doesn't become an millionaire automatically with his plan. One moves toward becoming a millionaire slowly with an automated process that basically runs on auto pilot.
-
-Even though resources span the religious/secular spectrum, their recommendations tend to mirror one another.
-There is some variation and the order varies slightly, but these are minor differences compared to their shared similarties.
-
-My plan is a distillation of these shared plans
 
 # Tale as Old as Time
 Though financial instruments have emerged and have created new investment options, the foundations of personal and household finance go back for millennia.
