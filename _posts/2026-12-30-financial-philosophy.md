@@ -97,27 +97,28 @@ Any amount will do.
 Don't give because of what you can do for the charity.
 Give because of what being altruistic can do for you.
 
-++++++++++++++++++++++++++++++++++++++++++++
-
 # The Latte Factor
 People who overspend may suffer from thoughtless spending.
 Author [David Bach](https://en.wikipedia.org/wiki/David_Bach_(author)) coined the term [Latte Factor](https://www.becomingminimalist.com/latte-factor/) about 25 years ago.
 Bach coined the term based upon a conversation he had with a woman at a seminar.
 She complained that she didn't have any margin to fund her retirement.
-In his brief interaction with her, she revealed that she stopped for coffee before work almost every morning on the way to work and usually picked up a muffin too. A coworker was with her and chimed in that she purchased another one during their mid-morning coffee break. Bach did a little back-of-the-envelop math and quickly showed her drinking habit consuming her potential margin.
+In his brief interaction with her, she revealed that she stopped for coffee before work almost every morning on the way to work and usually picked up a muffin or snack too.
+A coworker was with her and chimed in that she purchased another one during their mid-morning coffee break.
+Bach did a little back-of-the-envelop math and quickly showed her coffee habit consuming her potential margin.
+**The Latte Factor** was born.
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/STARBUCKS_COFFEE_Tottori.jpg" alt="Starbucks Drive Thru" title="Image Source: https://commons.wikimedia.org/wiki/File:STARBUCKS_COFFEE_Tottori.jpg" width = "40%" align="right" style="padding: 20px;">
 
 There's almost always a line in the Starbucks Drive Thru near my house. That doesn't include the customers who are inside.
-Starbucks advertises their lattes from about $5 to $7 depending upon size and preparation. Let's set an average of $6 per latte.
+Starbucks advertises their lattes at about $5 to $7 depending upon size and preparation. Let's set an average of $6 per latte.
 
 Let's assume that someone treats themselves three times per week 50 weeks per year. That's __$6 * 3 * 50__ or __$900__ annually.
 Remember that [Anna and Billy](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#a-comparison-example) contributed $1,000 annually into their retirement plans in sequence throughout their careers. Let's assume they had a third sibling who contributed $1,000 annually throughout their entire career. That sibling would have $790,795 at retirement.
 
 Latte Factor has become a bit cliché, and many complain that he's blaming the victim.
 Critics say that a daily latte isn't the problem.
-The problem, they say, is expenses outpacing income.
-Housing, food and transportation has increased.
+The problem, they say, is that expenses are outpacing income.
+Housing, food and transportation are growing.
 Student loans are greater.
 Raises barely keep up with inflation.
 
@@ -127,7 +128,7 @@ Spending less may be more challenging than it was a quarter of a century ago.
 
 But I think the critics overlook one aspect of Bach's argument.
 We may not have much control over some of our expenses, such as housing, transportation, insurance, and taxes.
-Bach's Latte Factor focuses on expenses that we do have some control and flexibility.
+Bach's Latte Factor focuses on expenses for which we do have some control and flexibility.
 
 Thoughtless spending isn't just coffee.
 It can be any regular relatively small purchase that adds up over time, such as smoking, lottery tickets, multiple streaming service subscriptions, the gym membership that's never used, etc.
@@ -141,6 +142,8 @@ Schedule game night with friends where you buy a few sodas or beer, order a pizz
 
 This doesn't mean that you never indulge yourself.
 Just don't do it as frequently, especially if you have a tight spending plan.
+
+++++++++++++++++++++++++++++++++++++++++++++
 
 # Form a Team
 Designing and executing a financial plan is something we rarely do on our own.
