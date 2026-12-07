@@ -73,6 +73,30 @@ This summary highlights a few financial principals from those texts:
 * **Structured Generosity:** Automate charitable giving using fixed percentages (typically 2.5% to 20%) to support the vulnerable while preserving their dignity.
 * **Stewardship Mindset:** Prioritize contentment over endless accumulation, viewing money as a temporary resource to be managed responsibly for family and social good.
 
+# Fear and Greed
+The two primary emotions with money are **fear** and **greed**.
+They feel different, yet when I try to define them with respect to money, I keep coming back to the same definition for each:
+* **Fear** - _The emotion one has when they don't have enough money._
+* **Greed** - _The emotion one has when they don't have enough money._
+
+The distinction is context.
+Those with fear are concerned that they will not have enough to survive.
+Those with greed are concerned that they won't have be able to retain what they have.
+
+Fear paralyzes. Greed hoards.
+
+Saving and investing addresses fear.
+Giving and generosity addresses greed.
+
+I want to address giving and generosity, since I've previously covered saving and investing.
+Consider giving as part of your financial practice.
+It doesn't matter what what your generosity supports.
+Be generous to your house of worship, university, medical research, the arts, and so on.
+Any amount will do.
+
+Don't give because of what you can do for the charity.
+Give because of what being altruistic can do for you.
+
 ++++++++++++++++++++++++++++++++++++++++++++
 
 # The Latte Factor
@@ -167,30 +191,6 @@ Ask friends for references. Interview several planners. Ask for their investment
  
 ## Somewhere in between
 Many large investment houses, such as Vanguard and Fidelity will offer some degree of advice over the phone. They can’t offer personalized advice, but they can offer specific advice about various investment vehicles. This is like getting therapy by calling “Dr. Phil” rather than seeing a visiting a dedicated therapist.
-
-# Fear and Greed
-The two primary emotions with money are **fear** and **greed**.
-They feel different, yet when I try to define them with respect to money, I keep coming back to the same definition for each:
-* **Fear** - _The emotion one has when they don't have enough money._
-* **Greed** - _The emotion one has when they don't have enough money._
-
-The distinction is context.
-Those with fear are concerned that they will never have ehough.
-Those with greed are concerned that they won't have be able to keep what they have.
-
-Fear paralyzes. Greed hoards.
-
-Saving and investing addresses fear.
-Giving and generosity addresses greed.
-
-I'll mostly focus upon saving and investing, but I want to address giving and generosity first.
-Consider giving as part of your financial practice.
-It doesn't matter what you support.
-Be generous to your house of worship, university, medical research, the arts, and so on.
-Any amount will do.
-
-Don't give because of what you will do for the charity.
-Give because of what being altruistic will do for you.
 
 # Summary
 TBD
