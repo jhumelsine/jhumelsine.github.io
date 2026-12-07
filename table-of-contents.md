@@ -81,6 +81,7 @@ A degree in Computer Science has been the initial exposure to software for many 
 ### SE Miscellaneous
 * [Bumper Sticker Computer Science and Software Engineering](https://jhumelsine.github.io/2023/12/15/bumper-sticker-computer-science-software-engineering.html) - This is my favorite entry.
 * [My Design Process](https://jhumelsine.github.io/2024/05/28/design-process.html) - Everyone has their own way to approach design problems. This entry describes mine.
+* [A House Divided Against Itself Will Not Stand](https://jhumelsine.github.io/2025/03/07/house-divided.html) - Where I resolve an inconsistency between my Design Process and Test-Driven Design blog entries
 
 ## Abstraction
 Abstraction is a core software engineering concept, and it's more challenging to describe abstraction concretely than I originally thought.
