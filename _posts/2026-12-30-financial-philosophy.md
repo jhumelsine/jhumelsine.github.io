@@ -209,9 +209,9 @@ Windfalls come in several forms:
 * **Stock Options** - Yes, there are big winners here too, but don't count on it. I joined a pre-IPO start up in 2000. My options, when vested, had a conservative value of $8M-US when conservatively compared with our public competition. Then the dot-com bubble burst. Our post-IPO start up imploded a few years later. My vested options netted a total profit of about $21.22-US. I tried not to blow it all on a yacht.
 * **Inheritance** - This is the one windfall that's relatively secure, but as I wrote about [Inheritance](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#parents) previously: _... inheritance is not evenly distributed from one generation to the next, and you cannot determine when you receive it. ... Your best bet for parental support and a significant inheritance is to choose your parents wisely._
 
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+## GOOD vs BAD DEBT
+I wrote about [retiring debt](https://jhumelsine.github.io/2026/12/11/retirement-planning.html#eliminate-high-interest-consumer-debt) in the plan.
 
-## GOOD/BAD DEBT
 Not all debt is necessarily bad.
 Businesses use debt to expand their businesses possibly via issuing [bonds](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#loans) with the hope that the loan allows them to service the loan and beyond for additional profit.
 
@@ -222,10 +222,13 @@ The two most common uses to leverage debt are:
 
 But don't go overboard.
 Make sure that the debt is manageable within your means.
-For example, taking out $250,000 in students might make sense for medical school, due to the earning potential for doctors, but taking out the same amount to obtain social or education degree doesn't make sense, since those occupations, while important, don't have the same earning potential.
+For example, don't take out an $8 million dollar mortgage on a $100 thousand salary.
+Additionally, taking out $250,000 in student loans might make sense for medical school, due to the earning potential for doctors, but taking out the same amount to obtain social or education degree doesn't make sense, since those occupations, while important, don't have the same earning potential.
 
 NOTE: Since cars don't appreciate in value over time, automobile loans aren't in the same category as home and student debt.
 Avoid automobile loans.
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 # Notes
 Consider life and disability insurance. You are money making machine.
