@@ -44,6 +44,7 @@ Here are some specific plans from which I drew inspiration:
 * [Crown Financial](https://www.crown.org/) created a [Money Map](https://www.crown.org/money-map-download/) which is a Christian aligned seven-step guide to debt-free financial freedom. Here's a [good one-page summary](https://i.pinimg.com/originals/cf/15/56/cf155699cac07b4477468cd800ccbe53.jpg)
 * [Dave Ramsey](https://en.wikipedia.org/wiki/Dave_Ramsey) has his own faith aligned [Seven Baby Steps](https://www.ramseysolutions.com/dave-ramsey-7-baby-steps) program, where each successive step is achievable once the previous step is reached with the final step being wealth building and altruism. I don't agree with everything that comes out of Dave Ramsey's mouth, but this plan is reasonable.
 * [David Bach](https://en.wikipedia.org/wiki/David_Bach_(author)) presented his secular personal financial plan in [_The Automatic Millionaire_](https://blog.12min.com/the-automatic-millionaire-summary/). I think he should have titled his book _The Automated Millionaire_. One doesn't become an millionaire automatically with his plan. One moves toward becoming a millionaire slowly with an automated process that basically runs on auto pilot.
+* [Millionaires in America: How common is it to have a 7-figure net worth?](https://finance.yahoo.com/personal-finance/banking/article/how-many-millionaires-in-america-205846046.html) which is an online Yahoo Finance article where it's _Millionaire money habits to adopt_ section aligns with my plan and the advice in the plans above almost exactly.
 
 Even though resources span the religious/secular spectrum, their recommendations tend to mirror one another.
 There is some variation and the order varies slightly, but these are minor differences compared to their shared similarties.
@@ -228,12 +229,36 @@ Additionally, taking out $250,000 in student loans might make sense for medical 
 NOTE: Since cars don't appreciate in value over time, automobile loans aren't in the same category as home and student debt.
 Avoid automobile loans.
 
+# Disability and Life Insurance
+Consider disability and life insurance, especially if anyone depends upon your income.
+
+If you had a money making machine in your basement or garage that produced the money your family lived off of, you'd ensure it.
+[You](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#you) are a money making engine.
+
+You won't be able to make money for your family if you are disabled or die.
+Insurance is production against the ultimate risk.
+We purchase it to provide the ones we love when we're not longer able to provide for them.
+
+If you don't have any dependents, then you probably don't need life insurance.
+However, it may be wise to consider disability insurance even if you don't have dependents.
+You may need a source of income should you become disabled, even the short term.
+What you receive via your company benefits may be sufficient.
+
+# Renters Insurance
+If you own a car or a home with a mortgage, insurance is mandatory.
+However, renters insurance is not required for renters.
+
+Consider getting it.
+It's generally inexpensive.
+Think of it like an extension of your [Emergency Fund](https://jhumelsine.github.io/2026/12/11/retirement-planning.html#establish-an-emergency-fund).
+
+I worked with someone whose apartment building was destroyed by fire.
+He lost everything.
+He didn't have renters insurance.
+
 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 # Notes
-Consider life and disability insurance. You are money making machine.
-
-https://finance.yahoo.com/personal-finance/banking/article/how-many-millionaires-in-america-205846046.html
 
 Escheat - Planet Money article.
 
