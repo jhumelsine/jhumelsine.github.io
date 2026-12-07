@@ -1,10 +1,28 @@
 ---
-title: WORK IN PROGRESS – 
+title: WORK IN PROGRESS – Financial Philosophy
 description: TBD
 unlisted: true
 ---
 
 # Introduction
+My previous blog entry [Retirement Planning](https://jhumelsine.github.io/2026/12/11/retirement-planning.html) introduced a detailed plan to managing one's finances leading toward retirement.
+I provided the **What** and **How** of retirement planning, but I didn't provide much in terms of **Why** this particular approach.
+I had provided more context in earlier drafts, but I felt that it cluttered the plan and made the blog entry too large.
+
+Therefore, I'll follow up the Retirement Planning blog entry with Financial Philosophy blog entry.
+It will provide some of the **Why** with a few of my other opinions about personal finance.
+
+This blog entry will be more of a hodge-podge collection of ideas without necessarily a core theme.
+View it as a set of small essays.
+
+I suspect this may make modifications to this page in the future as I learn more and my opinions change.
+
+**Disclaimer 1: Though I'm writing with a global audience in mind, my perspective is shaped by my experience with retirement planning in the United States. Even here, my experience won't be the same as everyone else's.**
+
+**Disclaimer 2: I'm not a financial advisor. The information presented here reflects my personal opinions and experiences and is intended for educational purposes only. It should not be considered financial, investment, or tax advice. Readers should use this information as a starting point for their own research and consult qualified professionals before making financial decisions.**
+
+
+++++++++++++++++++++++++++++++++++++++++++++
 
 # The Latte Factor
 People who overspend may suffer from thoughtless spending.
