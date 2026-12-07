@@ -227,19 +227,9 @@ Windfalls come in several forms:
 * Inheritance - Yes, there are those who inherit substantial sums of money. Trillions of US dollars will be transferred from the older generations to younger generations through the [Great Wealth Transfer](https://en.wikipedia.org/wiki/Great_Wealth_Transfer) in the next two decades. However, inheritance is not equally distributed nor can you determine when you receive it. Your best bet for a significant inheritance is to choose your parents wisely.
 
 # Notes
-Describe the financial services commercial with the foreign car garage and chasing the dream.
-
-https://en.wikipedia.org/wiki/Ikigai from https://www.pushkin.fm/podcasts/whats-your-problem/how-ai-could-actually-make-the-world-better
-
-Have a plan
-
-Go to Hell Money. ... And the Horse you rode in on money. Golden Handcuffs. Once I know I could leave at anytime the golden handcuffs disappeared. I wasn't forced to work. I chose to work. It make the grind of work more tolerable. Then when I was ready leave, it was easy to pull the trigger.
-
 Consider life and disability insurance. You are money making machine.
 
 https://finance.yahoo.com/personal-finance/banking/article/how-many-millionaires-in-america-205846046.html
-
-Walking into the corn field https://www.youtube.com/watch?v=TRvJiVVVpuk
 
 Escheat - Planet Money article.
 
