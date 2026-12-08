@@ -5,51 +5,58 @@ unlisted: true
 ---
 
 # Introduction
-My previous blog entry [Retirement Planning](https://jhumelsine.github.io/2026/12/11/retirement-planning.html) introduced a detailed plan to managing one's finances leading toward retirement.
-I provided the **What** and **How** of retirement planning, but I didn't provide much in terms of **Why** this particular approach.
-I had provided more context in earlier drafts, but I felt that it cluttered the plan and made the blog entry too large.
+My previous blog entry [Retirement Planning](https://jhumelsine.github.io/2026/12/11/retirement-planning.html) introduced a detailed plan for managing one's finances leading toward retirement.
+I provided the **What** and **How** of retirement planning, but left out the broader financial philosophy behind the plan.
+I had included more of that philosophy in earlier drafts, but felt it cluttered the plan and obscured the primary focus of the blog entry.
 
-Therefore, I'll follow up the Retirement Planning blog entry with Financial Philosophy blog entry.
-It will provide some of the **Why** with a few of my other opinions about personal finance.
+Therefore, I'm following up the Retirement Planning blog entry with this Financial Philosophy entry.
+It will provide some of the **Why** behind my retirement plan, along with some of my other opinions about personal finance.
 
-This blog entry will be more of a hodge-podge collection of ideas without necessarily a core theme.
-View it as a set of small essays.
-Almost every idea is something I learned elsewhere.
-Very few, if any, are my original ideas.
+This blog entry is a collection of ideas that can largely stand on their own.
+Think of it as a set of small essays.
+Almost everything presented here is something I've learned from others.
+I don't claim that these ideas are original to me.
 
-I suspect this may make modifications to this page in the future as I learn more and my opinions change.
+I expect to modify this page in the future as I learn more and my opinions change.
 
-**Disclaimer 1: Though I'm writing with a global audience in mind, my perspective is shaped by my experience with retirement planning in the United States. Even here, my experience won't be the same as everyone else's.**
+**Disclaimer 1: Although I'm writing with a global audience in mind, my perspective is shaped by my experience with retirement planning in the United States. Even here, my experience won't be the same as everyone else's.**
 
-**Disclaimer 2: I'm not a financial advisor. The information presented here reflects my personal opinions and experiences and is intended for educational purposes only. It should not be considered financial, investment, or tax advice. Readers should use this information as a starting point for their own research and consult qualified professionals before making financial decisions.**
+**Disclaimer 2: I'm not a financial advisor. The information presented here reflects my personal opinions and experiences and is intended for educational purposes only. It should not be considered financial, investment, or tax advice. Readers should use this information as a starting point for their own research and consider consulting qualified professionals when making significant financial decisions.**
 
 # Retirement Pillars
-Retirement is supported by several pillars, often called the [_Retirement Stool_](https://www.investopedia.com/ask/answers/09/three-legged-stool-retirement.asp) consistenting of:
+Retirement is often described as being supported by three pillars, sometimes called the [_Retirement Stool_](https://www.investopedia.com/ask/answers/09/three-legged-stool-retirement.asp), consisting of:
 * Employer Pension
 * Government Pension
 * Personal Saving and Investing
 
-The Retirement Stool is an antiquated model that doesn't apply to most current workers.
-Employer Pensions are mostly a thing of the past, except for certain sectors, such as public service jobs.
-Government Pensions, such as [Social Security](https://en.wikipedia.org/wiki/Social_Security_(United_States)) in the United States, are at risk of insolvency due to shifting demographics.
-That is the population is getting older, and we don't have as many younger employers to subsidize pensions for retired seniors.
+The Retirement Stool is an antiquated model that no longer reflects the retirement landscape for most current workers.
 
-The only pillar in control for most people is Personal Saving and Investing, which is why I focused upon this in [Retirement Planning](https://jhumelsine.github.io/2026/12/11/retirement-planning.html).
+Traditional employer pensions have largely disappeared from the private sector, although they remain common in certain sectors, such as public service.
+
+Government Pensions, such as [Social Security](https://en.wikipedia.org/wiki/Social_Security_(United_States)) in the United States, face financial challenges due to shifting demographics.
+The population is getting older, and there are fewer workers supporting each retiree.
+Without changes to the program, future benefits may be reduced.
+I view Social Security as supplemental retirement income rather than a primary source of support.
+
+Personal Saving and Investing has become increasingly important as the other two pillars have weakened.
+Traditional employer pensions are less common, and government pensions face financial challenges.
+Consequently, individuals must take greater responsibility for funding their own retirement.
+This is why I focused on Personal Saving and Investing in my [Retirement Planning](https://jhumelsine.github.io/2026/12/11/retirement-planning.html) blog entry.
 
 # The Plan Inspiration
-The steps in my [Retirement Plan](https://jhumelsine.github.io/2026/12/11/retirement-planning.html) are not my original ideas.
-They are a mashup of other plans I've seen before.
+The steps in my [Retirement Plan](https://jhumelsine.github.io/2026/12/11/retirement-planning.html) aren't original ideas.
+Rather, my plan is an amalgam of ideas drawn from several financial plans I've encountered.
 
-Here are some specific plans from which I drew inspiration:
-* [Crown Financial](https://www.crown.org/) created a [Money Map](https://www.crown.org/money-map-download/) which is a Christian aligned seven-step guide to debt-free financial freedom. Here's a [good one-page summary](https://i.pinimg.com/originals/cf/15/56/cf155699cac07b4477468cd800ccbe53.jpg)
-* [Dave Ramsey](https://en.wikipedia.org/wiki/Dave_Ramsey) has his own faith aligned [Seven Baby Steps](https://www.ramseysolutions.com/dave-ramsey-7-baby-steps) program, where each successive step is achievable once the previous step is reached with the final step being wealth building and altruism. I don't agree with everything that comes out of Dave Ramsey's mouth, but this plan is reasonable.
-* [David Bach](https://en.wikipedia.org/wiki/David_Bach_(author)) presented his secular personal financial plan in [_The Automatic Millionaire_](https://blog.12min.com/the-automatic-millionaire-summary/). I think he should have titled his book _The Automated Millionaire_. One doesn't become an millionaire automatically with his plan. One moves toward becoming a millionaire slowly with an automated process that basically runs on auto pilot.
-* [Millionaires in America: How common is it to have a 7-figure net worth?](https://finance.yahoo.com/personal-finance/banking/article/how-many-millionaires-in-america-205846046.html) which is an online Yahoo Finance article where it's _Millionaire money habits to adopt_ section aligns with my plan and the advice in the plans above almost exactly.
+Here are some of the sources that inspired my plan:
+* [Crown Financial](https://www.crown.org/) created a [Money Map](https://www.crown.org/money-map-download/), a faith-based, seven-step guide to achieving financial freedom through debt-free living. Here's a [one-page summary](https://i.pinimg.com/originals/cf/15/56/cf155699cac07b4477468cd800ccbe53.jpg).
+* [Dave Ramsey](https://en.wikipedia.org/wiki/Dave_Ramsey) has his own faith-based [Seven Baby Steps](https://www.ramseysolutions.com/dave-ramsey-7-baby-steps) program. The steps guide people from getting out of debt to building wealth and giving generously. I don't agree with everything that comes out of Dave Ramsey's mouth, but I think this plan is reasonable.
+* [David Bach](https://en.wikipedia.org/wiki/David_Bach_(author)) presented his secular personal financial plan in [_The Automatic Millionaire_](https://blog.12min.com/the-automatic-millionaire-summary/). I think he should have titled his book _The Automated Millionaire_. One doesn't become a millionaire automatically with his plan. Rather, automation makes it easier to consistently follow a process that gradually builds wealth.
+* [Millionaires in America: How common is it to have a 7-figure net worth?](https://finance.yahoo.com/personal-finance/banking/article/how-many-millionaires-in-america-205846046.html) is a Yahoo Finance article. Its _Millionaire Money Habits to Adopt_ section reinforces many of the same financial principles found in my plan and the other sources.
 
-Even though resources span the religious/secular spectrum, their recommendations tend to mirror one another.
-There is some variation and the order varies slightly, but these are minor differences compared to their shared similarties.
+Although these sources range from faith-based to secular, their recommendations tend to mirror one another.
+There are some variations in both the recommendations and their order, but these differences are minor compared to the common principles they share.
 
-My plan is a distillation of these shared plans.
+My plan is a distillation of the common principles found in these plans.
 
 # Tale as Old as Time
 Though Financial instruments have emerged and have created new investment opportunities, the foundations of personal and household finance go back for millennia.
@@ -313,3 +320,4 @@ I posted my story and the Planet Money link on my company's Slack.
 Several people at my company found unclaimed property too, as high as $2,000.
 
 # Summary
+TBD
