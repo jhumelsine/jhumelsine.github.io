@@ -285,10 +285,31 @@ I worked with someone whose apartment building was destroyed by fire.
 He lost everything.
 He didn't have renters insurance.
 
-+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+# Found Money
+Who doesn't get a little thrill of putting on a pair of pants and finding a $20 bill stuffed in one of the pockets that you didn't know about?
 
-# Notes
+Found money is always fun, even if it was technically your money all along.
 
-Escheat - Planet Money article.
+Abandoned accounts in the United States are often transferred to the state for safe keeping.
+This can be with band accounts that have had no activity for a long time, or paychecks that were never deposited, or dividend checks that were never deposited, etc.
 
-Medical
+This is referred to as **Escheat** which is a word most have never heard of unless they already know about this.
+I learned about Escheat accounts from NPR's Planet Money podcast episode: [Escheat Show](https://www.npr.org/2020/01/24/799345159/episode-967-escheat-show).
+
+The state is supposed to contact the owner, but they are often passive.
+If the owner searches for the abandoned account, the state will return it, but they often don't make any additional efforts to do so.
+Active searches would cost the state resources, and the states can hold onto the money as a float in the interim.
+
+Each state has its own Escheat website to look for unclaimed property.
+Search for _escheat_ and a US state where you have lived, and one of the top links will be their unclaimed property website.
+Here's a link to [New Jersey's Unclaimed Property Search](https://unclaimedfunds.nj.gov/app/claim-search).
+
+I did a search after listening to the Planet Money podcast.
+I didn't expect to find anything, but to my surprise it returned a claim worth several hundred dollars in my name.
+It had been the dollar value for rewards points left on a canceled credit card.
+I filed a claim, and I had a check in about two weeks.
+
+I posted my story and the Planet Money link on my company's Slack.
+Several people at my company found unclaimed property too, as high as $2,000.
+
+# Summary
