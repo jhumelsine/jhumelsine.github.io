@@ -244,6 +244,35 @@ However, it may be wise to consider disability insurance even if you don't have 
 You may need a source of income should you become disabled, even the short term.
 What you receive via your company benefits may be sufficient.
 
+# Medical Coverage
+Most industrial countries provide state based medical services for their citizens.
+The United States does not.
+
+[***66.5% of all bankruptcies are caused directly by medical expenses, affecting 530,000 families annually***](https://americanhumanrightsinitiativefoundation.org/blogs/millions-in-medical-debt)
+
+Make sure you have medical insurance.
+Most full-time Americans receive some form of medical insurance as a benefit of employment.
+Part-time employees are left scrambling for themselves.
+
+The [Affordable Care Act](https://www.irs.gov/affordable-care-act/individuals-and-families) (ACA, but also known as Obamacare) is one option for those who have to find their own health care plan.
+
+[COBRA](https://www.dol.gov/general/topic/health-plans/cobra) is a temporary option for those who leave from which they received medical insurance.
+COBRA allows you to continue with your previous employer's health plan for 18 months, but you have to pay the entire premium, including your former employer's contribution.
+I was been eligible for COBRA when I was laid off.
+The premiums took my breath away.
+
+[Medicare](https://www.ssa.gov/medicare) is provided to all US citizens who have paid into it throughout their career upon reaching the age of 65.
+There are different plans with a range of coverage and premiums.
+The nomenclature is confusing.
+I'd recommend a Medicare broker to walk you though the process.
+
+Medicare is not free healthcare.
+It is a guaranteed healthcare plan.
+It is not necessarily cheap either.
+
+[Medicaid](https://www.medicaid.gov/) is an entitlement for those who can't obtain medical coverage.
+It is often under attack to be canceled or having additional requirements added to it.
+
 # Renters Insurance
 If you own a car or a home with a mortgage, insurance is mandatory.
 However, renters insurance is not required for renters.
