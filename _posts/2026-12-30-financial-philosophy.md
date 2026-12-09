@@ -99,7 +99,7 @@ Giving and generosity address greed.
 I want to address giving and generosity, since I've previously covered saving and investing.
 Make giving a regular part of your financial practice.
 What you choose to support is a personal decision.
-Be generous to your house of worship, university, medical research, the arts, and so on.
+Consider your house of worship, university, medical research, the arts, and so on.
 The amount doesn't matter as much as making giving a habit.
 
 Don't give only because of what you can do for the charity.
@@ -109,7 +109,8 @@ Generosity can change how you define **enough**.
 When you regularly give away some of what you have, you begin to recognize that you don't need to keep accumulating more to feel financially secure.
 You learn to distinguish between what you need, what you want, and what you can share with others.
 
-Perhaps that's part of what St. Paul was describing when he wrote to the Philippians about learning to be content in both abundance and need.
+This idea of contentment isn't new.
+St. Paul described learning to be content in both abundance and need when he wrote to the Philippians.
 He had experienced both having plenty and going without, yet learned not to let either circumstance determine his contentment.
 ([Philippians 4:12](https://www.biblegateway.com/passage/?search=Philippians%204%3A12&version=NRSVUE))
 
