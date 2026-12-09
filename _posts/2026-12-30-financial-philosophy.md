@@ -59,51 +59,59 @@ There are some variations in both the recommendations and their order, but these
 My plan is a distillation of the common principles found in these plans.
 
 # Tale as Old as Time
-Though Financial instruments have emerged and have created new investment opportunities, the foundations of personal and household finance go back for millennia.
-The plans listed above that inspired my plans are contemporary, but their advice reaches back to many past generations.
+Although financial instruments have evolved and created new investment opportunities, many of the underlying principles of personal and household finance have been around for generations.
+The financial plans discussed above are contemporary, but the ideas behind them are not new.
 
-[_The Richest Man in Babylon_](https://en.wikipedia.org/wiki/The_Richest_Man_in_Babylon), first published in 1926, describes the path to wealth as revealed in a set of four thousand year old proverbs from the fictional character, Arkad, an ancient scribe, who became the richest man in Babylon.
+[_The Richest Man in Babylon_](https://en.wikipedia.org/wiki/The_Richest_Man_in_Babylon), first published in 1926, presents principles for building wealth through a collection of four-thousand-year-old proverbs attributed to Arkad, a fictional ancient Babylonian scribe who became the richest man in Babylon.
 
-It includes sage advice such as:
+It includes advice such as:
 * _For every ten coins thou placest within thy purse take out for use but nine. Thy purse will start to fatten at once and its increasing weight will feel good in thy hand and bring satisfaction to thy soul._
-* _The earnings it will make shall build your fortunes ... Learn to make your treasure work for you. Make it your slave. Make its children and its children's children work for you._ That 
+* _The earnings it will make shall build your fortunes ... Learn to make your treasure work for you. Make it your slave. Make its children and its children's children work for you._
 
-This advice was author [George Samuel Clason's](https://en.wikipedia.org/wiki/George_Samuel_Clason) stylized version of [Live Beneath Your Means](https://jhumelsine.github.io/2026/12/11/retirement-planning.html#live-beneath-your-means) and the [Power of Compound Interest](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#time).
+Author [George Samuel Clason](https://en.wikipedia.org/wiki/George_Samuel_Clason) presented these principles in his own stylized way. They correspond to [Live Beneath Your Means](https://jhumelsine.github.io/2026/12/11/retirement-planning.html#live-beneath-your-means) and the [Power of Compound Interest](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#time) from my earlier blog entries.
 
-Clason imagined wealth management in the ancient world, but we don't need to fictionalize financial management in the ancient world.
-Many [religious texts](https://www.google.com/search?q=List+the+personal+and+household+financial+advice+contained+with+the+religious+texts+of+the+world) contain passages relating to personal and household financial management.
+Clason fictionalized financial wisdom in the ancient world, but we don't need fiction to find examples of these ideas.
+Many religious texts contain passages relating to personal and household financial management. They offer another perspective on how long some of these principles have been recognized.
 
-Most modern financial principles can trace their origins back to these texts.
-This summary highlights a few financial principals from those texts:
-* **Debt Avoidance & Fair Lending:** Minimize borrowing to preserve personal freedom, avoid predatory high-interest lending, and prefer risk-sharing partnerships over pure debt.
-* **Ethical Wealth Creation:** Earn a living honestly without exploiting workers, use accurate trade measures, pay laborers immediately, and reject fast, deceptive wealth schemes.
-* **Systematic Income Allocation:** Live below your means and structurally divide income into fixed buckets for daily expenses, business reinvestment, and emergency reserves.
-* **Structured Generosity:** Automate charitable giving using fixed percentages (typically 2.5% to 20%) to support the vulnerable while preserving their dignity.
-* **Stewardship Mindset:** Prioritize contentment over endless accumulation, viewing money as a temporary resource to be managed responsibly for family and social good.
+Many modern financial principles have roots in ideas expressed in religious texts throughout history.
+The following is a collection of financial themes drawn from various religious traditions:
+* **Debt Avoidance & Fair Lending:** Avoid unnecessary borrowing, recognize the obligations that come with debt, and treat borrowers and lenders fairly. Discourage exploitative lending practices.
+* **Ethical Wealth Creation:** Earn a living honestly without exploiting workers, use accurate measures in trade, pay laborers promptly, and avoid deceptive schemes promising quick wealth.
+* **Systematic Income Allocation:** Live below your means and allocate income among daily expenses, savings, business reinvestment, and reserves for future needs.
+* **Structured Generosity:** Make charitable giving a regular practice, using a portion of one's resources to support people in need while preserving their dignity.
+* **Stewardship Mindset:** Prioritize contentment over endless accumulation, viewing wealth as a resource to be managed responsibly for the benefit of family and society.
 
 # Fear and Greed
-The two primary emotions with money are **fear** and **greed**.
-They feel different, yet when I try to define them with respect to money, I keep coming back to the same definition for each:
+Two primary emotions associated with money are **fear** and **greed**.
+They seem quite different, yet when I tried to define them in the context of money, I found myself arriving at essentially the same definition for each:
 * **Fear** - _The emotion one has when they don't have enough money._
 * **Greed** - _The emotion one has when they don't have enough money._
 
 The distinction is context.
-Those with fear are concerned that they will not have enough to survive.
-Those with greed are concerned that they won't have be able to retain what they have.
+Those experiencing fear are concerned that they won't have enough to survive.
+Those experiencing greed are concerned that they won't be able to retain what they already have.
 
 Fear paralyzes. Greed hoards.
 
-Saving and investing addresses fear.
-Giving and generosity addresses greed.
+Saving and investing address fear.
+Giving and generosity address greed.
 
 I want to address giving and generosity, since I've previously covered saving and investing.
-Consider giving as part of your financial practice.
-It doesn't matter what what your generosity supports.
+Make giving a regular part of your financial practice.
+What you choose to support is a personal decision.
 Be generous to your house of worship, university, medical research, the arts, and so on.
-Any amount will do.
+The amount doesn't matter as much as making giving a habit.
 
-Don't give because of what you can do for the charity.
+Don't give only because of what you can do for the charity.
 Give because of what being altruistic can do for you.
+
+Generosity can change how you define **enough**.
+When you regularly give away some of what you have, you begin to recognize that you don't need to keep accumulating more to feel financially secure.
+You learn to distinguish between what you need, what you want, and what you can share with others.
+
+Perhaps that's part of what St. Paul was describing when he wrote to the Philippians about learning to be content in both abundance and need.
+He had experienced both having plenty and going without, yet learned not to let either circumstance determine his contentment.
+([Philippians 4:12](https://www.biblegateway.com/passage/?search=Philippians%204%3A12&version=NRSVUE))
 
 # The Latte Factor
 People who overspend may suffer from thoughtless spending.
