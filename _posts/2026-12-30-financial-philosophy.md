@@ -115,47 +115,58 @@ He had experienced both having plenty and going without, yet learned not to let 
 ([Philippians 4:12](https://www.biblegateway.com/passage/?search=Philippians%204%3A12&version=NRSVUE))
 
 # The Latte Factor
-People who overspend may suffer from thoughtless spending.
+Overspending can result from making many small purchases without recognizing their cumulative cost.
+
 Author [David Bach](https://en.wikipedia.org/wiki/David_Bach_(author)) coined the term [Latte Factor](https://www.becomingminimalist.com/latte-factor/) about 25 years ago.
-Bach coined the term based upon a conversation he had with a woman at a seminar.
-She complained that she didn't have any margin to fund her retirement.
-In his brief interaction with her, she revealed that she stopped for coffee before work almost every morning on the way to work and usually picked up a muffin or snack too.
-A coworker was with her and chimed in that she purchased another one during their mid-morning coffee break.
-Bach did a little back-of-the-envelop math and quickly showed her coffee habit consuming her potential margin.
+He developed the concept following a conversation with a woman at one of his seminars.
+She complained that she didn't have enough margin to fund her retirement.
+She explained that she stopped for coffee almost every morning before work, usually picking up a muffin or snack too.
+A coworker chimed in that she also bought coffee and a snack during their mid-morning break.
+Bach did a little back-of-the-envelope math and quickly showed her how much these habits were costing her.
 **The Latte Factor** was born.
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/STARBUCKS_COFFEE_Tottori.jpg" alt="Starbucks Drive Thru" title="Image Source: https://commons.wikimedia.org/wiki/File:STARBUCKS_COFFEE_Tottori.jpg" width = "40%" align="right" style="padding: 20px;">
 
-There's almost always a line in the Starbucks Drive Thru near my house. That doesn't include the customers who are inside.
-Starbucks advertises their lattes at about $5 to $7 depending upon size and preparation. Let's set an average of $6 per latte.
+There's almost always a line at the Starbucks drive-thru near my house, not to mention the customers ordering inside.
+Starbucks lattes typically cost about $5 to $7, depending on size and preparation.
+For our purposes, let's use an average of $6 per latte.
 
-Let's assume that someone treats themselves three times per week 50 weeks per year. That's __$6 * 3 * 50__ or __$900__ annually.
-Remember that [Anna and Billy](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#a-comparison-example) contributed $1,000 annually into their retirement plans in sequence throughout their careers. Let's assume they had a third sibling who contributed $1,000 annually throughout their entire career. That sibling would have $790,795 at retirement.
+Let's assume someone treats themselves three times per week for 50 weeks per year.
+That's __$6 * 3 * 50__ or __$900__ annually.
 
-Latte Factor has become a bit cliché, and many complain that he's blaming the victim.
-Critics say that a daily latte isn't the problem.
-The problem, they say, is that expenses are outpacing income.
-Housing, food and transportation are growing.
-Student loans are greater.
-Raises barely keep up with inflation.
+Remember that [Anna and Billy](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#a-comparison-example) each contributed $1,000 annually to their retirement accounts, but at different stages of their careers.
+Let's imagine they had a third sibling who contributed the same $1,000 annually throughout their entire career.
+Using the same assumptions as our earlier example, that sibling would have $790,795 at retirement.
+
+The Latte Factor has become a bit of a cliché, and many critics accuse Bach of blaming the victim.
+They argue that a daily latte isn't the problem.
+The real problem, they say, is that expenses can outpace income.
+Housing, food, and transportation consume an increasing share of household income.
+Student loan payments add to the burden.
+Raises may barely keep up with inflation.
 
 They make a solid case.
-Bach's Latte Factor is over 25 years old.
-Spending less may be more challenging than it was a quarter of a century ago.
+Spending less can be challenging, particularly when essential expenses consume much of a household's income.
 
-But I think the critics overlook one aspect of Bach's argument.
+But I think the critics overlook an important aspect of Bach's argument.
 We may not have much control over some of our expenses, such as housing, transportation, insurance, and taxes.
-Bach's Latte Factor focuses on expenses for which we do have some control and flexibility.
+Bach's Latte Factor focuses on small, recurring expenses over which we have some control and flexibility.
 
 Thoughtless spending isn't just coffee.
-It can be any regular relatively small purchase that adds up over time, such as smoking, lottery tickets, multiple streaming service subscriptions, the gym membership that's never used, etc.
+It can be making many relatively small, recurring purchases without realizing how quickly they add up.
+Examples include smoking, lottery tickets, multiple streaming service subscriptions, or an unused gym membership.
 
-Buying lunch every day is a spending plan killer.
-A packed lunch from home will cost less than what's available at the office or going out for lunch.
+As the Roman poet Ovid observed, "Add little to little and there will be a big pile."
+The same principle applies to spending. Small purchases may seem insignificant individually, but they can add up to a substantial amount over time.
 
-Look for inexpensive alternatives.
-Public libraries are free.
-Schedule game night with friends where you buy a few sodas or beer, order a pizza and settle in for an evening of _Settlers of Catan_.
+Buying lunch every workday can be a spending plan killer.
+Packing a lunch from home will generally cost less than buying one at work or going out.
+
+Look for inexpensive or free alternatives to more costly entertainment.
+Here are a few examples:
+- **On your own**: Visit the public library. Books, magazines, and many other resources are free.
+- **With friends**: Host a game night. Order a pizza, pour some sodas, put on some music, and settle in for an evening of _Settlers of Catan_.
+- **In the community**: Attend a free concert in the park or a local high school sporting event.
 
 This doesn't mean that you never indulge yourself.
 Just don't do it as frequently, especially if you have a tight spending plan.
