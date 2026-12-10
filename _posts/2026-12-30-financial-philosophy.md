@@ -278,17 +278,17 @@ My family buys previously leased cars. We let the person who leased the car abso
 # Disability and Life Insurance
 Consider disability and life insurance, especially if anyone depends upon your income.
 
-If you had a money making machine in your basement or garage that produced the money your family lived off of, you'd ensure it.
-[You](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#you) are a money making engine.
+If you had a money-making machine in your basement or garage that produced the money your family lived off of, you'd insure it.
+[You](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#you) are that money-making machine.
 
-You won't be able to make money for your family if you are disabled or die.
-Insurance is production against the ultimate risk.
-We purchase it to provide the ones we love when we're not longer able to provide for them.
+You may no longer be able to earn money for your family if you become disabled or die.
+Insurance provides protection against the loss of that income.
+We purchase it to help provide for the people we love when we're no longer able to provide for them ourselves.
 
 If you don't have any dependents, then you probably don't need life insurance.
 However, it may be wise to consider disability insurance even if you don't have dependents.
-You may need a source of income should you become disabled, even the short term.
-What you receive via your company benefits may be sufficient.
+You may need a source of income if you become disabled, even temporarily.
+What you receive through your employer's benefits may be sufficient.
 
 # Medical Coverage
 Most industrial countries provide state based medical services for their citizens.
