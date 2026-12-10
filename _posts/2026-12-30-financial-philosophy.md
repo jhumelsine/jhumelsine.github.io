@@ -227,14 +227,32 @@ Many large investment houses, such as Vanguard and Fidelity, offer some degree o
 # Windfalls
 I think there's a fourth leg to the [Retirement Pillars](#retirement-pillars) stool that's rarely mentioned: **Windfalls**.
 
-I generally consider a windfall a large chunk of money, which may be unexpected.
-While some do receive them, it's best not to depend upon them.
+I generally consider a windfall to be a significant sum of money, which may be unexpected. What qualifies as significant will vary from person to person.
+While some people receive windfalls, it's best not to depend on them.
 
 Windfalls come in several forms:
-* **Lottery** - Yes, there are big winners, but they are few and far between. Please don't play the lottery regularly. I adhere to [Fran Lebowitz](https://www.goodreads.com/quotes/85215-i-figure-you-have-the-same-chance-of-winning-the) philosophy with respect to the lottery: _I figure you have the same chance of winning the lottery whether you play or not._ If you want to buy a ticket when the jackpot grows to incredible levels, then have a little fun, but treat it only as entertainment while dreaming about the possibilities for a few hours, because that's all you'll receive.
-* **Gambling** - I lump several categories into this: Online Gambling, Prediction Markets, Day Trading, Futures/Options, Cryptocurrencies, etc. There may be some upside for these, but I suspect that most participants lose money. Much like the lottery, if it's too alluring to ignore, treat it as entertainment. Set aside a fixed budget of money to play with and have fun. Good luck to you.
-* **Stock Options** - Yes, there are big winners here too, but don't count on it. I joined a pre-IPO start up in 2000. My options, when vested, had a conservative value of $8M-US when conservatively compared with our public competition. Then the dot-com bubble burst. Our post-IPO start up imploded a few years later. My vested options netted a total profit of about $21.22-US. I tried not to blow it all on a yacht.
-* **Inheritance** - This is the one windfall that's relatively secure, but as I wrote about [Inheritance](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#parents) previously: _... inheritance is not evenly distributed from one generation to the next, and you cannot determine when you receive it. ... Your best bet for parental support and a significant inheritance is to choose your parents wisely._
+* **Lottery** - Yes, there are big winners, but they are few and far between. Please don't play the lottery regularly, especially as a way to build wealth. I subscribe to [Fran Lebowitz's](https://www.goodreads.com/quotes/85215-i-figure-you-have-the-same-chance-of-winning-the) philosophy about the lottery: _I figure you have the same chance of winning the lottery whether you play or not._ If you want to buy an occasional ticket when the jackpot grows to incredible levels, have a little fun. Treat it as entertainment while dreaming about the possibilities. That's probably all you'll get out of it.
+* **Speculation** - I lump several activities into this category: online gambling, prediction markets, day trading, futures and options, cryptocurrencies, etc. These activities aren't necessarily gambling, but people often approach them with a gambler's mentality, hoping for a quick windfall. There may be some upside, but I suspect many participants lose money. Much like the lottery, if these activities are too alluring to ignore, treat them as entertainment rather than a way to build wealth. Set aside a fixed amount of money that you can afford to lose, and have fun. Good luck to you.
+* **Stock Options** - Yes, there are big winners here too, but don't count on it. I joined a pre-IPO startup in 2000. My stock options represented about 0.1% of the company. Based on the market valuations of comparable publicly traded companies, I estimated my stake could be worth about $8 million. Then the dot-com bubble burst. By the time I could sell my vested options, the stock had lost most of its value. I held onto them far too long. As additional options vested, the stock continued to decline. On the last day I still had options, I managed to sell some of them for a total profit of about $21.22. I tried not to blow it all on a yacht.
+* **Inheritance** - This is probably the most predictable of these windfalls, but it's still not guaranteed. If you're fortunate enough to have parents or other family members who have accumulated wealth, some of it may eventually cascade down to you and other beneficiaries. The big question is when, and you may not even know how much to expect. As I wrote about [Inheritance](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#parents) previously: _... inheritance is not evenly distributed from one generation to the next, and you cannot determine when you receive it. ... Your best bet for parental support and a significant inheritance is to choose your parents wisely._
+
+I eschew gambling and speculation, but encourage investing in the stock market.
+Both risk losing money.
+Some may argue that I'm contradicting myself.
+While gambling and investing in the market both involve risk, I see a difference.
+
+Gambling is generally a zero-sum or negative-sum game.
+The gains of the winners come from the losses of other participants, with some money going to the house.
+It is a closed system.
+No wealth is created.
+The slices of the pie are simply swapped back and forth.
+
+Investing is not a zero-sum game.
+Everyone can be a winner, but everyone can be a loser too.
+It is an open system.
+Investing provides capital toward productive ventures, enabling them to grow and expand.
+It creates the potential to build wealth.
+Slices of the pie are still swapped back and forth, but more importantly, the pie can grow larger.
 
 ## GOOD vs BAD DEBT
 I wrote about [retiring debt](https://jhumelsine.github.io/2026/12/11/retirement-planning.html#eliminate-high-interest-consumer-debt) in the plan.
