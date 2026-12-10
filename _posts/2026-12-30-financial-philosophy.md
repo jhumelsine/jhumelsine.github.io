@@ -172,58 +172,57 @@ This doesn't mean that you never indulge yourself.
 Just don't do it as frequently, especially if you have a tight spending plan.
 
 # Form a Team
-Designing and executing a financial plan is something we rarely do on our own.
-It's good to have a team.
+Designing and executing a financial plan is rarely something we do entirely on our own.
+It's good to have others to bounce ideas off of.
 
 ## Parents
-You're parents have several more decades of experience than you do.
-If they were financially successful, then they will be a great resource even if only as consultants to bounce ideas off of.
+Your parents have several more decades of life experience than you do.
+If they've demonstrated sound financial judgment and habits, they can be a great resource, even if only as trusted advisors.
 
 ## Spouse
-If you’re in a committed relationship, you and your partner need to work as a team. This doesn’t mean that each partner is expected to produce 50% of the household income nor pay 50% of the household expenses. Your household may live off of one income. One of you may have a head for numbers and the other not.
- 
-Regardless, you need to be equally yoked in your responsibility toward the management of the money in your household. Don’t pull against each other financially. This isn’t a case of my money or your money. It’s not even our money. It’s our family's money.
- 
-There are many ways for couples to manage their household finances as a team.
- 
-Schedule regular “money dates” to discuss household finances and goals. Your goals should be consistent regardless of how each person contributes toward those goals. At the beginning these money dates should be weekly, as the household finances progress, they can be more sporadic.
+If you’re in a committed relationship, you and your partner need to work as a team. This doesn’t mean that each partner is expected to produce 50% of the household income or pay 50% of the household expenses. Your household may live off of one income. One of you may have a head for numbers while the other doesn't.
 
-Make sure your level of risk tolerance is in agreement.
-One person may be able to sleep soundly with a certain level of risk, while their partner is too nervous to even fall asleep.
-If your investment risk is too high for either of you to sleep through the night, then avoid that level of risk.
-It's not worth the stress.
- 
-In these meetings, clarify goals and monitor your progress in obtaining them. As goals, or even sub goals are met, celebrate the progress. Go out on a date. Take a walk in a park. Just make sure you acknowledge your progress.
- 
-As for day to day finances, for some families, a common account works. For others separate accounts work. For some there’s a common account for major household purchases and smaller separate accounts for personal purchases.
- 
-There is no one perfect way to do this. Every family may be different. What’s important is that everyone in the family is sharing the same vision and each agrees with the approach taken.
+Regardless, you both share responsibility for managing the money in your household. Don't pull against each other financially. This isn't a case of my money or your money. It's not even our money. It's our family's money.
+
+There are many ways for couples to manage their household finances as a team.
+
+Schedule regular “money dates” to discuss household finances and goals. At the beginning, these money dates might be weekly. As you develop a shared understanding of your financial plan and automate more of its execution, you may find that less frequent meetings are sufficient.
+
+In these meetings, clarify your goals and monitor your progress toward achieving them. As you meet goals or even smaller milestones, celebrate your progress. Go out on a date. Take a walk in a park. Just make sure you acknowledge your progress.
+
+Make sure you agree on your level of investment risk. One person may be able to sleep soundly with a certain level of risk, while their partner is too nervous to even fall asleep. Find a level of risk that you are both comfortable with. You can do this by choosing less volatile investments or limiting your exposure to riskier ones. It's not worth the stress.
+
+As for day-to-day finances, some families use a joint checking account. Others prefer separate checking accounts. Still others use a joint checking account for major household purchases and smaller, separate accounts for personal purchases.
+
+There is no one perfect way to do this. Every couple may be different. What’s important is that both partners share the same vision and agree with the approach taken.
 
 ## Doing your own thing
-Many people enjoy personal financial planning. It’s a hobby. Go into a bookstore or library and look at the personal finance magazine rack or visit the personal finance book section. There are dozens of magazines and hundreds of books on the subject. There are several cable channels and an uncountable number of podcasts dedicated to personal finance too.
+Many people enjoy personal financial planning. It’s a hobby. Browse the personal finance magazine rack or book section at a bookstore. There are dozens of magazines and hundreds of books on the subject. There are also several cable channels and countless podcasts dedicated to personal finance.
  
-Before subscribing to too many magazines or buying too many books, visit your public library. They should have several personal finance publications. Go in the stacks to section 322.024. There should be dozens of personal finance books on the shelves.
+Before subscribing to too many magazines or buying too many books, visit your public library. Your library may have several personal finance publications. Go to the stacks and look for section 332.024. You should find dozens of personal finance books on the shelves.
  
 The internet is filled with financial advice:
 * [AICPA/CIMA Financial Literacy Resources](https://www.aicpa-cima.com/resources/landing/financial-literacy-resources)
-* [US Government Financial Literacy Resources](https://www.mymoney.gov/) which is provided by the [Financial Literacy and Education Commission](https://www.mymoney.gov/About-Us).
-* [NY Times: Five Basics for Building a Solid Financial Future](https://www.nytimes.com/2008/05/17/business/yourmoney/17money.html) which requires registration. Might be able to access NY Times for free via public library licenses. 
+* [US Government Financial Literacy Resources](https://www.mymoney.gov/), provided by the [Financial Literacy and Education Commission](https://www.mymoney.gov/About-Us).
+* [NY Times: Five Basics for Building a Solid Financial Future](https://www.nytimes.com/2008/05/17/business/yourmoney/17money.html), which requires registration. You may be able to access the NY Times for free through your public library.
 
 ## Seek a Professional
-Michael Jordan was arguably the best basketball player in a generation. Yet even when he was the best there was, he also had coaches and trainers. Why? Because even the best can be made better, through careful management and keeping Michael focused.
- 
-Investors with financial planners tend to have greater assets than those who don’t. This isn’t so much from better returns, insider deals or fabulous management as it is from more focused investing. People with financial planners tend to invest more, be more focused, and stay with the plan.
- 
-There is too much detail in the personal financial management world for an amateur to understand it all. One would be wise to seek professional help. A professional will manage most of the paperwork. Additionally, the professional planner understands the math and know how to use [financial calculators](https://www.google.com/search?q=financial+calculators&sec_src=docs) in order to quantify your goals to know how large they need to be (e.g., how big does my nest egg need to be for a comfortable retirement?) and how much needs to be allocated toward a goal on a regular basis to meet that goal on schedule.
+Michael Jordan was arguably the best basketball player in a generation. Yet even at the top of his game, he had coaches and trainers. Why? Because even the best benefit from expert guidance, careful management, and someone to keep them focused on executing their plan.
+
+Financial planners can help investors build greater wealth, not necessarily through better returns or access to special investment opportunities, but through more disciplined investing. People who work with financial planners tend to invest more, remain focused on their goals, and stick with their plans.
+
+There is too much detail in personal financial management for most people to master it all. One would be wise to seek professional help. A financial planner can help manage many of the administrative aspects of investing.
+
+Additionally, a professional planner understands the mathematics behind financial planning and knows how to use [financial calculators](https://www.google.com/search?q=financial+calculators&sec_src=docs) to quantify your goals. How large does your nest egg need to be for a comfortable retirement? How much needs to be allocated toward a goal on a regular basis to achieve it on schedule?
  
 The two most important characteristics of a financial planner are:
-* You need to trust your planner.
-* Your planner has to share your same core values.
+* You need to trust your planner to act in your best interests.
+* Your planner needs to understand and share your core values and financial priorities.
  
-Ask friends for references. Interview several planners. Ask for their investment philosophy. Ask how they are compensated, which varies depending upon the type of planner. Ask about their training. Ask for references from their clients.
+Ask friends for recommendations. Interview several planners. Ask about their investment philosophy. Ask how they are compensated, since compensation varies depending upon the type of planner. Ask about their qualifications and experience. Ask for references from their clients.
  
 ## Somewhere in Between
-Many large investment houses, such as Vanguard and Fidelity will offer some degree of advice over the phone. They can’t offer personalized advice, but they can offer specific advice about various investment vehicles. This is like getting therapy by calling “Dr. Phil” rather than seeing a visiting a dedicated therapist.
+Many large investment houses, such as Vanguard and Fidelity, offer some degree of advice over the phone. This can be a good starting point for someone who isn't ready to engage a dedicated financial planner. They can provide guidance on specific investment questions and vehicles, but the advice may be more general and less tailored to your individual circumstances. This is like getting therapy by calling "Dr. Phil" rather than seeing a dedicated therapist who understands your individual circumstances.
 
 # Windfalls
 I think there's a fourth leg to the [Retirement Pillars](#retirement-pillars) stool that's rarely mentioned: **Windfalls**.
