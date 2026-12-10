@@ -254,24 +254,26 @@ Investing provides capital toward productive ventures, enabling them to grow and
 It creates the potential to build wealth.
 Slices of the pie are still swapped back and forth, but more importantly, the pie can grow larger.
 
-## GOOD vs BAD DEBT
-I wrote about [retiring debt](https://jhumelsine.github.io/2026/12/11/retirement-planning.html#eliminate-high-interest-consumer-debt) in the plan.
+# Good vs Bad Debt
+I wrote about [eliminating high-interest consumer debt](https://jhumelsine.github.io/2026/12/11/retirement-planning.html#eliminate-high-interest-consumer-debt) in the Retirement Planning article.
 
 Not all debt is necessarily bad.
-Businesses use debt to expand their businesses possibly via issuing [bonds](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#loans) with the hope that the loan allows them to service the loan and beyond for additional profit.
+Businesses use debt to expand their operations, possibly by issuing [bonds](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#loans). The idea is to borrow money to make the operation more productive and profitable. After all, it takes money to make money.
 
-Leverage debt to purchase something unattainable that will appreciate in value beyond the debt.
-The two most common uses to leverage debt are:
-* Taking out a mortgage to purchase a home, since historically home values tend to appreciate over time.
+Use debt to acquire something that would otherwise be difficult to afford, provided it has the potential to appreciate in value or improve your future earning power.
+
+Two common uses of this type of debt are:
+* Taking out a mortgage to purchase a home, since historically home values tend to appreciate over time. I'd also include borrowing for major home renovations, which can increase the home's value while allowing you to enjoy the improvements.
 * Taking out student loans for college, since those with college degrees tend to have greater earning power than those who do not.
 
 But don't go overboard.
 Make sure that the debt is manageable within your means.
-For example, don't take out an $8 million dollar mortgage on a $100 thousand salary.
-Additionally, taking out $250,000 in student loans might make sense for medical school, due to the earning potential for doctors, but taking out the same amount to obtain social or education degree doesn't make sense, since those occupations, while important, don't have the same earning potential.
+For example, don't take out an $8 million mortgage on a $100 thousand salary.
+Additionally, taking out $250,000 in student loans might make sense for medical school, given the potential earnings of a medical career. Taking out the same amount to pursue a career in social work or education is harder to justify financially. These are important professions, but they generally don't offer the same earning potential.
 
-NOTE: Since cars don't appreciate in value over time, automobile loans aren't in the same category as home and student debt.
-Avoid automobile loans.
+Automobiles generally depreciate in value from the moment you drive them off the lot. Unlike a mortgage or student loan, an automobile loan finances an asset that is losing value. I'd rather see someone buy a less expensive car or a used car than take on an automobile loan.
+
+My family buys previously leased cars. We let the person who leased the car absorb much of the initial depreciation, typically over the first three years, and then buy the car at a lower price.
 
 # Disability and Life Insurance
 Consider disability and life insurance, especially if anyone depends upon your income.
