@@ -325,11 +325,11 @@ It is frequently the subject of political debate, with proposals and legislation
 Navigating the healthcare system in the United States can be complicated and expensive. Unlike many other developed countries, we don't have a universal system. Where you work, how old you are, your income, and your personal circumstances can all affect your options.
 
 # Renters Insurance
-If you own a car or a home with a mortgage, insurance is mandatory.
-However, renters insurance is not required for renters.
+If you own a car or have a mortgage on your home, you're generally required to have insurance.
+However, renters insurance is often overlooked because landlords don't generally require it.
 
 Consider getting it.
-It's generally inexpensive.
+It's generally inexpensive and can protect you against the loss of your personal belongings.
 Think of it like an extension of your [Emergency Fund](https://jhumelsine.github.io/2026/12/11/retirement-planning.html#establish-an-emergency-fund).
 
 I worked with someone whose apartment building was destroyed by fire.
@@ -341,27 +341,27 @@ Who doesn't get a little thrill of putting on a pair of pants and finding a $20 
 
 Found money is always fun, even if it was technically your money all along.
 
-Abandoned accounts in the United States are often transferred to the state for safe keeping.
-This can be with band accounts that have had no activity for a long time, or paychecks that were never deposited, or dividend checks that were never deposited, etc.
+Unclaimed financial assets in the United States are often turned over to the state for safekeeping.
+These can include bank accounts that have had no activity for a long time, paychecks that were never deposited, dividend checks that were never cashed, etc.
 
-This is referred to as **Escheat** which is a word most have never heard of unless they already know about this.
-I learned about Escheat accounts from NPR's Planet Money podcast episode: [Escheat Show](https://www.npr.org/2020/01/24/799345159/episode-967-escheat-show).
+This process is commonly referred to as **escheat**, a term used in the administration of unclaimed property that most people have probably never heard.
+I learned about escheat accounts from NPR's Planet Money podcast episode: [Escheat Show](https://www.npr.org/2020/01/24/799345159/episode-967-escheat-show).
 
-The state is supposed to contact the owner, but they are often passive.
-If the owner searches for the abandoned account, the state will return it, but they often don't make any additional efforts to do so.
-Active searches would cost the state resources, and the states can hold onto the money as a float in the interim.
+The state may attempt to contact the owner, but you shouldn't count on that.
+If you find unclaimed property belonging to you and establish your ownership, the state will return it.
+However, many owners never search, and their property remains unclaimed.
 
-Each state has its own Escheat website to look for unclaimed property.
-Search for _escheat_ and a US state where you have lived, and one of the top links will be their unclaimed property website.
+Each state has its own unclaimed property website.
+Search for _unclaimed property_ or _escheat_ along with a US state where you have lived, and one of the top links should be the state's official website.
 Here's a link to [New Jersey's Unclaimed Property Search](https://unclaimedfunds.nj.gov/app/claim-search).
 
 I did a search after listening to the Planet Money podcast.
-I didn't expect to find anything, but to my surprise it returned a claim worth several hundred dollars in my name.
-It had been the dollar value for rewards points left on a canceled credit card.
-I filed a claim, and I had a check in about two weeks.
+I didn't expect to find anything, but to my surprise, it turned up a claim worth several hundred dollars in my name.
+The money represented the value of rewards points left on a canceled credit card.
+I filed a claim and received a check in about two weeks.
 
-I posted my story and the Planet Money link on my company's Slack.
-Several people at my company found unclaimed property too, as high as $2,000.
+I posted my story and the Planet Money link on our company Slack channel.
+Several colleagues found unclaimed property too, with one finding as much as $2,000.
 
 # Summary
-TBD
+Building wealth is important, but so is protecting it. Make sure you have the right insurance coverage, understand the risks you're taking, and don't overlook opportunities to find money that may be waiting for you.
