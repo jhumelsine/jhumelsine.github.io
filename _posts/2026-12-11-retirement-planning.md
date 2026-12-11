@@ -75,7 +75,7 @@ The most important aspect of the plan is to start it.
 There may be times, such as during unemployment, unexpected medical expenses, or major home repairs, when funding lower priority goals may need to be reduced or suspended temporarily.
 
 ## Live Beneath Your Means
-**_Annual income twenty pounds, annual expenditure nineteen nineteen and six, result happiness. Annual income twenty pounds, annual expenditure twenty pounds ought and six, result misery._** — Wilkins Micawber in _David Copperfield_ by Charles Dickens
+**_Annual income twenty pounds, annual expenditure nineteen and six, result happiness. Annual income twenty pounds, annual expenditure twenty pounds ought and six, result misery._** — Wilkins Micawber in _David Copperfield_ by Charles Dickens
 
 Living beneath your means is a key financial principle in your plan. Without it, you cannot sustainably accumulate wealth or fund your financial goals.
 
@@ -91,7 +91,7 @@ When you don't have sufficient margin, you have three options:
 ### Spend Less
 Track your expenses.
 For a few months, record every purchase you make, even a stick of gum at the checkout counter.
-Don’t record an ATM withdrawal as a purchase, but do include any ATM fee.
+Don’t record an ATM withdrawal as a purchase but do include any ATM fee.
 Likewise with credit cards.
 Record the purchases made with a credit card, not the credit card payment itself.
  
@@ -123,7 +123,7 @@ A spending plan might include needs and wants, such as:
 * Fun/Entertainment
 * Goals
 
-Spending reductions can create margin without requiring a higher income, but sustaining them may require changing habits or lifestyle choices.
+Spending reductions can create margin without requiring a higher income but sustaining them may require changing habits or lifestyle choices.
 Cutting spending is like going on a diet: it takes discipline, because you may need to change old spending habits.
 
 ### Earn More
@@ -192,7 +192,7 @@ Maintain that half-margin funding until you reach your target of three, six, or 
 An emergency fund is like a spare tire.
 You never hope to use it, yet you are grateful it is in the trunk when trouble hits.
 Mounting the spare gives you just enough mobility to get the damaged tire repaired or replaced, and while you are driving on it, you have no backup left.
-In the same way, once you tap your emergency fund, replenishing it becomes a top priority so you spend as little time as possible without a safety net.
+In the same way, once you tap your emergency fund, replenishing it becomes a top priority, so you spend as little time as possible without a safety net.
 
 Once your emergency fund reaches its target, consider keeping a small, ongoing contribution in your spending plan.
 That steady trickle helps your reserve keep pace with inflation and rising living costs, and it allows the fund to replenish itself automatically after minor emergencies without forcing you to overhaul your budget.
@@ -216,7 +216,7 @@ Minimum debt payments already sit in the **needs** category of your spending pla
 On a $1,000 balance at 18%, paying off the card frees up your entire monthly payment, including the $180 a year that used to disappear into interest alone.
 
 Once you have built your starter [emergency fund](#establish-an-emergency-fund), shift your focus to consumer debt.
-List all of your unsecured consumer debts, such as credit card balances and personal loans. Continue making the minimum payment on every account as already budgeted in your **needs**, then choose a strategy and direct your available margin toward eliminating one balance at a time.
+List all your unsecured consumer debts, such as credit card balances and personal loans. Continue making the minimum payment on every account as already budgeted in your **needs**, then choose a strategy and direct your available margin toward eliminating one balance at a time.
 
 There are two common strategies for ordering your payoffs, and both roll each eliminated minimum payment into your margin for the next target:
 - [Debt Snowball Method](https://en.wikipedia.org/wiki/Debt_snowball_method): Direct your available margin toward the account with the smallest balance first. Once that balance reaches zero, add its freed minimum payment to your margin and target the next smallest balance until every debt is gone.
@@ -252,12 +252,12 @@ There is a genuine peace of mind that comes with being completely debt-free, and
 Eliminating that monthly payment permanently shrinks your required **needs**, giving you both extra margin and greater freedom in your career and life.
 
 There are endless debates over whether paying off a mortgage early is the optimal financial move.
-Yet I have never met anyone who actually eliminated their mortgage early and regretted it, regardless of their interest rate.
+Yet I have never met anyone who eliminated their mortgage early and regretted it, regardless of their interest rate.
 
 ## Invest for Retirement
 We have finally reached the point in the plan where you can direct your margin toward funding your retirement. Retirement is the financial goal that will most likely require the largest sum of money. Fortunately, if you start early, you have three to four decades of runway to build it.
 
-Therefore, I recommend making retirement investing a priority right at the start of your career. [Compound growth](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#time) will do most of the work for you, but you have to initiate it.
+Therefore, I recommend making retirement investing a priority right at the start of your career. [Compound growth](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#time) will do most of the work for you, but you must initiate it.
 If [Anna or Billy](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#a-comparison-example) had continued an annual $1,000 contribution for 45 years, it would have accumulated to almost $800,000.
 An annual $1,000 contribution is roughly $2.75 per day, and almost everyone can find that much margin in their spending plan.
 Because the math scales linearly, a ten-fold increase to $10,000 a year would grow to nearly $8 million at retirement assuming their 10% annual return.
@@ -286,7 +286,7 @@ I will cover retirement accounts in the United States, including tax rules and o
 
 Inside your account, a [target-date index fund](https://en.wikipedia.org/wiki/Target_date_fund) makes investing east. It handles [asset allocation](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#asset-allocation) on its own and shifts toward a more conservative mix as retirement gets closer. Automating your contributions keeps the habit running without relying on willpower, which I will cover more thoroughly in the upcoming section on [automation](#automate).
 
-Do not try to time the market. Time in the market is what actually builds wealth. Investing consistently on a regular schedule smooths out your purchase prices over time via [Dollar Cost Averaging](https://en.wikipedia.org/wiki/Dollar-cost_averaging). When the stock market drops and gets volatile, do not panic or sell. You have decades to recover, and asset allocation, which a target-date index fund already do, adjusts risk exposure as you approach retirement.
+Do not try to time the market. Time in the market is what actually builds wealth. Investing consistently on a regular schedule smooths out your purchase prices over time via [Dollar Cost Averaging](https://en.wikipedia.org/wiki/Dollar-cost_averaging). When the stock market drops and gets volatile, do not panic or sell. You have decades to recover, and asset allocation, which a target-date index fund already does, adjusts risk exposure as you approach retirement.
 
 ## Save for Major Purchases
 A spending plan covers ongoing expenses such as housing, taxes, insurance, and entertainment.
@@ -314,7 +314,7 @@ Homes tend to offer more space than apartments, and paying down a mortgage acts 
 
 Make sure to compare the full expenses of renting versus owning.
 Homeownership involves far more than a monthly mortgage payment.
-You will also have to cover utilities, property taxes, homeowners insurance, and ongoing maintenance, many of which are included or much lower when renting.
+You will also have to cover utilities, property taxes, homeowners' insurance, and ongoing maintenance, many of which are included or much lower when renting.
 
 There is nothing wrong with renting.
 Still, owning a home gives you a tangible asset that you can actually live in and use.
