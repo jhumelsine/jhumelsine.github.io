@@ -1,7 +1,6 @@
 ---
-title: DRAFT FOR REVIEW AND COMMENTS – Retirement Planning
+title: Retirement Planning
 description: Put your financial toolbox to work in a clear plan for retirement, debt reduction, emergency reserves, and everyday goals.
-unlisted: true
 ---
 # Introduction
 My previous [Financial Literacy](https://jhumelsine.github.io/2026/11/13/financial-literacy.html) blog introduced elements of a Financial Toolbox to help you prepare for retirement.
@@ -16,7 +15,7 @@ The plan is built around the following financial principles:
 * Save and invest consistently
 * Take advantage of compound growth
 * Eliminate and avoid bad debt and leverage good debt judiciously
-* Automate
+* Automate the process
 
 Developing a financial plan requires self-examination and may force you to make some tough choices.
 
@@ -46,7 +45,7 @@ Consider your [goals](#goals) and [spending](#live-beneath-your-means).
 Retirement is the primary financial goal of this blog series, but it's not the only financial goal for most households.
 
 Other financial goals include:
-* Purchasing a Home
+* Purchasing a home
 * Saving for college for children
 * Building an emergency fund
 * Paying off debt
@@ -71,7 +70,7 @@ Start with the Emergency Fund.
 Start with the Employer Match.
 Start with a bit of both.
 In the long run it doesn't matter.
-The most important aspect of the plan to start it.
+The most important aspect of the plan is to start it.
 
 There may be times, such as during unemployment, unexpected medical expenses, or major home repairs, when funding lower priority goals may need to be reduced or suspended temporarily.
 
