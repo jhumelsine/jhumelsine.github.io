@@ -7,7 +7,7 @@ unlisted: true
 # Introduction
 My previous blog entry [Retirement Planning](https://jhumelsine.github.io/2026/12/11/retirement-planning.html) introduced a detailed plan for managing one's finances leading toward retirement.
 I provided the **What** and **How** of retirement planning, but left out the broader financial philosophy behind the plan.
-I had included more of that philosophy in earlier drafts, but felt it cluttered the plan and obscured the primary focus of the blog entry.
+I had included more of that philosophy in earlier drafts of the Retirement Planning blog entry, but felt the additional content cluttered the plan and obscured the primary focus of the blog entry.
 
 Therefore, I'm following up the Retirement Planning blog entry with this Financial Philosophy entry.
 It will provide some of the **Why** behind my retirement plan, along with some of my other opinions about personal finance.
@@ -15,7 +15,7 @@ It will provide some of the **Why** behind my retirement plan, along with some o
 This blog entry is a collection of ideas that can largely stand on their own.
 Think of it as a set of small essays.
 Almost everything presented here is something I've learned from others.
-I don't claim that these ideas are original to me.
+I don't claim that these ideas are mine originally.
 
 I expect to modify this page in the future as I learn more and my opinions change.
 
@@ -39,7 +39,6 @@ Without changes to the program, future benefits may be reduced.
 I view Social Security as supplemental retirement income rather than a primary source of support.
 
 Personal Saving and Investing has become increasingly important as the other two pillars have weakened.
-Traditional employer pensions are less common, and government pensions face financial challenges.
 Consequently, individuals must take greater responsibility for funding their own retirement.
 This is why I focused on Personal Saving and Investing in my [Retirement Planning](https://jhumelsine.github.io/2026/12/11/retirement-planning.html) blog entry.
 
@@ -89,14 +88,14 @@ They seem quite different, yet when I tried to define them in the context of mon
 
 The distinction is context.
 Those experiencing fear are concerned that they won't have enough to survive.
-Those experiencing greed are concerned that they won't be able to retain what they already have.
+Those experiencing greed are concerned that they won't be able to retain what they have already accumulated.
 
 Fear paralyzes. Greed hoards.
 
 Saving and investing address fear.
 Giving and generosity address greed.
 
-I want to address giving and generosity, since I've previously covered saving and investing.
+I want to address greed via giving and generosity, since I've previously covered fear via saving and investing in previous blog entries.
 Make giving a regular part of your financial practice.
 What you choose to support is a personal decision.
 Consider your house of worship, university, medical research, the arts, and so on.
@@ -110,7 +109,7 @@ When you regularly give away some of what you have, you begin to recognize that 
 You learn to distinguish between what you need, what you want, and what you can share with others.
 
 This idea of contentment isn't new.
-St. Paul described learning to be content in both abundance and need when he wrote to the Philippians.
+St. Paul described learning how to be content in both abundance and need when he wrote to the Philippians.
 He had experienced both having plenty and going without, yet learned not to let either circumstance determine his contentment.
 ([Philippians 4:12](https://www.biblegateway.com/passage/?search=Philippians%204%3A12&version=NRSVUE))
 
@@ -120,8 +119,8 @@ Overspending can result from making many small purchases without recognizing the
 Author [David Bach](https://en.wikipedia.org/wiki/David_Bach_(author)) coined the term [Latte Factor](https://www.becomingminimalist.com/latte-factor/) about 25 years ago.
 He developed the concept following a conversation with a woman at one of his seminars.
 She complained that she didn't have enough margin to fund her retirement.
-She explained that she stopped for coffee almost every morning before work, usually picking up a muffin or snack too.
-A coworker chimed in that she also bought coffee and a snack during their mid-morning break.
+In describing her day, she mentioned that she stopped for coffee most mornings before work and usually picking up a muffin or snack too.
+A coworker chimed in revealing that she also bought coffee and a snack during their mid-morning break.
 Bach did a little back-of-the-envelope math and quickly showed her how much these habits were costing her.
 **The Latte Factor** was born.
 
@@ -166,7 +165,7 @@ Look for inexpensive or free alternatives to more costly entertainment.
 Here are a few examples:
 - **On your own**: Visit the public library. Books, magazines, and many other resources are free.
 - **With friends**: Host a game night. Order a pizza, pour some sodas, put on some music, and settle in for an evening of _Settlers of Catan_.
-- **In the community**: Attend a free concert in the park or a local high school sporting event.
+- **In the community**: Attend a free concert in the park or a local high school sporting or performance event.
 
 This doesn't mean that you never indulge yourself.
 Just don't do it as frequently, especially if you have a tight spending plan.
@@ -188,7 +187,7 @@ There are many ways for couples to manage their household finances as a team.
 
 Schedule regular “money dates” to discuss household finances and goals. At the beginning, these money dates might be weekly. As you develop a shared understanding of your financial plan and automate more of its execution, you may find that less frequent meetings are sufficient.
 
-In these meetings, clarify your goals and monitor your progress toward achieving them. As you meet goals or even smaller milestones, celebrate your progress. Go out on a date. Take a walk in a park. Just make sure you acknowledge your progress.
+In these meetings, clarify your goals and monitor your progress toward achieving them. As you meet goals or even smaller milestones, celebrate your progress. Go out on a real date. Take a walk in a park. Just make sure you acknowledge your progress.
 
 Make sure you agree on your level of investment risk. One person may be able to sleep soundly with a certain level of risk, while their partner is too nervous to even fall asleep. Find a level of risk that you are both comfortable with. You can do this by choosing less volatile investments or limiting your exposure to riskier ones. It's not worth the stress.
 
@@ -233,10 +232,10 @@ While some people receive windfalls, it's best not to depend on them.
 Windfalls come in several forms:
 * **Lottery** - Yes, there are big winners, but they are few and far between. Please don't play the lottery regularly, especially as a way to build wealth. I subscribe to [Fran Lebowitz's](https://www.goodreads.com/quotes/85215-i-figure-you-have-the-same-chance-of-winning-the) philosophy about the lottery: _I figure you have the same chance of winning the lottery whether you play or not._ If you want to buy an occasional ticket when the jackpot grows to incredible levels, have a little fun. Treat it as entertainment while dreaming about the possibilities. That's probably all you'll get out of it.
 * **Speculation** - I lump several activities into this category: online gambling, prediction markets, day trading, futures and options, cryptocurrencies, etc. These activities aren't necessarily gambling, but people often approach them with a gambler's mentality, hoping for a quick windfall. There may be some upside, but I suspect many participants lose money. Much like the lottery, if these activities are too alluring to ignore, treat them as entertainment rather than a way to build wealth. Set aside a fixed amount of money that you can afford to lose, and have fun. Good luck to you.
-* **Stock Options** - Yes, there are big winners here too, but don't count on it. I joined a pre-IPO startup in 2000. My stock options represented about 0.1% of the company. Based on the market valuations of comparable publicly traded companies, I estimated my stake could be worth about $8 million. Then the dot-com bubble burst. By the time I could sell my vested options, the stock had lost most of its value. I held onto them far too long. As additional options vested, the stock continued to decline. On the last day I still had options, I managed to sell some of them for a total profit of about $21.22. I tried not to blow it all on a yacht.
+* **Stock Options** - Yes, there are big winners here too, but don't count on it. I joined a pre-IPO startup in 2000. My stock options represented about 0.1% ownership of the company. Based on the market valuations of comparable publicly traded companies, I estimated my stake could be worth about $8 million. Then the dot-com bubble burst. By the time I could sell my vested options, the stock had lost most of its value. I held onto them far too long. As additional options vested, the stock continued to decline. On the last day I still had options, I managed to sell some of them for a total profit of about $21.22. I tried not to blow it all on a yacht.
 * **Inheritance** - This is probably the most predictable of these windfalls, but it's still not guaranteed. If you're fortunate enough to have parents or other family members who have accumulated wealth, some of it may eventually cascade down to you and other beneficiaries. The big question is when, and you may not even know how much to expect. As I wrote about [Inheritance](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#parents) previously: _... inheritance is not evenly distributed from one generation to the next, and you cannot determine when you receive it. ... Your best bet for parental support and a significant inheritance is to choose your parents wisely._
 
-I eschew gambling and speculation, but encourage investing in the stock market.
+I eschew gambling and speculation, but I encourage investing in the stock market.
 Both risk losing money.
 Some may argue that I'm contradicting myself.
 While gambling and investing in the market both involve risk, I see a difference.
@@ -262,7 +261,7 @@ Businesses use debt to expand their operations, possibly by issuing [bonds](http
 
 Use debt to acquire something that would otherwise be difficult to afford, provided it has the potential to appreciate in value or improve your future earning power.
 
-Two common uses of this type of debt are:
+Two common uses of this type of household debt are:
 * Taking out a mortgage to purchase a home, since historically home values tend to appreciate over time. I'd also include borrowing for major home renovations, which can increase the home's value while allowing you to enjoy the improvements.
 * Taking out student loans for college, since those with college degrees tend to have greater earning power than those who do not.
 
@@ -276,14 +275,14 @@ Automobiles generally depreciate in value from the moment you drive them off the
 My family buys previously leased cars. We let the person who leased the car absorb much of the initial depreciation, typically over the first three years, and then buy the car at a lower price.
 
 # Disability and Life Insurance
-Consider disability and life insurance, especially if anyone depends upon your income.
+Consider disability and life insurance, especially if anyone depends upon your income, and that includes you too.
 
 If you had a money-making machine in your basement or garage that produced the money your family lived off of, you'd insure it.
 [You](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#you) are that money-making machine.
 
 You may no longer be able to earn money for your family if you become disabled or die.
 Insurance provides protection against the loss of that income.
-We purchase it to help provide for the people we love when we're no longer able to provide for them ourselves.
+We purchase it to provide for the people we love when we're no longer able to provide for them ourselves.
 
 If you don't have any dependents, then you probably don't need life insurance.
 However, it may be wise to consider disability insurance even if you don't have dependents.
@@ -313,11 +312,9 @@ The premiums took my breath away.
 [Medicare](https://www.ssa.gov/medicare) is available to most Americans when they reach the age of 65, provided they meet the eligibility requirements. You may also qualify earlier under certain circumstances, such as a disability.
 There are several coverage options, with different levels of coverage and premiums.
 The nomenclature is confusing.
-I'd recommend getting help from a Medicare broker or a State Health Insurance Assistance Program (SHIP) counselor to walk you through the process.
-
 Medicare is not free healthcare.
-It is health insurance for those who qualify.
 It is not necessarily cheap either.
+I'd recommend getting help from a Medicare broker or a State Health Insurance Assistance Program (SHIP) counselor to walk you through the process.
 
 [Medicaid](https://www.medicaid.gov/) is a government entitlement program that provides health coverage to eligible people with limited incomes.
 It is frequently the subject of political debate, with proposals and legislation seeking to reduce funding, restrict eligibility, or add requirements for recipients.
@@ -344,7 +341,7 @@ Found money is always fun, even if it was technically your money all along.
 Unclaimed financial assets in the United States are often turned over to the state for safekeeping.
 These can include bank accounts that have had no activity for a long time, paychecks that were never deposited, dividend checks that were never cashed, etc.
 
-This process is commonly referred to as **escheat**, a term used in the administration of unclaimed property that most people have probably never heard.
+This process is commonly referred to as **escheat**, a term used in the administration of _unclaimed property_ that most people have probably never heard.
 I learned about escheat accounts from NPR's Planet Money podcast episode: [Escheat Show](https://www.npr.org/2020/01/24/799345159/episode-967-escheat-show).
 
 The state may attempt to contact the owner, but you shouldn't count on that.
