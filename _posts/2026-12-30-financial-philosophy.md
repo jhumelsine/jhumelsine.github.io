@@ -291,33 +291,38 @@ You may need a source of income if you become disabled, even temporarily.
 What you receive through your employer's benefits may be sufficient.
 
 # Medical Coverage
-Most industrial countries provide state based medical services for their citizens.
+Most other developed countries provide universal healthcare coverage for their citizens.
 The United States does not.
 
 [***66.5% of all bankruptcies are caused directly by medical expenses, affecting 530,000 families annually***](https://americanhumanrightsinitiativefoundation.org/blogs/millions-in-medical-debt)
 
+The underlying study includes both medical expenses and lost income due to illness as contributing factors.
+The statistic illustrates how serious the financial consequences of medical problems can be.
+
 Make sure you have medical insurance.
-Most full-time Americans receive some form of medical insurance as a benefit of employment.
-Part-time employees are left scrambling for themselves.
+Many full-time Americans receive medical insurance as a benefit of employment.
+Those who don't have access to employer-sponsored coverage need to find it on their own.
 
-The [Affordable Care Act](https://www.irs.gov/affordable-care-act/individuals-and-families) (ACA, but also known as Obamacare) is one option for those who have to find their own health care plan.
+The [Affordable Care Act](https://www.irs.gov/affordable-care-act/individuals-and-families) (ACA, but also known as Obamacare) is one option for those who need to obtain their own health insurance.
 
-[COBRA](https://www.dol.gov/general/topic/health-plans/cobra) is a temporary option for those who leave from which they received medical insurance.
-COBRA allows you to continue with your previous employer's health plan for 18 months, but you have to pay the entire premium, including your former employer's contribution.
-I was been eligible for COBRA when I was laid off.
+[COBRA](https://www.dol.gov/general/topic/health-plans/cobra) is a temporary option for those who lose their employer-provided medical insurance.
+COBRA generally allows you to continue with your previous employer's health plan for 18 months after losing your job or having your hours reduced. However, you have to pay the entire premium, including your former employer's contribution, plus a possible 2% administrative fee.
+I was eligible for COBRA when I was laid off.
 The premiums took my breath away.
 
-[Medicare](https://www.ssa.gov/medicare) is provided to all US citizens who have paid into it throughout their career upon reaching the age of 65.
-There are different plans with a range of coverage and premiums.
+[Medicare](https://www.ssa.gov/medicare) is available to most Americans when they reach the age of 65, provided they meet the eligibility requirements. You may also qualify earlier under certain circumstances, such as a disability.
+There are several coverage options, with different levels of coverage and premiums.
 The nomenclature is confusing.
-I'd recommend a Medicare broker to walk you though the process.
+I'd recommend getting help from a Medicare broker or a State Health Insurance Assistance Program (SHIP) counselor to walk you through the process.
 
 Medicare is not free healthcare.
-It is a guaranteed healthcare plan.
+It is health insurance for those who qualify.
 It is not necessarily cheap either.
 
-[Medicaid](https://www.medicaid.gov/) is an entitlement for those who can't obtain medical coverage.
-It is often under attack to be canceled or having additional requirements added to it.
+[Medicaid](https://www.medicaid.gov/) is a government entitlement program that provides health coverage to eligible people with limited incomes.
+It is frequently the subject of political debate, with proposals and legislation seeking to reduce funding, restrict eligibility, or add requirements for recipients.
+
+Navigating the healthcare system in the United States can be complicated and expensive. Unlike many other developed countries, we don't have a universal system. Where you work, how old you are, your income, and your personal circumstances can all affect your options.
 
 # Renters Insurance
 If you own a car or a home with a mortgage, insurance is mandatory.
