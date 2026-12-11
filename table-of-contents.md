@@ -295,6 +295,7 @@ Here are some suggestions toward thinking about your career:
 * [Job Loss](https://jhumelsine.github.io/2024/08/11/jobsearch.html) - Software Engineering has been a great career for me, but it wasn't without a few bumps in the road. I wrote this blog when others I knew in the industry were running into the same bumpy road in their careers.
 * [Retirement Introduction](https://jhumelsine.github.io/2026/11/06/retirement-introduction.html) - Introducing retirement and the importance of preparing for it.
     * [Financial Literacy](https://jhumelsine.github.io/2026/11/13/financial-literacy.html) - Defining the personal and household financial concepts that form the foundation for retirement planning
+    * [Retirement Financial Planning](https://jhumelsine.github.io/2026/12/11/retirement-planning.html) - Planning for retirement alongside personal and household financial goals
 * More to come ...
 
 # Reference
