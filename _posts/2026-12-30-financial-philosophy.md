@@ -206,13 +206,14 @@ Ask friends for recommendations. Interview several planners. Ask about their inv
 ## Somewhere in Between
 Many large investment houses, such as Vanguard and Fidelity, offer some degree of advice over the phone. This can be a good starting point for someone who isn't ready to engage a dedicated financial planner. They can provide guidance on specific investment questions and vehicles, but the advice may be more general and less tailored to your individual circumstances. This is like getting therapy by calling "Dr. Phil" rather than seeing a dedicated therapist who understands your individual circumstances.
 
-# Windfalls
-I think there's a fourth leg to the [Retirement Pillars](#retirement-pillars) stool that's rarely mentioned: **Windfalls**.
+# The Temptation of Easy Money
+Who wouldn't like to get rich quickly? The prospect of making a lot of money with little effort is certainly appealing. Unfortunately, many of these opportunities are more about wishful thinking than sound financial planning.
 
-I generally consider a windfall to be a significant sum of money, which may be unexpected. What qualifies as significant will vary from person to person.
-While some people receive windfalls, it's best not to depend on them.
+There are several ways people might come into a significant amount of money, but most aren't something you can count on. Some involve pure luck, others involve taking substantial risks, and even seemingly dependable sources can be uncertain.
 
-Windfalls come in several forms:
+My philosophy is **Slow and Steady Wins the Race**. Building wealth takes time, discipline, and consistent effort. Don't let the temptation of easy money distract you from that.
+
+Temptations come in several forms:
 * **Lottery** - Yes, there are big winners, but they are few and far between. Please don't play the lottery regularly, especially as a way to build wealth. I subscribe to [Fran Lebowitz's](https://www.goodreads.com/quotes/85215-i-figure-you-have-the-same-chance-of-winning-the) philosophy about the lottery: _I figure you have the same chance of winning the lottery whether you play or not._ If you want to buy an occasional ticket when the jackpot grows to incredible levels, have a little fun. Treat it as entertainment while dreaming about the possibilities. That's probably all you'll get out of it.
 * **Speculation** - I lump several activities into this category: online gambling, prediction markets, day trading, futures and options, cryptocurrencies, etc. These activities aren't necessarily gambling, but people often approach them with a gambler's mentality, hoping for a quick windfall. There may be some upside, but I suspect many participants lose money. Much like the lottery, if these activities are too alluring to ignore, treat them as entertainment rather than a way to build wealth. Set aside a fixed amount of money that you can afford to lose, and have fun. Good luck to you.
 * **Stock Options** - Yes, there are big winners here too, but don't count on it. I joined a pre-IPO startup in 2000. My stock options represented about 0.1% ownership of the company. Based on the market valuations of comparable publicly traded companies, I estimated my stake could be worth about $8 million. Then the dot-com bubble burst. By the time I could sell my vested options, the stock had lost most of its value. I held onto them far too long. As additional options vested, the stock continued to decline. On the last day I still had options, I managed to sell some of them for a total profit of about $21.22. I tried not to blow it all on a yacht.
