@@ -1,6 +1,6 @@
 ---
 title: WORK IN PROGRESS – Financial Philosophy
-description: TBD
+description: A grab bag of financial topics, from protecting your income and possessions to finding money you didn't know you had.
 unlisted: true
 ---
 
