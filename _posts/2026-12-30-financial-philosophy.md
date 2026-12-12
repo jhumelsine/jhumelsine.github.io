@@ -150,7 +150,7 @@ Here are a few examples:
 This doesn't mean that you never indulge yourself.
 Just don't do it as frequently, especially if you have a tight spending plan.
 
-# Form a Team
+# Build Your Support Network
 Designing and executing a financial plan is rarely something we do entirely on our own.
 It's good to have others to bounce ideas off of.
 
@@ -174,6 +174,9 @@ Make sure you agree on your level of investment risk. One person may be able to 
 As for day-to-day finances, some families use a joint checking account. Others prefer separate checking accounts. Still others use a joint checking account for major household purchases and smaller, separate accounts for personal purchases.
 
 There is no one perfect way to do this. Every couple may be different. What’s important is that both partners share the same vision and agree with the approach taken.
+
+## Friends
+Friends can be another source of financial ideas and advice. While discussing personal finances in detail can be uncomfortable for many people, you may find friends willing to share their general financial philosophies, experiences, and lessons learned. They may also be able to recommend financial professionals they've worked with. You don't need to share your financial statements to benefit from someone else's experience.
 
 ## Doing your own thing
 Many people enjoy personal financial planning. It’s a hobby. Browse the personal finance magazine rack or book section at a bookstore. There are dozens of magazines and hundreds of books on the subject. There are also several cable channels and countless podcasts dedicated to personal finance.
