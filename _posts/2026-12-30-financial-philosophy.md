@@ -81,37 +81,17 @@ The following is a collection of financial themes drawn from various religious t
 * **Stewardship Mindset:** Prioritize contentment over endless accumulation, viewing wealth as a resource to be managed responsibly for the benefit of family and society.
 
 # Fear and Greed
-Two primary emotions associated with money are **fear** and **greed**.
-They seem quite different, yet when I tried to define them in the context of money, I found myself arriving at essentially the same definition for each:
-* **Fear** - _The emotion one has when they don't have enough money._
-* **Greed** - _The emotion one has when they don't have enough money._
+Fear and greed are two emotions that can have a significant influence on our financial decisions. Interestingly, when I tried to define them, I kept coming back to the same underlying concern: not having enough money.
 
-The distinction is context.
-Those experiencing fear are concerned that they won't have enough to survive.
-Those experiencing greed are concerned that they won't be able to retain what they have already accumulated.
+Fear is the concern that you won't have enough to meet your needs, either now or in the future. Greed is the concern that you won't be able to hold on to what you have accumulated. Fear can keep you from taking reasonable risks, while greed can keep you from ever feeling that you have enough.
 
-Fear paralyzes. Greed hoards.
+Saving and investing help address fear by providing financial security and preparing for the future. But accumulating wealth can become an end in itself if we're not careful. Giving and generosity help address greed by reminding us that money has value beyond what we keep for ourselves.
 
-Saving and investing address fear.
-Giving and generosity address greed.
+I believe saving, investing, and giving are all important. Together, they help keep fear and greed in check so that neither emotion dominates our financial decisions. We need to save for the future, invest for growth, and share some of what we have with others.
 
-I want to address greed via giving and generosity, since I've previously covered fear via saving and investing in previous blog entries.
-Make giving a regular part of your financial practice.
-What you choose to support is a personal decision.
-Consider your house of worship, university, medical research, the arts, and so on.
-The amount doesn't matter as much as making giving a habit.
+Giving and generosity are another important part of keeping greed in check. Giving is a personal decision. You should choose the causes that matter to you and decide how much you can afford to give. The amount is less important than developing the habit of giving. Generosity can change how you define **enough**. Instead of always thinking about what more you could accumulate, you begin to consider what you can do with what you already have.
 
-Don't give only because of what you can do for the charity.
-Give because of what being altruistic can do for you.
-
-Generosity can change how you define **enough**.
-When you regularly give away some of what you have, you begin to recognize that you don't need to keep accumulating more to feel financially secure.
-You learn to distinguish between what you need, what you want, and what you can share with others.
-
-This idea of contentment isn't new.
-St. Paul described learning how to be content in both abundance and need when he wrote to the Philippians.
-He had experienced both having plenty and going without, yet learned not to let either circumstance determine his contentment.
-([Philippians 4:12](https://www.biblegateway.com/passage/?search=Philippians%204%3A12&version=NRSVUE))
+This brings us to contentment. In [Philippians 4:12](https://www.biblegateway.com/passage/?search=Philippians%204%3A12&version=NRSVUE), St. Paul writes about knowing how to live with both abundance and need. Contentment doesn't depend on how much money you have. It's about being comfortable with what you have and not allowing either the fear of having too little or the greed for having more to control your life.
 
 # The Latte Factor
 Overspending can result from making many small purchases without recognizing their cumulative cost.
