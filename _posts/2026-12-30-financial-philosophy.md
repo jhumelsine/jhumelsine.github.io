@@ -263,7 +263,7 @@ My family buys previously leased cars. We let the person who leased the car abso
 Consider disability and life insurance, especially if anyone depends upon your income, and that includes you too.
 
 If you had a money-making machine in your basement or garage that produced the money your family lived off of, you'd insure it.
-[You](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#you) are that money-making machine.
+In my [Retirement Planning article](https://jhumelsine.github.io/2026/12/11/retirement-planning.html), [You](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#you) are a money-making machine. Your ability to earn an income is one of your most valuable assets, and it's worth protecting.
 
 You may no longer be able to earn money for your family if you become disabled or die.
 Insurance provides protection against the loss of that income.
