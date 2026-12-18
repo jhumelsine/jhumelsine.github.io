@@ -1,5 +1,5 @@
 ---
-title: WORK IN PROGRESS – Financial Philosophy
+title: DRAFT OPEN FOR REVIEW AND COMMENTS – Financial Philosophy
 description: A grab bag of financial topics, from protecting your income and possessions to finding money you didn't know you had.
 unlisted: true
 ---
