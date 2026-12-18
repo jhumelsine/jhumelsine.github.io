@@ -240,13 +240,14 @@ Slices of the pie are still swapped back and forth, but more importantly, the pi
 # Good vs Bad Debt
 I wrote about [eliminating high-interest consumer debt](https://jhumelsine.github.io/2026/12/11/retirement-planning.html#eliminate-high-interest-consumer-debt) in the Retirement Planning article.
 
-Not all debt is necessarily bad.
+Debt isn't necessarily bad.
+It's a tool, and whether it's useful or harmful depends on how you use it.
 Businesses use debt to expand their operations, possibly by issuing [bonds](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#loans). The idea is to borrow money to make the operation more productive and profitable. After all, it takes money to make money.
 
 Use debt to acquire something that would otherwise be difficult to afford, provided it has the potential to appreciate in value or improve your future earning power.
 
 Two common uses of this type of household debt are:
-* Taking out a mortgage to purchase a home, since historically home values tend to appreciate over time. I'd also include borrowing for major home renovations, which can increase the home's value while allowing you to enjoy the improvements.
+* Taking out a mortgage to purchase a home, since homes have historically tended to appreciate in value over the long term. I'd also include borrowing for major home renovations, which can increase the home's value while allowing you to enjoy the improvements.
 * Taking out student loans for college, since those with college degrees tend to have greater earning power than those who do not.
 
 But don't go overboard.
