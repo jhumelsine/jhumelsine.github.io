@@ -33,7 +33,7 @@ The Retirement Stool is an antiquated model that no longer reflects the retireme
 
 Traditional employer pensions have largely disappeared from the private sector, although they remain common in certain sectors, such as public service.
 
-Government Pensions, such as [Social Security](https://en.wikipedia.org/wiki/Social_Security_(United_States)) in the United States, face financial challenges due to shifting demographics.
+Government Pensions, such as [Social Security](https://en.wikipedia.org/wiki/Social_Security_(United_States)) in the United States, face financial challenges due to aging demographics.
 The population is getting older, and there are fewer workers supporting each retiree.
 Without changes to the program, future benefits may be reduced.
 I view Social Security as supplemental retirement income rather than a primary source of support.
@@ -47,7 +47,7 @@ The steps in my [Retirement Plan](https://jhumelsine.github.io/2026/12/11/retire
 Rather, my plan is an amalgam of ideas drawn from several financial plans I've encountered.
 
 Here are some of the sources that inspired my plan:
-* [Crown Financial](https://www.crown.org/) created a [Money Map](https://www.crown.org/money-map-download/), a faith-based, seven-step guide to achieving financial freedom through debt-free living. Here's a [one-page summary](https://i.pinimg.com/originals/cf/15/56/cf155699cac07b4477468cd800ccbe53.jpg).
+* [Crown Financial](https://www.crown.org/) created a [Money Map](https://www.crown.org/money-map-download/), a faith-based, seven-step guide to achieving debt-free financial freedom. Here's a [one-page summary](https://i.pinimg.com/originals/cf/15/56/cf155699cac07b4477468cd800ccbe53.jpg).
 * [Dave Ramsey](https://en.wikipedia.org/wiki/Dave_Ramsey) has his own faith-based [Seven Baby Steps](https://www.ramseysolutions.com/dave-ramsey-7-baby-steps) program. The steps guide people from getting out of debt to building wealth and giving generously. I don't agree with everything that comes out of Dave Ramsey's mouth, but I think this plan is reasonable.
 * [David Bach](https://en.wikipedia.org/wiki/David_Bach_(author)) presented his secular personal financial plan in [_The Automatic Millionaire_](https://blog.12min.com/the-automatic-millionaire-summary/). I think he should have titled his book _The Automated Millionaire_. One doesn't become a millionaire automatically with his plan. Rather, automation makes it easier to consistently follow a process that gradually builds wealth.
 * [Millionaires in America: How common is it to have a 7-figure net worth?](https://finance.yahoo.com/personal-finance/banking/article/how-many-millionaires-in-america-205846046.html) is a Yahoo Finance article. Its _Millionaire Money Habits to Adopt_ section reinforces many of the same financial principles found in my plan and the other sources.
@@ -84,6 +84,12 @@ The following is a collection of financial themes drawn from various religious t
 Fear and greed are two emotions that can have a significant influence on our financial decisions. Interestingly, when I tried to define them, I kept coming back to the same underlying concern: not having enough money.
 
 Fear is the concern that you won't have enough to meet your needs, either now or in the future. Greed is the concern that you won't be able to hold on to what you have accumulated. Fear can keep you from taking reasonable risks, while greed can keep you from ever feeling that you have enough.
+
+[Benjamin Franklin](https://www.goodreads.com/quotes/10552232-the-poor-have-little-beggars-none-the-rich-too-much) summarized it nicely in _Poor Richard's Almanac_:
+>The poor have little,\
+>&nbsp;&nbsp;&nbsp;&nbsp;beggars none.\
+>The rich too much.\
+>&nbsp;&nbsp;&nbsp;&nbsp;Enough? Not one.
 
 Saving and investing help address fear by providing financial security and preparing for the future. But accumulating wealth can become an end in itself if we're not careful. Giving and generosity help address greed by reminding us that money has value beyond what we keep for ourselves.
 
