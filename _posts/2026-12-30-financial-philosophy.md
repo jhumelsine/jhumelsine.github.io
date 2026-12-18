@@ -346,4 +346,4 @@ I posted my story and the Planet Money link on our company Slack channel.
 Several colleagues found unclaimed property too, with one finding as much as $2,000.
 
 # Summary
-Building wealth is important, but so is protecting it. Make sure you have the right insurance coverage, understand the risks you're taking, and don't overlook opportunities to find money that may be waiting for you.
+Developing a sound financial philosophy is about more than accumulating wealth. It's about making thoughtful decisions about how you earn, save, invest, spend, protect, and share your money. There isn't one right approach for everyone, but learning from others, understanding the choices available to you, and taking responsibility for your financial decisions can help you make the most of what you have.
