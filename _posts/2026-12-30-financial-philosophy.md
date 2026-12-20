@@ -351,5 +351,27 @@ I filed a claim and received a check in about two weeks.
 I posted my story and the Planet Money link on our company Slack channel.
 Several colleagues found unclaimed property too, with one finding as much as $2,000.
 
+# Estate Planning
+There are no U-Haul trailers attached to hearses.
+We can't take it with us.
+Be kind to those you love and document your wishes.
+Don't leave them guessing.
+
+Everyone should consider estate planning, particularly if they have dependents or have accumulated significant assets.
+Estate planning helps ensure that your wishes are followed and makes things easier for those you leave behind.
+
+Estate planning varies among countries and even within them.
+For example, each state in the United States has its own inheritance and estate laws in addition to federal laws.
+Here's a general list of items that may be addressed in estate planning:
+* A last will and testament, which specifies how your assets should be distributed and who should be responsible for carrying out your wishes.
+* Guardians for minor children.
+* A living will, which documents your wishes regarding medical treatment if you're unable to communicate them yourself.
+* A power of attorney, which authorizes someone you trust to make decisions on your behalf if you're unable to do so. This can cover financial matters or healthcare decisions, depending on the type of document.
+
+I don't want to go into specifics, since each jurisdiction can be different.
+This is something that, for the most part, you shouldn't do on your own, especially if you have a reasonably sized estate.
+It can become complicated.
+An estate attorney can help you determine what's appropriate for your circumstances and ensure your documents are properly prepared and legally valid.
+
 # Summary
 Developing a sound financial philosophy is about more than accumulating wealth. It's about making thoughtful decisions about how you earn, save, invest, spend, protect, and share your money. There isn't one right approach for everyone, but learning from others, understanding the choices available to you, and taking responsibility for your financial decisions can help you make the most of what you have.
