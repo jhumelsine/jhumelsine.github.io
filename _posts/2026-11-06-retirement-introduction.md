@@ -11,8 +11,8 @@ This retirement series will consist of (URL links TBD):
 * [Retirement Introduction](#introduction) - Introducing retirement and the importance of preparing for it
 * [Financial Literacy](https://jhumelsine.github.io/2026/11/13/financial-literacy.html) - Defining the personal and household financial concepts that form the foundation for retirement planning
 * [Retirement Financial Planning](https://jhumelsine.github.io/2026/12/11/retirement-planning.html) - Planning for retirement alongside personal and household financial goals
+* [Financial Philosophy](https://jhumelsine.github.io/2026/12/26/financial-philosophy.html) - A grab bag of financial topics, from protecting your income and possessions to finding money you didn't know you had.
 * Retirement Activities - Exploring how to use the time retirement provides to pursue personal interests
-* Retirement Financial Philosophy
 * Retirement Options in the United States - Exploring US retirement accounts and tax provisions that encourage saving and investing for retirement
 * Financial Mathematics - Exploring and deriving financial formulas
 
