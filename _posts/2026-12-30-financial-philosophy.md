@@ -43,7 +43,7 @@ Consequently, individuals must take greater responsibility for funding their own
 This is why I focused on Personal Saving and Investing in my [Retirement Planning](https://jhumelsine.github.io/2026/12/11/retirement-planning.html) blog entry.
 
 # The Plan Inspiration
-The steps in my [Retirement Plan](https://jhumelsine.github.io/2026/12/11/retirement-planning.html) aren't original ideas.
+The steps in my [Retirement Plan](https://jhumelsine.github.io/2026/12/11/retirement-planning.html) aren't my original ideas.
 Rather, my plan is an amalgam of ideas drawn from several financial plans I've encountered.
 
 Here are some of the sources that inspired my plan:
@@ -69,7 +69,7 @@ It includes advice such as:
 
 Author [George Samuel Clason](https://en.wikipedia.org/wiki/George_Samuel_Clason) presented these principles in his own stylized way. They correspond to [Live Beneath Your Means](https://jhumelsine.github.io/2026/12/11/retirement-planning.html#live-beneath-your-means) and the [Power of Compound Interest](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#time) from my earlier blog entries.
 
-Clason fictionalized financial wisdom in the ancient world, but we don't need fiction to find examples of these ideas.
+Clason fictionalized financial wisdom in the ancient world, but we don't need fiction to find examples of these ideas from the ancient world.
 Many religious texts contain passages relating to personal and household financial management. They offer another perspective on how long some of these principles have been recognized.
 
 Many modern financial principles have roots in ideas expressed in religious texts throughout history.
@@ -83,7 +83,7 @@ The following is a collection of financial themes drawn from various religious t
 # Fear and Greed
 Fear and greed are two emotions that can have a significant influence on our financial decisions. Interestingly, when I tried to define them, I kept coming back to the same underlying concern: not having enough money.
 
-Fear is the concern that you won't have enough to meet your needs, either now or in the future. Greed is the concern that you won't be able to hold on to what you have accumulated. Fear can keep you from taking reasonable risks, while greed can keep you from ever feeling that you have enough.
+Fear is the concern that you won't have enough to meet your needs, either now or in the future. Greed is the concern that you won't be able to hold on to what you have accumulated. Fear can keep you from implementing a sound plan, while greed can keep you from ever feeling that you have enough.
 
 [Benjamin Franklin](https://www.goodreads.com/quotes/10552232-the-poor-have-little-beggars-none-the-rich-too-much) summarized it nicely in _Poor Richard's Almanac_:
 >The poor have little,\
@@ -104,8 +104,8 @@ Overspending can result from making many small purchases without recognizing the
 
 Author [David Bach](https://en.wikipedia.org/wiki/David_Bach_(author)) coined the term [Latte Factor](https://www.becomingminimalist.com/latte-factor/) about 25 years ago.
 He developed the concept following a conversation with a woman at one of his seminars.
-She complained that she didn't have enough margin to fund her retirement.
-In describing her day, she mentioned that she stopped for coffee most mornings before work and usually picking up a muffin or snack too.
+She complained that she didn't have enough margin in her spending plan to fund her retirement.
+In describing her day, she mentioned that she stopped for coffee most mornings before work and usually picked up a muffin or snack too.
 A coworker chimed in revealing that she also bought coffee and a snack during their mid-morning break.
 Bach did a little back-of-the-envelope math and quickly showed her how much these habits were costing her.
 **The Latte Factor** was born.
@@ -122,6 +122,7 @@ That's __$6 * 3 * 50__ or __$900__ annually.
 Remember that [Anna and Billy](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#a-comparison-example) each contributed $1,000 annually to their retirement accounts, but at different stages of their careers.
 Let's imagine they had a third sibling who contributed the same $1,000 annually throughout their entire career.
 Using the same assumptions as our earlier example, that sibling would have $790,795 at retirement.
+A daily latte habit could cost you dearly.
 
 The Latte Factor has become a bit of a cliché, and many critics accuse Bach of blaming the victim.
 They argue that a daily latte isn't the problem.
@@ -207,7 +208,7 @@ The two most important characteristics of a financial planner are:
 * You need to trust your planner to act in your best interests.
 * Your planner needs to understand and share your core values and financial priorities.
  
-Ask friends for recommendations. Interview several planners. Ask about their investment philosophy. Ask how they are compensated, since compensation varies depending upon the type of planner. Ask about their qualifications and experience. Ask for references from their clients.
+Ask friends for recommendations. Interview several planners. Ask about their investment philosophy. Ask how they are compensated, since compensation varies depending upon the type of planner. Ask if they're a [fiduciary](https://en.wikipedia.org/wiki/Fiduciary) or whether they have any other certification. Ask about their qualifications and experience. Ask for references from their clients.
  
 ## Somewhere in Between
 Many large investment houses, such as Vanguard and Fidelity, offer some degree of advice over the phone. This can be a good starting point for someone who isn't ready to engage a dedicated financial planner. They can provide guidance on specific investment questions and vehicles, but the advice may be more general and less tailored to your individual circumstances. This is like getting therapy by calling "Dr. Phil" rather than seeing a dedicated therapist who understands your individual circumstances.
@@ -258,7 +259,7 @@ Two common uses of this type of household debt are:
 
 But don't go overboard.
 Make sure that the debt is manageable within your means.
-For example, don't take out an $8 million mortgage on a $100 thousand salary.
+For example, don't take out an $8 million mortgage on a $100,000 annual salary.
 Additionally, taking out $250,000 in student loans might make sense for medical school, given the potential earnings of a medical career. Taking out the same amount to pursue a career in social work or education is harder to justify financially. These are important professions, but they generally don't offer the same earning potential.
 
 Automobiles generally depreciate in value from the moment you drive them off the lot. Unlike a mortgage or student loan, an automobile loan finances an asset that is losing value. I'd rather see someone buy a less expensive car or a used car than take on an automobile loan.
@@ -269,7 +270,7 @@ My family buys previously leased cars. We let the person who leased the car abso
 Consider disability and life insurance, especially if anyone depends upon your income, and that includes you too.
 
 If you had a money-making machine in your basement or garage that produced the money your family lived off of, you'd insure it.
-In my [Retirement Planning article](https://jhumelsine.github.io/2026/12/11/retirement-planning.html), [You](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#you) are a money-making machine. Your ability to earn an income is one of your most valuable assets, and it's worth protecting.
+In my [Retirement Planning](https://jhumelsine.github.io/2026/12/11/retirement-planning.html) article, [You](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#you) are a money-making machine. Your ability to earn an income is one of your most valuable assets, and it's worth protecting.
 
 You may no longer be able to earn money for your family if you become disabled or die.
 Insurance provides protection against the loss of that income.
