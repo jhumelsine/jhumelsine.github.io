@@ -6,7 +6,7 @@ description: A grab bag of financial topics, from protecting your income and pos
 # Introduction
 My previous blog entry [Retirement Planning](https://jhumelsine.github.io/2026/12/11/retirement-planning.html) introduced a detailed plan for managing one's finances leading toward retirement.
 I provided the **What** and **How** of retirement planning, but left out the broader financial philosophy behind the plan.
-I had included more of that philosophy in earlier drafts of the Retirement Planning blog entry, but felt the additional content cluttered the plan and obscured the primary focus of the blog entry.
+I had included more of that philosophy in earlier drafts of the Retirement Planning blog entry but felt the additional content cluttered the plan and obscured the primary focus of the blog entry.
 
 Therefore, I'm following up the Retirement Planning blog entry with this Financial Philosophy entry.
 It will provide some of the **Why** behind my retirement plan, along with some of my other opinions about personal finance.
@@ -158,14 +158,14 @@ Just don't do it as frequently, especially if you have a tight spending plan.
 
 # Build Your Support Network
 Designing and executing a financial plan is rarely something we do entirely on our own.
-It's good to have others to bounce ideas off of.
+It's good to have others to bounce ideas off.
 
 ## Parents
 Your parents have several more decades of life experience than you do.
 If they've demonstrated sound financial judgment and habits, they can be a great resource, even if only as trusted advisors.
 
 ## Spouse
-If you’re in a committed relationship, you and your partner need to work as a team. This doesn’t mean that each partner is expected to produce 50% of the household income or pay 50% of the household expenses. Your household may live off of one income. One of you may have a head for numbers while the other doesn't.
+If you’re in a committed relationship, you and your partner need to work as a team. This doesn’t mean that each partner is expected to produce 50% of the household income or pay 50% of the household expenses. Your household may live off one income. One of you may have a head for numbers while the other doesn't.
 
 Regardless, you both share responsibility for managing the money in your household. Don't pull against each other financially. This isn't a case of my money or your money. It's not even our money. It's our family's money.
 
@@ -175,7 +175,7 @@ Schedule regular “money dates” to discuss household finances and goals. At t
 
 In these meetings, clarify your goals and monitor your progress toward achieving them. As you meet goals or even smaller milestones, celebrate your progress. Go out on a real date. Take a walk in a park. Just make sure you acknowledge your progress.
 
-Make sure you agree on your level of investment risk. One person may be able to sleep soundly with a certain level of risk, while their partner is too nervous to even fall asleep. Find a level of risk that you are both comfortable with. You can do this by choosing less volatile investments or limiting your exposure to riskier ones. It's not worth the stress.
+Make sure you agree on your level of investment risk. One person may be able to sleep soundly with a certain level of risk, while their partner is too nervous to even fall asleep. Find a level of risk that you are both comfortable with. You can do this by choosing fewer volatile investments or limiting your exposure to riskier ones. It's not worth the stress.
 
 As for day-to-day finances, some families use a joint checking account. Others prefer separate checking accounts. Still others use a joint checking account for major household purchases and smaller, separate accounts for personal purchases.
 
@@ -220,8 +220,8 @@ There are several ways people might come into a significant amount of money, but
 My philosophy is **Slow and Steady Wins the Race**. Building wealth takes time, discipline, and consistent effort. Don't let the temptation of easy money distract you from that.
 
 Temptations come in several forms:
-* **Lottery** - Yes, there are big winners, but they are few and far between. Please don't play the lottery regularly, especially as a way to build wealth. I subscribe to [Fran Lebowitz's](https://www.goodreads.com/quotes/85215-i-figure-you-have-the-same-chance-of-winning-the) philosophy about the lottery: _I figure you have the same chance of winning the lottery whether you play or not._ If you want to buy an occasional ticket when the jackpot grows to incredible levels, have a little fun. Treat it as entertainment while dreaming about the possibilities. That's probably all you'll get out of it.
-* **Speculation** - I lump several activities into this category: online gambling, prediction markets, day trading, futures and options, cryptocurrencies, etc. These activities aren't necessarily gambling, but people often approach them with a gambler's mentality, hoping for a quick windfall. There may be some upside, but I suspect many participants lose money. Much like the lottery, if these activities are too alluring to ignore, treat them as entertainment rather than a way to build wealth. Set aside a fixed amount of money that you can afford to lose, and have fun. Good luck to you.
+* **Lottery** - Yes, there are big winners, but they are few and far between. Please don't play the lottery regularly, especially to build wealth. I subscribe to [Fran Lebowitz's](https://www.goodreads.com/quotes/85215-i-figure-you-have-the-same-chance-of-winning-the) philosophy about the lottery: _I figure you have the same chance of winning the lottery whether you play or not._ If you want to buy an occasional ticket when the jackpot grows to incredible levels, have a little fun. Treat it as entertainment while dreaming about the possibilities. That's probably all you'll get out of it.
+* **Speculation** - I lump several activities into this category: online gambling, prediction markets, day trading, futures and options, cryptocurrencies, etc. These activities aren't necessarily gambling, but people often approach them with a gambler's mentality, hoping for a quick windfall. There may be some upside, but I suspect many participants lose money. Much like the lottery, if these activities are too alluring to ignore, treat them as entertainment rather than a way to build wealth. Set aside a fixed amount of money that you can afford to lose and have fun. Good luck to you.
 * **Stock Options** - Yes, there are big winners here too, but don't count on it. I joined a pre-IPO startup in 2000. My stock options represented about 0.1% ownership of the company. Based on the market valuations of comparable publicly traded companies, I estimated my stake could be worth about $8 million. Then the dot-com bubble burst. By the time I could sell my vested options, the stock had lost most of its value. I held onto them far too long. As additional options vested, the stock continued to decline. On the last day I still had options, I managed to sell some of them for a total profit of about $21.22. I tried not to blow it all on a yacht.
 * **Inheritance** - This is probably the most predictable of these windfalls, but it's still not guaranteed. If you're fortunate enough to have parents or other family members who have accumulated wealth, some of it may eventually cascade down to you and other beneficiaries. The big question is when, and you may not even know how much to expect. As I wrote about [Inheritance](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#parents) previously: _... inheritance is not evenly distributed from one generation to the next, and you cannot determine when you receive it. ... Your best bet for parental support and a significant inheritance is to choose your parents wisely._
 
@@ -268,7 +268,7 @@ My family buys previously leased cars. We let the person who leased the car abso
 # Disability and Life Insurance
 Consider disability and life insurance, especially if anyone depends upon your income, and that includes you too.
 
-If you had a money-making machine in your basement or garage that produced the money your family lived off of, you'd insure it.
+If you had a money-making machine in your basement or garage that produced the money your family lived off, you'd insure it.
 In my [Retirement Planning](https://jhumelsine.github.io/2026/12/11/retirement-planning.html) article, [You](https://jhumelsine.github.io/2026/11/13/financial-literacy.html#you) are a money-making machine. Your ability to earn an income is one of your most valuable assets, and it's worth protecting.
 
 You may no longer be able to earn money for your family if you become disabled or die.
@@ -296,7 +296,7 @@ Those who don't have access to employer-sponsored coverage need to find it on th
 The [Affordable Care Act](https://www.irs.gov/affordable-care-act/individuals-and-families) (ACA, but also known as Obamacare) is one option for those who need to obtain their own health insurance.
 
 [COBRA](https://www.dol.gov/general/topic/health-plans/cobra) is a temporary option for those who lose their employer-provided medical insurance.
-COBRA generally allows you to continue with your previous employer's health plan for 18 months after losing your job or having your hours reduced. However, you have to pay the entire premium, including your former employer's contribution, plus a possible 2% administrative fee.
+COBRA generally allows you to continue with your previous employer's health plan for 18 months after losing your job or having your hours reduced. However, you must pay the entire premium, including your former employer's contribution, plus a possible 2% administrative fee.
 I was eligible for COBRA when I was laid off.
 The premiums took my breath away.
 
@@ -314,7 +314,7 @@ Navigating the healthcare system in the United States can be complicated and exp
 
 # Renters Insurance
 If you own a car or have a mortgage on your home, you're generally required to have insurance.
-However, renters insurance is often overlooked because landlords don't generally require it.
+However, renters' insurance is often overlooked because landlords don't generally require it.
 
 Consider getting it.
 It's generally inexpensive and can protect you against the loss of your personal belongings.
@@ -322,7 +322,7 @@ Think of it like an extension of your [Emergency Fund](https://jhumelsine.github
 
 I worked with someone whose apartment building was destroyed by fire.
 He lost everything.
-He didn't have renters insurance.
+He didn't have renters' insurance.
 
 # Found Money
 Who doesn't get a little thrill of putting on a pair of pants and finding a $20 bill stuffed in one of the pockets that you didn't know about?
