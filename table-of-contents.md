@@ -299,6 +299,7 @@ I was planning to wrap up the Career Path series with a single blog entry about 
 * [Retirement Introduction](https://jhumelsine.github.io/2026/11/06/retirement-introduction.html) - Introducing retirement and the importance of preparing for it.
 * [Financial Literacy](https://jhumelsine.github.io/2026/11/13/financial-literacy.html) - Defining the personal and household financial concepts that form the foundation for retirement planning
 * [Retirement Financial Planning](https://jhumelsine.github.io/2026/12/11/retirement-planning.html) - Planning for retirement alongside personal and household financial goals
+* [Financial Philosophy](https://jhumelsine.github.io/2026/12/26/financial-philosophy.html) - A grab bag of financial topics, from protecting your income and possessions to finding money you didn't know you had.
 * More to come ...
 
 # Reference
