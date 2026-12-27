@@ -17,7 +17,10 @@ One of the nice things about retirement is having more control over how you spen
 
 But what do you do with all that time?
 
-For some people, retirement is an opportunity to pursue interests they've put aside during their working years. For others, it's a chance to discover entirely new interests. And for many, it's simply about having more time for family, friends, and the things they already enjoy. Some may even find that they don't need to fill every available hour with something productive.
+Some people struggle. They feel lost in an ocean of free time in retirement. Some even return to the workforce. I don't identify with these people. While I enjoyed my career, I never want to be tied down by a job ever again.
+
+For me and other retirees like me, retirement provides opportunities.
+Retirement is an opportunity to pursue interests they've put aside during their working years. Retirement is a chance to discover entirely new interests. Retirement is simply about having more time for family, friends, and the things they already enjoy. Retirement is also the opportunity to do nothing. We don't need to fill every available hour with something productive.
 
 There isn't a right or wrong answer. Retirement gives you the freedom to decide what's important to you and how you want to spend your time. The challenge is making the most of that freedom.
 
@@ -31,7 +34,7 @@ It reminded me of a scene from the 1991 movie *City Slickers*. Curly, played by 
 
 <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimovPMVh3wSKHdQ9K_rvUNbJwuEw0GoEiNBIPbj5X4MT9U7n7ILxjAdvKowAePyOY5-EUMPiNVy-vHMoi02nLf7F0muBFBm0dMlK_iNIpDOrwcpzY4j5m4qmWt08p82gyFRolswA/s1600/onething.jpg" alt="City Slickers Curley One Thing Finger" title="https://www.thefaithlog.com/2004/12/one-thing.html" width = "30%" align="left" style="padding-right: 35px;">
 
-I don't subscribe to Ikigai as some grand philosophy, but I like it as a metaphor. What gives us purpose isn't necessarily the same throughout our lives. Our careers may provide much of that purpose during our working years, but retirement gives us an opportunity to redefine it.
+I don't subscribe to ikigai as some grand or personal philosophy, but I like it as a metaphor. What gives us purpose isn't necessarily the same throughout our lives. Our careers may provide much of that purpose during our working years, but retirement gives us an opportunity to redefine it.
 
 For me, living the good life is largely about having the freedom to do what I want to do, even if that means doing nothing. It's not the same thing every day. There are days when I accomplish very little, and I'm perfectly happy with that. I wouldn't want every day to be that way, though. I still enjoy having interests, activities, and things to look forward to. The difference is that I have much more control over how I spend my time.
 
@@ -106,7 +109,7 @@ I've also had the opportunity to mentor computer science undergraduates at my al
 
 I've been fortunate in my life, and I like the idea of giving something back or paying it forward to the next generation. Sharing my experience is part of that. There's something satisfying about using your time and abilities to help others.
 
-Volunteering is one of many ways to spend your time in retirement, but I think there's something a little special about it. There's an altruistic element that you don't necessarily get from purely recreational activities. There's nothing wrong with golfing, traveling, or pursuing other interests simply because you enjoy them. But volunteering provides a sense of purpose and accomplishment that comes from doing something for someone else. It connects back to the idea of Ikigai: having a reason for what you do and feeling that your time has meaning.
+Volunteering is one of many ways to spend your time in retirement, but I think there's something a little special about it. There's an altruistic element that you don't necessarily get from purely recreational activities. There's nothing wrong with golfing, traveling, or pursuing other interests simply because you enjoy them. But volunteering provides a sense of purpose and accomplishment that comes from doing something for someone else. It connects back to the idea of ikigai: having a reason for what you do and feeling that your time has meaning.
 
 That doesn't mean everyone should volunteer, or that volunteering is somehow a better way to spend retirement. It's simply an option worth considering. And I think it's best when you find something you enjoy doing in its own right. You don't want volunteering to become another job, especially an unpaid one. Retirement is supposed to give you more freedom over how you spend your time, not replace one set of obligations with another.
 
