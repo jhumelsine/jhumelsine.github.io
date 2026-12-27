@@ -10,7 +10,7 @@ unlisted: true
 **The ideas in this blog entry are mine. The stories are mine. However, some of the organization and actual words are AI generated even if they are presented in the first person as if from me.**
 
 # Introduction
-This blog continues my [Retirement Series](https://jhumelsine.github.io/2026/11/06/retirement-introduction.html), which has previously mostly focused upon the financial aspects of retirement.
+This blog continues my [Retirement Series](https://jhumelsine.github.io/2026/11/06/retirement-introduction.html), which has mostly focused upon the financial aspects of retirement.
 This retirement blog entry diverges a bit to discuss the additional time retirees experience.
 
 One of the nice things about retirement is having more control over how you spend your time. No more commuting, meetings, deadlines, or having to organize your day around someone else's priorities.
@@ -20,7 +20,7 @@ But what do you do with all that time?
 Some people struggle. They feel lost in an ocean of free time in retirement. Some even return to the workforce. I don't identify with these people. While I enjoyed my career, I never want to be tied down by a job ever again.
 
 For me and other retirees like me, retirement provides opportunities.
-Retirement is an opportunity to pursue interests they've put aside during their working years. Retirement is a chance to discover entirely new interests. Retirement is simply about having more time for family, friends, and the things they already enjoy. Retirement is also the opportunity to do nothing. We don't need to fill every available hour with something productive.
+Retirement is an opportunity to pursue interests we've put aside during their working years. Retirement is a chance to discover entirely new interests. Retirement is simply about having more time for family, friends, and the things we already enjoy. Retirement is also the opportunity to do nothing. We don't need to fill every available hour with something productive.
 
 There isn't a right or wrong answer. Retirement gives you the freedom to decide what's important to you and how you want to spend your time. The challenge is making the most of that freedom.
 
@@ -28,7 +28,7 @@ There isn't a right or wrong answer. Retirement gives you the freedom to decide 
 
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Diagramo_de_Ikigajo_-en.svg/960px-Diagramo_de_Ikigajo_-en.svg.png" alt="Ikigai" title="Image Source: https://commons.wikimedia.org/wiki/File:Diagramo_de_Ikigajo_-en.svg" width = "30%" align="right" style="padding-right: 35px;">
 
-A few months ago I heard a [podcast](https://www.pushkin.fm/podcasts/whats-your-problem/how-ai-could-actually-make-the-world-better) that introduced me to the Japanese concept of [*Ikigai*](https://en.wikipedia.org/wiki/Ikigai) (生き甲斐). It's often translated as "a reason for being." I thought it was an interesting way to think about purpose in life, including retirement.
+A few months ago I heard a [podcast](https://www.pushkin.fm/podcasts/whats-your-problem/how-ai-could-actually-make-the-world-better) that mentioned the Japanese concept of [*Ikigai*](https://en.wikipedia.org/wiki/Ikigai) (生き甲斐), literally "a reason for being." I thought it was an interesting way to think about purpose in life, including retirement.
 
 It reminded me of a scene from the 1991 movie *City Slickers*. Curly, played by Jack Palance, holds up one finger when explaining the secret of life to Mitch, played by Billy Crystal. His point is that everyone needs to find their own "one thing." The challenge is figuring out what that one thing is.
 
@@ -38,16 +38,16 @@ I don't subscribe to ikigai as some grand or personal philosophy, but I like it 
 
 For me, living the good life is largely about having the freedom to do what I want to do, even if that means doing nothing. It's not the same thing every day. There are days when I accomplish very little, and I'm perfectly happy with that. I wouldn't want every day to be that way, though. I still enjoy having interests, activities, and things to look forward to. The difference is that I have much more control over how I spend my time.
 
-That freedom doesn't mean I no longer have responsibilities. They've just changed. Some are more personal now, such as maintaining my health as I get older. I've now outlived my father by about seven years. He died at 58, shortly after deciding that he was going to retire. That experience has given me a particular appreciation for making the most of the time I have. I also have a few chronic health conditions, and regular exercise helps me manage them. It's not necessarily something I enjoy doing, but it's an investment in being able to enjoy the rest of my retirement.
+That freedom doesn't mean I no longer have responsibilities. They've just changed. Some are more personal now, such as maintaining my health as I get older. I've now outlived my father by about seven years. He died at 58, shortly after deciding that he was going to retire. That experience has given me a particular appreciation for making the most of the time I have. I also have a few health conditions, and regular exercise helps me manage them. It's not necessarily something I enjoy doing, but it's an investment in being able to enjoy the rest of my retirement.
 
-I spend several hours each day exercising. Frankly, I'd rather spend some of that time doing other things, but I recognize that staying active is important if I want to continue enjoying retirement. I leverage [Katy Milkman](https://en.wikipedia.org/wiki/Katy_Milkman)'s [Temptation Bundling](https://characterlab.org/tips-of-the-week/temptation-bundling/). I enjoy podcasts, but for the most part, I'll only allow myself to listen to them while on my daily walks or at the gym. When my podcast backlog starts to grow too long, I'll even spend more time exercising just so I can listen to more podcast episodes.
+I spend a couple hours each day exercising. Frankly, I'd rather spend some of that time doing other things, but I recognize that staying active is important if I want to continue enjoying retirement. I leverage [Katy Milkman](https://en.wikipedia.org/wiki/Katy_Milkman)'s [Temptation Bundling](https://characterlab.org/tips-of-the-week/temptation-bundling/). I enjoy podcasts, but for the most part, I'll only allow myself to listen to them on my daily walks or at the gym. When my podcast backlog starts to grow too long, I'll even spend more time exercising just so I can listen to more podcast episodes.
 
 Other aspects of life change during retirement. There's considerably less stress without business deadlines, work commitments, and the responsibilities of a professional career. 
 
-It's a trade-off too.
-For example, I miss some of the face-to-face interaction with different people that came with working. Other avenues have helped fill that gap, such as online social networks, church, and weekly community band rehearsals.
+It's a trade-off.
+For example, I miss some of the daily face-to-face interaction with different people that came with working. Other avenues have helped fill that gap, such as online social networks, church, and my weekly community band rehearsals.
 
-Ultimately, I don't think there's a universal definition of a fulfilling retirement. Your "one thing" might be spending more time with family, pursuing a lifelong interest, traveling, volunteering, or simply enjoying the freedom to decide what each day brings. It doesn't have to look like mine.
+Ultimately, I don't think there's a universal definition of a fulfilling retirement. Your "one thing" might be spending more time with family, pursuing a lifelong interest, traveling, volunteering, or simply enjoying the freedom to decide what each day brings.
 
 The important thing is finding what makes your life meaningful and making time for it.
 
@@ -59,7 +59,7 @@ You don't necessarily need to find new hobbies or develop an entirely new identi
 
 <img src="https://live.staticflickr.com/3768/9338556643_6d3821519c_b.jpg" alt="Lost in Space Robot, B-9" title="Image Source: https://www.flickr.com/photos/afagen/9338556643" width = "30%" align="right" style="padding-right: 35px;">
 
-Computers have been a [lifelong interest](https://jhumelsine.github.io/about#about-jim). I trace that interest back to watching the Bat Computer in the 1960s television series *Batman*, the computer aboard the _Jupiter 2_ in *Lost in Space*, and Will Robinson's Robot. At 16, I attended a computer programming day camp where I wrote my first BASIC program. I still remember watching the teletype print out prime numbers and being amazed that I had made that happen. I was hooked. I knew what I wanted to do for a living.
+Computers have been a [lifelong interest](https://jhumelsine.github.io/about#about-jim). I trace that interest back to seeing the Bat Computer in the 1960s television series *Batman*, the computer aboard the _Jupiter 2_ in *Lost in Space*, and Will Robinson's Robot, B-9. At 16, I attended a computer programming day camp where I wrote my first BASIC program. I still remember watching the teletype print out prime numbers and being amazed that I had made that happen. I was hooked. I knew what I wanted to do for a living.
 
 That passion eventually became my profession. For 38 years, I was fortunate enough to get paid to do something I loved. But getting paid also came with responsibilities. There were business objectives, deadlines, managers, customers, and all the other obligations that come with having a job.
 
@@ -111,13 +111,13 @@ I've been fortunate in my life, and I like the idea of giving something back or 
 
 Volunteering is one of many ways to spend your time in retirement, but I think there's something a little special about it. There's an altruistic element that you don't necessarily get from purely recreational activities. There's nothing wrong with golfing, traveling, or pursuing other interests simply because you enjoy them. But volunteering provides a sense of purpose and accomplishment that comes from doing something for someone else. It connects back to the idea of ikigai: having a reason for what you do and feeling that your time has meaning.
 
-That doesn't mean everyone should volunteer, or that volunteering is somehow a better way to spend retirement. It's simply an option worth considering. And I think it's best when you find something you enjoy doing in its own right. You don't want volunteering to become another job, especially an unpaid one. Retirement is supposed to give you more freedom over how you spend your time, not replace one set of obligations with another.
+That doesn't mean everyone should volunteer. It's simply an option worth considering. And I think it's best when you find something you enjoy doing in its own right. You don't want volunteering to become another job, especially an unpaid one. Retirement is supposed to give you more freedom over how you spend your time, not replace one set of obligations with another.
 
 # Relationships Matter
 
 One of the benefits of retirement is having more flexibility to spend time with the people in your life. That doesn't necessarily mean your relationships will change dramatically. In my case, most haven't. But I do have more freedom to be available when opportunities arise or when someone needs a hand.
 
-My wife and I already spent much of our time together before I retired. We had both been working from home since the pandemic, so we had plenty of time to adjust to sharing our days. Retirement hasn't changed that dynamic very much. We each have our own interests and activities, but we also have the flexibility to plan things together without having to work around a job schedule. Retirement hasn’t suddenly made me a more social or spontaneous person.
+My wife and I already spent much of our time together before I retired. We had both began working when the COVID pandemic started, so we had plenty of time to adjust to sharing our days. Retirement hasn't changed that dynamic very much. We each have our own interests and activities, but we also have the flexibility to plan things together without having to work around a job schedule. Retirement hasn’t suddenly made me a more social or spontaneous person.
 
 What has changed is my ability to be there when someone needs help. For example, a neighbor's wife had a few unexpected trips to the hospital. I was able to step in and walk and feed their dog on short notice, without the neighbor having to scramble to find a family member who could get away from work. It's a small thing, but it's satisfying to be able to help without having to rearrange my own work commitments.
 
@@ -125,11 +125,11 @@ Retirement doesn't automatically give you closer relationships or a busier socia
 
 ## Travel and Experiences
 
-Retirement provides opportunities that may not have been as easily available while working. Travel is one example. Without having to coordinate vacations around work schedules, you have much more flexibility in deciding when and where to go. But having the opportunity doesn't necessarily mean you'll take advantage of it. For example, I attend Homecoming festivities at my college every fall. This weekend gives me an opportunity to reconnect with old friends and make a few new ones. When I was working, I'd take Friday off to travel and hope to arrive early enough to spend a few hours on campus before the Homecoming activities began. After I retired, my wife insisted that I leave on Thursday instead. After arriving in mid afternoon, that gave me a half day to wander around campus Thursday afternoon and evening on my own, without worrying about missing any scheduled activities. I'm even able to participate in more activities on Friday, since I'm not spending half of the day traveling there.
+Retirement provides opportunities that may not have been as easily available while working. Travel is one example. Without having to coordinate vacations around work schedules, you have much more flexibility in deciding when and where to go. For example, I attend Homecoming festivities at my college every fall. This weekend gives me an opportunity to reconnect with old friends and make a few new ones. When I was working, I'd take Friday off to travel and hope to arrive early enough to spend a few hours on campus before the Homecoming activities began. After I retired, my wife insisted that I leave on Thursday morning instead. Arriving in mid afternoon,  gave me a half day to wander around campus on my own, without worrying about missing any scheduled activities. I'm even able to participate in more activities on Friday, since I'm not spending half of the day traveling there.
 
 Having the extra time doesn't mean that we necessarily travel more. There's an interesting paradox in having more freedom. When something is scarce, we're often motivated to take advantage of it, or even make a special effort to create the opportunity. When we were working, a family vacation involving travel might be something we'd deliberately plan because we knew the opportunity was limited. In retirement, when we can travel almost anytime, it's easy to put it off because there will always be another opportunity.
 
-It reminds me of watching *The Wizard of Oz* on television. Before VCRs, DVRs, and streaming services, watching the movie was an annual event. If you wanted to see it, you watched when it was broadcast. Now that it's available anytime, there's less urgency to make a point of watching it. Sometimes, having the opportunity whenever we want makes the experience seem a little less special.
+It reminds me of watching *The Wizard of Oz* on television when I was a kid. Before VCRs, DVRs, and streaming services, watching the movie was an annual ephemeral event. If you wanted to see it, you watched when it was broadcast. Now that it's available anytime, there's less urgency to make a point of watching it. Sometimes, having the opportunity whenever we want makes the experience seem a little less special.
 
 Travel is only one example. Retirement gives us more opportunities to explore, experience new things, and spend time doing things that may have been difficult to fit into our working lives. But we still have to make the effort to pursue them. Having the freedom to do something and actually doing it are two different things.
 
