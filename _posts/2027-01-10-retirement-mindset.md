@@ -1,36 +1,36 @@
 ---
 title: WORK IN PROGRESS – Retirement Mindset
-description: TBD
+description: Retirement offers an opportunity to rethink how you spend your time, find new sources of fulfillment, and enjoy the freedom to live life on your own terms.
 unlisted: true
 ---
 
 # Disclaimer
-**I use AI as an editor to review my blog entries. This blog entry expands the use of AI. I created an initial draft with my ideas and a few stories. I asked AI to be my ghost writer. I instructed it to take my original draft, organize it, interview me to identify ideas that I had alluded to but didn't necessarily convey well, and create working drafts.**
 
-**The ideas in this blog entry are mine. The stories are mine. However, some of the organization and actual words are AI generated even if they are presented in the first person as if from me.**
+**I use AI as an editor to review my blog entries. For this entry, I took that a step further and used AI as a ghostwriter. I provided an initial draft containing my ideas and personal stories, then asked AI to organize the material, interview me to explore ideas that I hadn't fully expressed, and develop working drafts.**
+
+**The ideas and stories in this blog entry are mine. However, AI helped with some of the organization and wording. Consequently, some passages are AI-generated, even though they're written in the first person and presented as my own experiences and perspectives.**
 
 # Introduction
-This blog continues my [Retirement Series](https://jhumelsine.github.io/2026/11/06/retirement-introduction.html), which has mostly focused upon the financial aspects of retirement.
-This retirement blog entry diverges a bit to discuss the additional time retirees experience.
+
+This blog continues my [Retirement Series](https://jhumelsine.github.io/2026/11/06/retirement-introduction.html), which has mostly focused on the financial aspects of retirement. This entry takes a different perspective, exploring what retirement means for how we spend our time.
 
 One of the nice things about retirement is having more control over how you spend your time. No more commuting, meetings, deadlines, or having to organize your day around someone else's priorities.
 
 But what do you do with all that time?
 
-Some people struggle. They feel lost in an ocean of free time in retirement. Some even return to the workforce. I don't identify with these people. While I enjoyed my career, I never want to be tied down by a job ever again.
+Some people struggle with the transition. They feel lost in an ocean of free time and miss the structure and purpose that work provided. Some even return to the workforce, perhaps because they miss working or haven't found other ways to fill their time. I don't identify with that experience. While I enjoyed my career, I never want to be tied down by a job ever again.
 
-For me and other retirees like me, retirement provides opportunities.
-Retirement is an opportunity to pursue interests we've put aside during their working years. Retirement is a chance to discover entirely new interests. Retirement is simply about having more time for family, friends, and the things we already enjoy. Retirement is also the opportunity to do nothing. We don't need to fill every available hour with something productive.
+For me, retirement provides opportunities. It's a chance to pursue interests we've put aside during our working years, discover entirely new ones, or simply spend more time with family, friends, and the things we already enjoy. It's also an opportunity to do nothing. We don't need to fill every available hour with something productive.
 
-There isn't a right or wrong answer. Retirement gives you the freedom to decide what's important to you and how you want to spend your time. The challenge is making the most of that freedom.
+There isn't a right or wrong answer. Retirement gives you the freedom to decide what's important to you and how you want to spend your time. Some people enjoy keeping busy and having a structured schedule, while others are perfectly comfortable with unstructured time. The challenge is finding what makes retirement fulfilling for you.
 
 # Finding Your Ikigai
 
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Diagramo_de_Ikigajo_-en.svg/960px-Diagramo_de_Ikigajo_-en.svg.png" alt="Ikigai" title="Image Source: https://commons.wikimedia.org/wiki/File:Diagramo_de_Ikigajo_-en.svg" width = "30%" align="right" style="padding-right: 35px;">
 
-A few months ago I heard a [podcast](https://www.pushkin.fm/podcasts/whats-your-problem/how-ai-could-actually-make-the-world-better) that mentioned the Japanese concept of [*Ikigai*](https://en.wikipedia.org/wiki/Ikigai) (生き甲斐), literally "a reason for being." I thought it was an interesting way to think about purpose in life, including retirement.
+A few months ago I heard a [podcast](https://www.pushkin.fm/podcasts/whats-your-problem/how-ai-could-actually-make-the-world-better) that introduced me to the Japanese concept of [*Ikigai*](https://en.wikipedia.org/wiki/Ikigai) (生き甲斐), literally "a reason for being." I thought it was an interesting way to think about purpose in life, including retirement.
 
-It reminded me of a scene from the 1991 movie *City Slickers*. Curly, played by Jack Palance, holds up one finger when explaining the secret of life to Mitch, played by Billy Crystal. His point is that everyone needs to find their own "one thing." The challenge is figuring out what that one thing is.
+It reminded me of a scene from the 1991 movie City Slickers. Curly, played by Jack Palance, holds up one finger while explaining the secret of life to Mitch, played by Billy Crystal. His advice is that each person needs to find their own "one thing." The challenge is figuring out what that one thing is.
 
 <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimovPMVh3wSKHdQ9K_rvUNbJwuEw0GoEiNBIPbj5X4MT9U7n7ILxjAdvKowAePyOY5-EUMPiNVy-vHMoi02nLf7F0muBFBm0dMlK_iNIpDOrwcpzY4j5m4qmWt08p82gyFRolswA/s1600/onething.jpg" alt="City Slickers Curley One Thing Finger" title="https://www.thefaithlog.com/2004/12/one-thing.html" width = "30%" align="left" style="padding-right: 35px;">
 
@@ -38,16 +38,17 @@ I don't subscribe to ikigai as some grand or personal philosophy, but I like it 
 
 For me, living the good life is largely about having the freedom to do what I want to do, even if that means doing nothing. It's not the same thing every day. There are days when I accomplish very little, and I'm perfectly happy with that. I wouldn't want every day to be that way, though. I still enjoy having interests, activities, and things to look forward to. The difference is that I have much more control over how I spend my time.
 
-That freedom doesn't mean I no longer have responsibilities. They've just changed. Some are more personal now, such as maintaining my health as I get older. I've now outlived my father by about seven years. He died at 58, shortly after deciding that he was going to retire. That experience has given me a particular appreciation for making the most of the time I have. I also have a few health conditions, and regular exercise helps me manage them. It's not necessarily something I enjoy doing, but it's an investment in being able to enjoy the rest of my retirement.
+That freedom doesn't mean I no longer have responsibilities. They've just changed. Some are more personal now, such as maintaining my health as I get older. For others, retirement may bring new responsibilities, such as caring for an aging parent.
+
+I've now outlived my father by about seven years. He died at 58, shortly after deciding that he was going to retire. That experience has given me a particular appreciation for making the most of the time I have. I also have a few health conditions, and regular exercise helps me manage them. It's not necessarily something I enjoy doing, but it's an investment in being able to enjoy the rest of my retirement.
 
 I spend a couple hours each day exercising. Frankly, I'd rather spend some of that time doing other things, but I recognize that staying active is important if I want to continue enjoying retirement. I leverage [Katy Milkman](https://en.wikipedia.org/wiki/Katy_Milkman)'s [Temptation Bundling](https://characterlab.org/tips-of-the-week/temptation-bundling/). I enjoy podcasts, but for the most part, I'll only allow myself to listen to them on my daily walks or at the gym. When my podcast backlog starts to grow too long, I'll even spend more time exercising just so I can listen to more podcast episodes.
 
-Other aspects of life change during retirement. There's considerably less stress without business deadlines, work commitments, and the responsibilities of a professional career. 
+Other aspects of life change during retirement, too. There's considerably less stress without business deadlines, work commitments, and the responsibilities of a professional career.
 
-It's a trade-off.
-For example, I miss some of the daily face-to-face interaction with different people that came with working. Other avenues have helped fill that gap, such as online social networks, church, and my weekly community band rehearsals.
+Retirement involves trade-offs. You gain freedom and control over your time, but you also give up some things that came with working. For example, I miss some of the daily face-to-face interaction with different people that came with my career. Other avenues have helped fill that gap, such as online social networks, church, and my weekly community band rehearsals.
 
-Ultimately, I don't think there's a universal definition of a fulfilling retirement. Your "one thing" might be spending more time with family, pursuing a lifelong interest, traveling, volunteering, or simply enjoying the freedom to decide what each day brings.
+Ultimately, I don't think there's a universal definition of a fulfilling retirement. What gives your life meaning might be spending more time with family, pursuing a lifelong interest, traveling, volunteering, or simply enjoying the freedom to decide what each day brings.
 
 The important thing is finding what makes your life meaningful and making time for it.
 
