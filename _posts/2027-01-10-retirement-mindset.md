@@ -1,5 +1,5 @@
 ---
-title: WORK IN PROGRESS – Retirement Mindset
+title: DRAFT OPEN FOR REVIEW AND COMMENTS – Retirement Mindset
 description: Retirement offers an opportunity to rethink how you spend your time, find new sources of fulfillment, and enjoy the freedom to live life on your own terms.
 unlisted: true
 ---
@@ -74,7 +74,7 @@ There's another aspect of the software engineering story worth mentioning: how m
 
 The AI revolution in software engineering was just getting started when I retired. At the time, I wasn't sure whether I was disappointed or relieved to have missed it. Now that I've seen some of the changes it is bringing to the profession, I'm glad I missed it. I'm not sure I could have easily made that adjustment after spending 38 years writing software without the direct aid of AI.
 
-When I started my blog, I thought of myself as a Design Pattern Evangelist, spreading the good word about design patterns, good programming practices, and other ideas to anyone who would listen. Today, I sometimes feel more like a blacksmith writing about the art of hand ironworking during the Industrial Revolution. Is it still relevant?
+When I started my blog, I thought of myself as a Design Pattern Evangelist, spreading the good word about design patterns, good programming practices, and other ideas to anyone who would listen. Today, I sometimes feel more like a blacksmith writing about the art of handcrafted ironworking during the Industrial Revolution. Is it still relevant?
 
 I think there's value in documenting the knowledge and experience accumulated over decades of software engineering. But I'm less certain how valuable that knowledge will be to current and future software engineers in an era increasingly shaped by AI.
 
@@ -120,7 +120,7 @@ One of the benefits of retirement is having more flexibility to spend time with 
 
 My wife and I already spent much of our time together before we retired. We were both working when the COVID pandemic shut everything down in early 2020. We transitioned to remote work overnight, so we had plenty of time to adjust to sharing our days. Retirement hasn't changed that dynamic very much. We each have our own interests and activities, but we also have the flexibility to plan things together without having to work around a job schedule. Retirement hasn’t suddenly made me a more social or spontaneous person.
 
-What has changed is my ability to be there when someone needs help. For example, a neighbor's wife had a few unexpected trips to the hospital. I was able to step in and walk and feed their dog on short notice, without the neighbor having to scramble to find a family member who could get away from work. It's a small thing, but it's satisfying to be able to help without having to rearrange my own work commitments.
+What has changed is my ability to be there when someone needs help. For example, a neighbor's wife had a few unexpected trips to the hospital. I was able to step in and walk and feed their dog on short notice, without my neighbor having to scramble to find a family member who could get away from work. It's a small thing, but it's satisfying to be able to help without having to rearrange my own work commitments.
 
 Retirement doesn't automatically give you closer relationships or a busier social life. But it does give you more control over your time, and that can make it easier to maintain the relationships you value and be available to the people who matter to you.
 
