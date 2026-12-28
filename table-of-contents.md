@@ -430,7 +430,7 @@ This started as a retirement project. It quietly became something else.
       </td>
       <td>Specification is still the most viewed page by a mile.
          <br><br>
-         2026 diverged a bit into my [Career Path](#career-path) series.
+         2026 diverged a bit into my <a href-"https://jhumelsine.github.io/table-of-contents#career-path>Career Path</a> series.
       </td>
     </tr>
 
