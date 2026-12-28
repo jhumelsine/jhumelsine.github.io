@@ -104,13 +104,13 @@ The important thing is to find ways to enjoy your time, whether that means disco
 
 Volunteering is another way to spend some of your time in retirement. It's something I've always been involved in, but retirement has given me more time to contribute.
 
-My wife and I have been members of our church for about 30 years. We've been involved in various activities over the years. I'm also involved with our community band, where I maintain the its [website](https://www.greatershoreconcertband.org/).
+My wife and I have been members of our church for about 30 years. We've been involved in various activities over the years. I'm also involved with our community band, where I maintain its [website](https://www.greatershoreconcertband.org/).
 
-I've also had the opportunity to mentor computer science undergraduates at my alma mater. It's another way to share some of the experience I've accumulated over my career and perhaps help the next generation of software engineers find their footing. Much of this [Career Path](https://jhumelsine.github.io/table-of-contents#career-path) blog series was inspired through my interactions with them.
+I've also had the opportunity to mentor computer science undergraduates at my alma mater. I've enjoyed getting to know these students, hearing about their interests and aspirations, and helping them navigate the early stages of their careers. I've stayed in touch with many of them as they've moved from graduation into their early careers. Much of this [Career Path](https://jhumelsine.github.io/table-of-contents#career-path) blog series was inspired by my interactions with them.
 
 I've been fortunate in my life, and I like the idea of giving something back or paying it forward to the next generation. Sharing my experience is part of that. There's something satisfying about using your time and abilities to help others.
 
-Volunteering is one of many ways to spend your time in retirement, but I think there's something a little special about it. There's an altruistic element that you don't necessarily get from purely recreational activities. There's nothing wrong with golfing, traveling, or pursuing other interests simply because you enjoy them. But volunteering provides a sense of purpose and accomplishment that comes from doing something for someone else. It connects back to the idea of ikigai: having a reason for what you do and feeling that your time has meaning.
+Volunteering is one of many ways to spend your time in retirement, but I think there's something a little special about it. In addition to the enjoyment you might get from the activity itself, there's the satisfaction of doing something for someone else. There's nothing wrong with golfing, traveling, or pursuing other interests simply because you enjoy them. Volunteering just adds another dimension to the experience. It connects back to the idea of ikigai: having a reason for what you do and feeling that your time has meaning.
 
 That doesn't mean everyone should volunteer. It's simply an option worth considering. And I think it's best when you find something you enjoy doing in its own right. You don't want volunteering to become another job, especially an unpaid one. Retirement is supposed to give you more freedom over how you spend your time, not replace one set of obligations with another.
 
