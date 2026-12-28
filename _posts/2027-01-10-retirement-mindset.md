@@ -136,9 +136,9 @@ Travel is only one example. Retirement gives us more opportunities to explore, e
 
 # Summary
 
-Retirement gives you an opportunity to reconsider how you spend your time. You can continue pursuing interests you've already developed, explore new ones, contribute to your community, nurture relationships, and enjoy experiences that may have been difficult to fit into your working years.
+Retirement gives you an opportunity to consider how you spend your time. You can continue pursuing interests you've already developed, explore new ones, contribute to your community, nurture relationships, and enjoy experiences that may have been difficult to fit into your working years.
 
-You don't need to find one grand purpose or fill every hour of every day. Nor do you need to turn retirement into another job with goals, schedules, and performance expectations. The freedom to decide what you want to do, including occasionally doing very little, is part of what makes retirement enjoyable.
+You don't need to find one grand purpose or fill every hour of every day. Nor do you want to trade one job for another, especially one that doesn't pay. The freedom to decide what you want to do, including occasionally doing very little, is part of what makes retirement enjoyable.
 
 For me, the goal is to enjoy this next chapter of life, pursue the things that interest me, maintain meaningful relationships, and find opportunities to give back.
 
