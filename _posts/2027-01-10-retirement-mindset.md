@@ -62,15 +62,15 @@ You don't necessarily need to find new hobbies or develop an entirely new identi
 
 Computers have been a [lifelong interest](https://jhumelsine.github.io/about#about-jim). I trace that interest back to seeing the Bat Computer in the 1960s television series *Batman*, the computer aboard the _Jupiter 2_ in *Lost in Space*, and Will Robinson's Robot, B-9. At 16, I attended a computer programming day camp where I wrote my first BASIC program. I still remember watching the teletype print out prime numbers and being amazed that I had made that happen. I was hooked. I knew what I wanted to do for a living.
 
-That passion eventually became my profession. For 38 years, I was fortunate enough to get paid to do something I loved. But getting paid also came with responsibilities. There were business objectives, deadlines, managers, customers, and all the other obligations that come with having a job.
+That childhood passion eventually became my profession. For 38 years, I was fortunate enough to make a living doing something I loved. But turning a passion into a career also meant taking on responsibilities. There were business objectives, deadlines, managers, customers, and all the other obligations that come with having a job.
 
-Retirement changed that relationship. I no longer have those professional responsibilities, but I also no longer get paid. I can pursue computer and software topics simply because I enjoy them. I can explore technologies, experiment with ideas, and write about subjects that interest me. I decide what to work on, when to work on it, and when to put it aside.
+Retirement changed that relationship. I no longer have those professional responsibilities, and I no longer get paid. But I can still pursue computer and software topics simply because I enjoy them. I can explore technologies, experiment with ideas, and write about subjects that interest me. I decide what to work on, when to work on it, and when to put it aside.
 
-I continue to write software and maintain my software engineering blog. In some respects, I find blogging more satisfying than my professional career. I have complete creative freedom. There's no business objective or manager deciding what is important. I write because I want to share what I've learned and because I enjoy exploring the subject.
+My interest in software hasn't disappeared since I retired. It has shifted somewhat from writing software to writing about software. Blogging gives me complete creative freedom. There's no business objective or manager deciding what is important. I write because I want to share what I've learned and because I enjoy exploring the subject.
 
 In other words, I didn't retire from my passion. I retired from having to make a living from it.
 
-There's another aspect of continuing this passion that has changed since I retired: the world of software engineering itself.
+There's another aspect of the software engineering story worth mentioning: how much the profession has changed since I retired.
 
 The AI revolution in software engineering was just getting started when I retired. At the time, I wasn't sure whether I was disappointed or relieved to have missed it. Now that I've seen some of the changes it is bringing to the profession, I'm glad I missed it. I'm not sure I could have easily made that adjustment after spending 38 years writing software without the direct aid of AI.
 
