@@ -363,6 +363,7 @@ This started as a retirement project. It quietly became something else.
       <td><a href="https://jhumelsine.github.io/2021/06/22/uml.html">What is UML</a></td>
       <td>First prototype blog about UML to set up the environment on GitHub.</td>
     </tr>
+     
     <tr>
       <td><strong>2022</strong></td>
       <td style="text-align: right;">0</td>
@@ -371,6 +372,7 @@ This started as a retirement project. It quietly became something else.
       <td>N/A</td>
       <td>Still employed; did not start blogging yet.</td>
     </tr>
+    
     <tr>
       <td><strong>2023</strong></td>
       <td style="text-align: right;">21</td>
@@ -384,6 +386,7 @@ This started as a retirement project. It quietly became something else.
       </td>
       <td>Topics covered were Design Pattern Introduction, Essential Design Patterns and Hexagonal Architecture.</td>
     </tr>
+    
     <tr>
       <td><strong>2024</strong></td>
       <td style="text-align: right;">35</td>
@@ -397,6 +400,7 @@ This started as a retirement project. It quietly became something else.
       </td>
       <td>Topics covered were Composable Design Patterns, Interpreter Design Pattern, Automated Testing, LLMs/GenAIs and Abstraction.</td>
     </tr>
+     
     <tr>
       <td><strong>2025</strong></td>
       <td style="text-align: right;">21</td>
@@ -413,15 +417,33 @@ This started as a retirement project. It quietly became something else.
          2025 completed Automated Testing and covered Creational Design Patterns
       </td>
     </tr>
+
+      <td><strong>2026</strong></td>
+      <td style="text-align: right;">11</td>
+      <td style="text-align: right;">36,810</td>
+      <td style="text-align: right;">123</td>
+      <td><a href="https://jhumelsine.github.io/2024/03/06/specification-design-pattern.html">Specification Design Pattern</a>
+         <br><br>
+         <a href="https://jhumelsine.github.io/2024/07/15/tdd.html">Writing Tests Before Implementation</a>
+         <br><br>
+         <a href="https://jhumelsine.github.io/2025/11/28/object-pool.html">Object Pool Design Pattern</a>
+      </td>
+      <td>Specification is still the most viewed page by a mile.
+         <br><br>
+         2026 diverged a bit into my [Career Path](#career-path) series.
+      </td>
+    </tr>
+
+    
     <tr>
       <td><strong>Cumulative</strong></td>
-      <td style="text-align: right;"><strong>78</strong></td>
-      <td style="text-align: right;"><strong>220,484</strong></td>
-      <td style="text-align: right;"><strong>106</strong></td>
+      <td style="text-align: right;"><strong>99</strong></td>
+      <td style="text-align: right;"><strong>257,794</strong></td>
+      <td style="text-align: right;"><strong>131</strong></td>
       <td>
          <a href="https://jhumelsine.github.io/2024/03/06/specification-design-pattern.html">Specification Design Pattern</a>
          <br><br>
-         <a href="https://jhumelsine.github.io/2024/06/07/unit-test-convert.html">The Conversion of a Unit Test Denier</a>
+         <a href="https://jhumelsine.github.io/2024/07/15/tdd.html">Writing Tests Before Implementation</a>
          <br><br>
          <a href="https://jhumelsine.github.io/2023/10/24/hexagonal-architecture-introduction.html">Hexagonal Architecture Introduction</a>
       </td>
