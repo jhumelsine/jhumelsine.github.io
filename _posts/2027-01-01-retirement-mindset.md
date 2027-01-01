@@ -1,7 +1,6 @@
 ---
-title: DRAFT OPEN FOR REVIEW AND COMMENTS – Retirement Mindset
+title: Retirement Mindset
 description: Retirement offers an opportunity to rethink how you spend your time, find new sources of fulfillment, and enjoy the freedom to live life on your own terms.
-unlisted: true
 ---
 
 # Disclaimer
@@ -12,7 +11,7 @@ unlisted: true
 
 # Introduction
 
-This blog continues my [Retirement Series](https://jhumelsine.github.io/2026/11/06/retirement-introduction.html), which has mostly focused on the financial aspects of retirement. This entry takes a different perspective, exploring what retirement means for how we spend our time.
+This blog continues my [Retirement Series](https://jhumelsine.github.io/table-of-contents#retirement), which has mostly focused on the financial aspects of retirement. This entry takes a different perspective, exploring what retirement means for how we spend our time.
 
 One of the nice things about retirement is having more control over how you spend your time. No more commuting, meetings, deadlines, or having to organize your day around someone else's priorities.
 
@@ -110,7 +109,7 @@ I've also had the opportunity to mentor computer science undergraduates at my al
 
 I've been fortunate in my life, and I like the idea of giving something back or paying it forward to the next generation. Sharing my experience is part of that. There's something satisfying about using your time and abilities to help others.
 
-Volunteering is one of many ways to spend your time in retirement, but I think there's something a little special about it. In addition to the enjoyment you might get from the activity itself, there's the satisfaction of doing something for someone else. There's nothing wrong with golfing, traveling, or pursuing other interests simply because you enjoy them. Volunteering just adds another dimension to the experience. It connects back to the idea of ikigai: having a reason for what you do and feeling that your time has meaning.
+Volunteering is one of many ways to spend your time in retirement, but I think there's something a little special about it. In addition to the enjoyment, you might get from the activity itself, there's the satisfaction of doing something for someone else. There's nothing wrong with golfing, traveling, or pursuing other interests simply because you enjoy them. Volunteering just adds another dimension to the experience. It connects back to the idea of ikigai: having a reason for what you do and feeling that your time has meaning.
 
 That doesn't mean everyone should volunteer. It's simply an option worth considering. And I think it's best when you find something you enjoy doing in its own right. You don't want volunteering to become another job, especially an unpaid one. Retirement is supposed to give you more freedom over how you spend your time, not replace one set of obligations with another.
 
